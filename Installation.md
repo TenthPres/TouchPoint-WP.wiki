@@ -1,5 +1,3 @@
-# Installation
-
 1. Install the plugin. [Download it here](https://github.com/TenthPres/TouchPoint-WP/releases), and install it into 
 WordPress by going to Plugins > Add New  > Upload Plugin. 
     1. We recommend also installing [Github Updater](https://github.com/afragen/github-updater), which will help keep
