@@ -11,7 +11,7 @@ To create the RSVP button:
 1. Create the Meeting in TouchPoint and get the MeetingId
 2. Add the following shortcode where you want the button to appear:
    ```html
-   [TP-RSVP meetingId="4021"]RSVP for January[/TP-RSVP]
+   [TP-RSVP meetingId="4021"]
    ```
    In this example, 4021 is the MeetingId.  Replace that with the MeetingId you created above.
 
