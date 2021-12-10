@@ -20,7 +20,7 @@ This is the object that gets returned to WordPress.  It has the following attrib
 
 ## Sample Script
 
-The default script provided gives an example of how we use this, to protect our global partners. Our partners have a 
+The default script provided gives an example of how we use this to protect our global partners. Our partners have a 
 FamilyExtraValue called "Security Level" and we take specific precautions based on that level:
 1. No special precautions.  Full names are printed, everything is synced.
 2. Display full first names, but not last names. 
