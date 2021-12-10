@@ -3,14 +3,16 @@ WordPress by going to Plugins > Add New  > Upload Plugin.
     1. We recommend also installing [Github Updater](https://github.com/afragen/github-updater), which will help keep
     this plugin (and others) up to date. 
 
-1. Configure the options on the TouchPoint-WP Settings page (in the 'Settings' menu of WordPress Admin).
+2. Configure the options on the TouchPoint-WP Settings page (in the 'Settings' menu of WordPress Admin).
 
     1. Most tools require a Username and Password from an API User account.  If you don't have one, you may need to open 
        a support ticket with TouchPoint for one to be created. 
        
-1. From the bottom of the Basic Settings page, click "Generate Scripts".  The scripts to be imported into 
+3. From the bottom of the Basic Settings page, click "Generate Scripts".  The scripts to be imported into 
 TouchPoint will be generated, and will be downloaded in a file named "TouchPoint-WP-Scripts.zip".  **The scripts change 
 depending on your settings, so set your settings before generating the scripts.**
 
-1. Navigate to `https://mychurch.tpsdb.com/InstallPyScriptProject` (replace your domain as appropriate), and upload the 
-zip file you just downloaded.  This will copy the scripts into TouchPoint and set a few settings. 
+4. Navigate to `https://mychurch.tpsdb.com/InstallPyScriptProject` (replace your domain as appropriate), and upload the 
+zip file you just downloaded.  This will copy the scripts into TouchPoint and set the initial settings.
+
+After that, you're ready to go!
