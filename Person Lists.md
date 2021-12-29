@@ -27,12 +27,14 @@ the subgroups for the involvement will be imported.
 ### Filters
 
 #### tp_person_actions
-Use this filter to change the generated HTML for a Person.  The parameters are (1) the existing string after it's 
-generated, and (2) the Person object, which can be used for fetching other details.
+Use this filter to change the generated HTML for a Person.  The parameters are:
+1. The existing string after it's generated
+2. The Person object, which can be used for fetching other details
+3. An optional Context variable which is passed from the `Person::getActionButtons($context)` 
 
 **Example:** Adds a link to directly email the person if they have a church email account.
 ```php
-function my_person_actions_filter($content, $person) {
+function my_person_actions_filter($content, $person, $context) {
     if (substr($person->user_email, -9) === 'tenth.org') {
         $content .= "<a href=\"mailto:{$person->user_email}\">Email</a>";
     }
