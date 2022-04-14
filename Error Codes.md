@@ -6,6 +6,8 @@ The connection to TouchPoint can't be made because the plugin has not been fully
 ## 170002 - Host appears to be missing from TouchPoint-WP configuration.
 The connection to TouchPoint can't be made because the plugin has not been fully configured in WordPress.  This is probably because the TouchPoint hostname (e.g. mychurch.tpsdb.com) hasn't been configured.  The WordPress admin will need to go to the WordPress dashboard, then Settings > TouchPoint-WP to configure the settings.
 
+## 170003 - Cleanup Error
+One of the background processes that cleans up stale data encountered an issue.  The specific issue will depend on the message.
 
 # Geolocation Services
 
