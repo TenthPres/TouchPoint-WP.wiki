@@ -18,11 +18,7 @@ cannot list the people on a status flag, nor can you only show the leaders.
 
 By default, each person has a "Contact" button.  This button creates a new
 Task for the with the message provided by the user.  This action can be 
-adjusted using the `tp_person_actions` filter described below. 
-
-### Optional Parameters
-**withSubgroups**: Bool.  If this option is provided with a truthy value, 
-the subgroups for the involvement will be imported.
+adjusted using the `tp_person_actions` filter described below.
 
 ### Filters
 
@@ -50,4 +46,4 @@ This will completely ignore the privacy preferences people have set for
 themselves in the app or mobile interface. 
 
 However, you can customize which information is synced to WordPress [by 
-customizing the `WebPublicPerson.py` script](Customizing-WebPublicPerson.md).
+customizing the `WebPublicPerson.py` script](Advanced---Customizing-WebPublicPerson).

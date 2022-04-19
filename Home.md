@@ -7,6 +7,8 @@ There are separate pages for each major feature.
 - **Start here: [Installation](Installation)**
 - [Simple RSVP](RSVP)
 - [Person Lists](Person-Lists)
+- [Involvements](Involvements)
+- [Outreach Partners](Outreach-Partners)
 - [Events Calendar Integration](Events-Calendar-Integration)
 
 ## Advanced Topics
@@ -17,5 +19,6 @@ personal info may be imported from TouchPoint to your website.  This guide allow
 transferred.  As an example, we use this tool to protect the work of partners working in particularly difficult places. 
 
 ## Quick References
+- **[Error Codes](Reference---Error-Codes)** - A complete listing of error codes and possible causes
 - **[Google Analytics Events](Reference---Google-Analytics-Events)** - Many of the built-in events have 
 Google Analytics Events triggers attached.  This provides a reference of which events are called when.
