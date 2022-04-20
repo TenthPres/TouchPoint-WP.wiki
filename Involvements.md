@@ -49,10 +49,43 @@ to the prospective member.  If the Involvement has a registration (meaning, it h
 type other than "Join Involvement"), no task will be created and the "Join" button is replaced with some version of a 
 "Register" button.
 
+## Shortcodes
+In addition to the Archive pages that list involvements, there are also a few special shortcodes.
+
+### TP-Inv-Nearby
+Use this shortcode to list the Involvements of a particular type that are closest to the user's location.  At Tenth, we 
+use this for a "Small Groups Nearby" section on our homepage. 
+
+#### Parameters
+- type - string - Required.  The Involvement type that should be listed. 
+- count - int - The number of Involvements to list.  Defaults to 3.
+
+#### Example
+This example shows the three nearest smallgroup involvements to the user.
+```html
+[TP-Inv-Nearby count=4 type="smallgroup"]
+```
+
+### TP-Inv-List
+Use this shortcode to list involvements that match particular criteria.  At Tenth, we use this to show Small Groups that 
+are affiliated with a specific ministry on that ministry's separate page. 
+
+#### Parameters
+- type - string - Required, unless the page is an Involvement archive page.  Use this field to specify the Involvement type that should be listed.
+- div - int - If you would like to filter the list down to only show one involvement, put the Involvement ID here.
+
+#### Example
+This example shows the Involvements of the 'smallgroup' type which are also in Division 18.  At Tenth, this is College
+ministry Small Groups. 
+
+```html
+[TP-Inv-List type=smallgroup div=18]
+```
+
 ## Filters
 
 ### tp_involvement_actions
-Use this filter to change the generated HTML for an Involvement.  The parameters are:
+Use this filter to change the generated HTML for actions on an Involvement.  The parameters are:
 1. The existing string after it's generated
 2. The Involvement object, which can be used for fetching other details
 3. An optional Context variable which is passed from the `Involvement::getActionButtons($context)`
