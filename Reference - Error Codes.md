@@ -26,6 +26,9 @@ The geolocation services returned an invalid response.
 
 # TouchPoint API
 
+## 179000 - Connectivity Error
+Most likely, TouchPoint is down. 
+
 ## 179001 - Script Error
 Something went wrong with TouchPoint's execution of the API script. This is consistently a TouchPoint server problem and should be reported to TouchPoint support.
 
