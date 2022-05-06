@@ -9,6 +9,9 @@ The connection to TouchPoint can't be made because the plugin has not been fully
 ## 170003 - Cleanup Error
 One of the background processes that cleans up stale data encountered an issue.  The specific issue will depend on the message.
 
+## 170004 - Script Update Failed
+The automated process to update a script on the TouchPoint server.  Go to the TouchPoint-WP settings within WordPress and generate and deploy the settings.
+
 # Geolocation Services
 
 ## 178001 - IP Geolocation Error
