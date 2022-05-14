@@ -1,4 +1,4 @@
-Put a public listing and map of your Outreach partners.  
+Post a public listing and map of your Outreach partners.  
 
 ## Important Security Implications
 Before you turn on this feature, stop and read these instructions all the way through and think through how you're going 
