@@ -21,12 +21,21 @@ This is the object that gets returned to WordPress.  It has the following attrib
 - **LastName** - string - Default: LastName.  Becomes the Last_Name field in WordPress.
 - **DisplayName** - string - Default: GoesBy + " " + LastName. Becomes the Display_Name field in WordPress.
 
+## Data.Context
+This indicates which part of TouchPoint-WP is querying the person information.  Values include "partner", "user", and 
+"ident".
+- **Ident** is used for RSVP and Contact modals.
+
 ## Sample Script
 
-The default script provided gives an example of how we use this to protect our global partners. Our partners have a 
-FamilyExtraValue called "Security Level" and we take specific precautions based on that level:
+The default script provided gives an example of how we use this to manage which situations include kids, and how to 
+manage the names of our Global Partners. 
+
+Kids are excluded from everything _except_ "ident".
+
+Our global partners have a Family Extra Value (Int) for their Security Level which causes individuals to be handled as 
+follows: 
 1. No special precautions.  Full names are printed, everything is synced.
 2. Display full first names, but not last names. 
 3. First initials only. Not last names.
 4. Exclude completely.
-

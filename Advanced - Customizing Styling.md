@@ -1,8 +1,8 @@
 There are a bunch of ways to change the look and feel of how this plugin generates content on your site.
 
-### Filters
+## Filters
 
-#### tp_include_script_fontawesome
+### tp_include_script_fontawesome
 Some components of TouchPoint-WP use icons from [FontAwesome](https://fontawesome.com/).  By default, TouchPoint-WP will
 automatically load FontAwesome from FontAwesome's CDN, only on pages where the icons are needed. 
 
@@ -14,7 +14,7 @@ to prevent FontAwesome from loading multiple times and likely causing weird conf
 add_filter('tp_include_script_fontawesome', '__return_false');
 ```
 
-#### tp_include_actions_style
+### tp_include_actions_style
 Use this filter to prevent the default Actions CSS from being imported.  These CSS rules mostly clean up the formatting
 of form fields within SweetAlert dialogs. The filter will provide a string for each potential action.
 
@@ -35,4 +35,14 @@ function my_exclusion_of_rsvp_action_style($value, $action) {
     return $value;
 }
 add_filter('tp_include_actions_style', 'my_exclusion_of_rsvp_action_style');
+```
+
+### tp_use_default_templates
+By default, TouchPoint-WP provides templates for its post types that will typically work better than generic archive and
+single templates.  However, if you use a specialized templating engine, you may not want this.  This filter allows you 
+to disable this functionality.  The class name of the post is provided as an argument. 
+
+**Example:** Prevents the default templates from being used in all cases.  (We use Timber for our site, and use this.)
+```php
+add_filter('tp_use_default_templates', '__return_false');
 ```
