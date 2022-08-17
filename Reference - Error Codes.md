@@ -12,6 +12,9 @@ One of the background processes that cleans up stale data encountered an issue. 
 ## 170004 - Script Update Failed
 The automated process to update a script on the TouchPoint server.  Go to the TouchPoint-WP settings within WordPress and generate and deploy the settings.
 
+## 170005 - Type Error
+Data extracted from the database didn't match the expected type. This issue should have been gracefully handled in the background, and should disappear permanently by revisiting and re-saving the plugin's settings. 
+
 # Geolocation Services
 
 ## 178001 - IP Geolocation Error
