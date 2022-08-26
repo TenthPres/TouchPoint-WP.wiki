@@ -46,3 +46,12 @@ to disable this functionality.  The class name of the post is provided as an arg
 ```php
 add_filter('tp_use_default_templates', '__return_false');
 ```
+
+### tp_use_css
+By default, TouchPoint-WP will require CSS file(s) when needed.  If you specifically want to prevent these from being
+included, set this to false.
+
+**Example:** Prevents the default css from being used in all cases.  (We use this.)
+```php
+add_filter('tp_use_css', '__return_false');
+```
