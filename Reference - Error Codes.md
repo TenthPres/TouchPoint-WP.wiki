@@ -15,6 +15,35 @@ The automated process to update a script on the TouchPoint server.  Go to the To
 ## 170005 - Type Error
 Data extracted from the database didn't match the expected type. This issue should have been gracefully handled in the background, and should disappear permanently by revisiting and re-saving the plugin's settings. 
 
+
+# Login & User Processing
+
+## 177001 - Site Not Authorized
+The authentication tool can be used, within a single script, for authenticating the user to multiple domains.  But, those
+domains much each have a valid API key in the TouchPoint settings. 
+
+## 177002 - Expired Login Token
+The token passed between TouchPoint and WordPress expired.  This will happen if the internet connection was lost during
+the login process.  Try again.
+
+## 177003 - Invalid Login Token
+The token passed between TouchPoint and WordPress either has been used before, or has otherwise been invalidated.  Try
+logging in again.
+
+## 177004 - Session could not be validated
+The token passed between TouchPoint and WordPress either has been used before, or has otherwise been invalidated.  Try
+logging in again.
+
+## 177005 - Invalid Key
+The secret key used between TouchPoint and WordPress is invalid. 
+
+## 177006 - No Session Exists
+The user session was not initialized correctly and therefore can't be used. 
+
+## 177007 - No User Found
+The TouchPoint user's information has successfully been passed to WordPress, but there is no matching user in WordPress
+and automatic user provisioning is not enabled.  Enable automatic provisioning and this message should go away forever.
+
 # Geolocation Services
 
 ## 178001 - IP Geolocation Error
@@ -27,7 +56,7 @@ An error was reported by a geolocation service.  The error and its conditions ma
 The services could not geolocate the user.  This is noteworthy because of where the failure occurred in the process.
 
 ## 178004 - Geolocation Object is Invalid
-The geolocation services returned an invalid response. 
+The geolocation services returned an invalid response.
 
 
 # TouchPoint API
