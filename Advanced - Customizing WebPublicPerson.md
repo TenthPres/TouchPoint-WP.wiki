@@ -22,11 +22,14 @@ This is the object that gets returned to WordPress.  It has the following attrib
 - **`DisplayName`** - string - Default: GoesBy + " " + LastName. Becomes the Display_Name field in WordPress.
 
 ## `Data.Context`
-This indicates which part of TouchPoint-WP is querying the person information.  Values include "partner", "user", and 
-"ident".
+This indicates which part of TouchPoint-WP is querying the person information.  The value will be one of these strings:
 - **ident** is used for RSVP and Contact modals.
 - **partner** is used for global partner families (or organizations) that are imported.
-- **user** is used for users that are imported, including People Lists.
+- **users** is used for users that are imported upon login or another sync process.  Note that because users and 
+peopleLists share their data, these should probably have similar or identical logic. 
+- **peopleLists** is used for syncing users, specifically for People Lists. Note that because users and peopleLists 
+share their data, these should probably have similar or identical logic.
+- **src** is used when searching for people.
 
 ## Sample Script
 
