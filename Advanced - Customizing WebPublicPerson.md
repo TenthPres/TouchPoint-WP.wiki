@@ -2,29 +2,31 @@ The `WebPublicPerson.py` script controls the information that is sent to WordPre
 This allows you to exclude some people or manipulate the data before it's released to WordPress (and potentially the
 public internet).  We use this to exclude the last names from some Global Partners.
 
-There are two variables that are used: Data.Person and Data.Info.
+There are three variables that are used: `Data.Person`, `Data.Info`, and `Data.Context`
 
-## Data.Person
+## `Data.Person`
 This is the Person object direct from TouchPoint.  Its attributes are documented in the documentation and the code 
 repository.  Use this object to *get* information from the Person's record to customize. 
 
-## Data.Info
+## `Data.Info`
 This is the object that gets returned to WordPress.  It has the following attributes and default values:
-- **Exclude** - bool - Default: False.  Setting this to True will prevent this person from being included
+- **`Exclude`** - bool - Default: False.  Setting this to True will prevent this person from being included
   in the public website completely.  This means no user account will be created for them on
   WordPress and they will be excluded from any People Lists.
-- **DecoupleLocation** - bool - Default: False.  For Partners only.  Setting this to true will unlink the
+- **`DecoupleLocation`** - bool - Default: False.  For Partners only.  Setting this to true will unlink the
   marker on the map from the partner.  That is, you can have a marker on the map, and a listing apart from the map, 
   but the location is disconnected from the listing.  This is intended for creative access situations.
-- **GoesBy** - string - Default: NickName if the Person has one, otherwise FirstName.  This becomes the First_Name field in 
+- **`GoesBy`** - string - Default: NickName if the Person has one, otherwise FirstName.  This becomes the First_Name field in 
   WordPress.
-- **LastName** - string - Default: LastName.  Becomes the Last_Name field in WordPress.
-- **DisplayName** - string - Default: GoesBy + " " + LastName. Becomes the Display_Name field in WordPress.
+- **`LastName`** - string - Default: LastName.  Becomes the Last_Name field in WordPress.
+- **`DisplayName`** - string - Default: GoesBy + " " + LastName. Becomes the Display_Name field in WordPress.
 
-## Data.Context
+## `Data.Context`
 This indicates which part of TouchPoint-WP is querying the person information.  Values include "partner", "user", and 
 "ident".
-- **Ident** is used for RSVP and Contact modals.
+- **ident** is used for RSVP and Contact modals.
+- **partner** is used for global partner families (or organizations) that are imported.
+- **user** is used for users that are imported, including People Lists.
 
 ## Sample Script
 
