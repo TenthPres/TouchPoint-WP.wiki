@@ -35,10 +35,11 @@ This will dictate the colors used for the partner map.
 The Partner module is probably the place where the WebPublicPerson script matters most, as that is where you can control
 exactly how much of whose information is shared.  At Tenth, we use an Int Family Extra Value to indicate how "secure" a 
 partner is, with 1 being not secure at all and 4 meaning that even very few of our church members will know about them.  
+
 The WebPublicPerson script allows you to customize the display names (e.g. removing last names), "decouple" the partner 
 from the location, and even completely exclude individuals.  See that documentation for more. 
 
-[See the WebPublicPerson documentation for more](Advanced---Customizing-WebPublicPerson)
+[See the WebPublicPerson documentation for more.](Advanced---Customizing-WebPublicPerson)
 
 ## Filters
 
