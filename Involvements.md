@@ -89,3 +89,8 @@ Use this filter to change the generated HTML for actions on an Involvement.  The
 1. The existing string after it's generated
 2. The Involvement object, which can be used for fetching other details
 3. An optional Context variable which is passed from the `Involvement::getActionButtons($context)`
+
+### tp_adjust_time_string
+Use this filter to adjust how time strings are rendered dynamically.  The value passed to the filter is the time string
+as provided.  There is one argument provided, which is an object that implements the DateTimeInterface representing the
+time needing to be put into a string.  (For example, we use this to remove :00, so times like 7:00pm becomes 7pm.)
