@@ -16,6 +16,13 @@ The automated process to update a script on the TouchPoint server.  Go to the To
 Data extracted from the database didn't match the expected type. This issue should have been gracefully handled in the background, and should disappear permanently by revisiting and re-saving the plugin's settings. 
 
 
+# Involvements
+
+## 171001 - Could not find or create Post
+The syncing agent could not find or create a post for the involvement.  The reason is unknown, but it's likely because of
+a problem connecting to the database. 
+
+
 # Login & User Processing
 
 ## 177001 - Site Not Authorized
@@ -43,6 +50,7 @@ The user session was not initialized correctly and therefore can't be used.
 ## 177007 - No User Found
 The TouchPoint user's information has successfully been passed to WordPress, but there is no matching user in WordPress
 and automatic user provisioning is not enabled.  Enable automatic provisioning and this message should go away forever.
+
 
 # Geolocation Services
 
