@@ -55,3 +55,23 @@ included, set this to false.
 ```php
 add_filter('tp_use_css', '__return_false');
 ```
+
+### tp_standardize_html
+When HTML is imported form TouchPoint, it is standardized to include only allowed tags, and to standardize header tags
+(h1, h2, etc.)  To bypass this standardization and implement your own, use this filter. Filters are given an extra 
+argument that indicates the context of the standardization.
+
+### tp_standardize_allowed_tags
+This filter returns an array of strings representing tags that are allowed to be imported from TouchPoint, for HTML 
+strings that are imported from TouchPoint. Filters are given an extra argument that indicates the context of the 
+standardization.
+
+### pre_standardize_html
+This filter is run before the other HTML standardization processes as part of the HTML import process. Filters are given 
+an extra argument that indicates the context of the standardization.
+
+### post_standardize_html
+This filter is run after the other HTML standardization processes as part of the HTML import process. Filters are given
+an extra argument that indicates the context of the standardization.
+
+
