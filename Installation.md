@@ -1,4 +1,4 @@
-1. Install the plugin. [Download it here](https://github.com/TenthPres/TouchPoint-WP/releases/latest/download/TouchPoint-WP.zip), and 
+1. Install the plugin. [Download it here](https://github.com/TenthPres/TouchPoint-WP/releases/latest/download/touchpoint-wp.zip), and 
 install it into WordPress by going to Plugins > Add New  > Upload Plugin. Updates install through the WordPress 
 updating system.
 
