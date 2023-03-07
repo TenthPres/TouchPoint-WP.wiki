@@ -37,7 +37,7 @@ This helps make sure redirects happen as expected, even when the user is logged 
 In the example below, replace church.org with your church's WordPress domain. 
 
 ```html
-<script defer src="https://church.org/touchpoint-api/auth/login.js"></script>
+<script defer src="https://church.org/touchpoint-api/auth/login.jsr"></script>
 ```
 
 ### Special URL parameters
