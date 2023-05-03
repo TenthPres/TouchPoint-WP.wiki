@@ -22,6 +22,12 @@ Data extracted from the database didn't match the expected type. This issue shou
 The syncing agent could not find or create a post for the involvement.  The reason is unknown, but it's likely because of
 a problem connecting to the database. 
 
+# Partners
+
+## 172001 - Unexpected Date/Time Format
+This is most likely caused with a conflict with another plugin that is attempting to set the display date/time field for
+posts.  Since Partners that space to provide notable attributes rather than actual dates, this poses a conflict.
+
 
 # Login & User Processing
 
