@@ -15,6 +15,9 @@ The automated process to update a script on the TouchPoint server.  Go to the To
 ## 170005 - Type Error
 Data extracted from the database didn't match the expected type. This issue should have been gracefully handled in the background, and should disappear permanently by revisiting and re-saving the plugin's settings. 
 
+## 170006 - Multiple Posts Exist
+More than one post exist with the same Post Type and TouchPoint ID.  This is extremely unlikely.  If you encounter this
+condition, let the developers know.
 
 # Involvements
 
@@ -27,6 +30,15 @@ a problem connecting to the database.
 ## 172001 - Unexpected Date/Time Format
 This is most likely caused with a conflict with another plugin that is attempting to set the display date/time field for
 posts.  Since Partners that space to provide notable attributes rather than actual dates, this poses a conflict.
+
+
+# Reports
+
+## 173001 - Invalid Parameters
+TouchPoint Reports must include a name.
+
+## 173002 - Invalid Parameters
+Invalid Report type.  Currently, only SQL reports are supported. 
 
 
 # Login & User Processing
