@@ -40,6 +40,10 @@ TouchPoint Reports must include a name.
 ## 173002 - Invalid Parameters
 Invalid Report type.  Currently, only SQL reports are supported. 
 
+## 173003 - Could not create Post
+The syncing agent could not create a post for the Report.  The reason is unknown, but it's likely because of a problem 
+connecting to the database.
+
 
 # Login & User Processing
 
