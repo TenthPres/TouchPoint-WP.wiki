@@ -45,7 +45,8 @@ There is no parameter provided.
 
 ### tp_allow_contact
 Use this filter to prevent "Contact Leader" option from appearing on Involvements AND also prevent "Contact" button from
-appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.
+appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.  See 
+[Involvements](Involvements) for an example of how we use this.
 
 ## Privacy
 Please be careful with the privacy of your people. 

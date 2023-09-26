@@ -101,4 +101,26 @@ appearing.  The Involvement Post Type is provided as a parameter.
 
 ### tp_allow_contact
 Use this filter to prevent "Contact Leader" option from appearing on Involvements AND also prevent "Contact" button from
-appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.  
+appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.  The example below is what
+we use to prevent contact from outside the US to reduce spam. 
+
+```php
+function tenth_allowContact($value): string
+{
+    // Prevent public caching, unfortunately.
+    \tp\TouchPointWP\TouchPointWP::doCacheHeaders(\tp\TouchPointWP\TouchPointWP::CACHE_PRIVATE);
+    $country = $_SERVER['HTTP_CF-IPCountry'] ?? null;
+
+    if ($country === null) {
+        $geoObj = \tp\TouchPointWP\TouchPointWP::instance()->geolocate(true, true);
+        $country = $geoObj->raw->country_code ?? "";
+    }
+
+    if (!in_array($country, ['US', 'T2'])) {
+        return false;
+    }
+
+    return $value;
+}
+add_filter('tp_allow_contact', 'tenth_allowContact');
+```
