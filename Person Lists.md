@@ -39,6 +39,14 @@ function my_person_actions_filter($content, $person, $context) {
 add_filter('tp_person_actions', 'my_person_actions_filter', 10, 3);
 ```
 
+### tp_person_allow_contact
+Use this filter to prevent "Contact" option from appearing.  Return false to prevent contact buttons from appearing.  
+There is no parameter provided.
+
+### tp_allow_contact
+Use this filter to prevent "Contact Leader" option from appearing on Involvements AND also prevent "Contact" button from
+appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.
+
 ## Privacy
 Please be careful with the privacy of your people. 
 

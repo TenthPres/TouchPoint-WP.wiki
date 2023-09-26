@@ -94,3 +94,11 @@ Use this filter to change the generated HTML for actions on an Involvement.  The
 Use this filter to adjust how time strings are rendered dynamically.  The value passed to the filter is the time string
 as provided.  There is one argument provided, which is an object that implements the DateTimeInterface representing the
 time needing to be put into a string.  (For example, we use this to remove :00, so times like 7:00pm becomes 7pm.)
+
+### tp_inv_allow_contact
+Use this filter to prevent "Contact Leader" option from appearing.  Return false to prevent contact buttons from 
+appearing.  The Involvement Post Type is provided as a parameter. 
+
+### tp_allow_contact
+Use this filter to prevent "Contact Leader" option from appearing on Involvements AND also prevent "Contact" button from
+appearing on People Lists.  Return false to prevent contact.  There is no parameter provided.  
