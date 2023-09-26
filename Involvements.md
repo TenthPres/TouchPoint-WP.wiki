@@ -11,6 +11,9 @@ Classes".
 You will probably have two default Involvement Post Types by default, which you can adapt to your needs.  Or, you can 
 create a new one. 
 
+If you want to show the names of you Involvement leaders (e.g. small group leaders), you must also enable the People
+Lists feature. 
+
 Most of the settings should be fairly self-explanatory. A few highlights:
 
 ### Divisions to Import
