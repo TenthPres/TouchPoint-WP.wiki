@@ -6,7 +6,7 @@ There are separate pages for each major feature.
 
 - **Start here: [Installation](Installation)**
 - [Simple RSVP](RSVP)
-- [Person Lists](Person-Lists)
+- [People Lists](People-Lists)
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
 - [SQL Reports](Reports)
