@@ -10,7 +10,7 @@ There are separate pages for each major feature.
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
 - [SQL Reports](Reports)
-- [Events Calendar Integration](Events-Calendar-Integration)
+- [Events Calendar Integration](Events-Calendar-Integration) (Deprecated)
 
 ## Advanced Topics
 - **[Customizing Styling](Advanced---Customizing-Styling)** - Some methods for customizing styling, and 
