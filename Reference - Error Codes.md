@@ -19,11 +19,14 @@ Data extracted from the database didn't match the expected type. This issue shou
 More than one post exist with the same Post Type and TouchPoint ID.  This is extremely unlikely.  If you encounter this
 condition, let the developers know.
 
-# Involvements
+# Involvements & Meetings
 
 ## 171001 - Could not find or create Post
 The syncing agent could not find or create a post for the involvement.  The reason is unknown, but it's likely because of
 a problem connecting to the database. 
+
+## 171002 - Invalid Involvement ID provided
+The TouchPoint-WP API was asked to find an involvement with an invalid Involvement ID.  A valid Involvement ID is required.
 
 # Partners
 
