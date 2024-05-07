@@ -1,0 +1,511 @@
+tp\TouchPointWP\Meeting
+===============
+
+Handle meeting content, particularly RSVPs.
+
+
+
+
+* Class name: Meeting
+* Namespace: \tp\TouchPointWP
+* Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module)
+
+
+Constants
+----------
+
+
+### POST_TYPE_WO_PRE
+
+    const POST_TYPE_WO_PRE = "meeting"
+
+
+
+
+
+### POST_TYPE
+
+    const POST_TYPE = \tp\TouchPointWP\TouchPointWP::HOOK_PREFIX . self::POST_TYPE_WO_PRE
+
+
+
+
+
+### MEETING_META_KEY
+
+    const MEETING_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgId"
+
+
+
+
+
+### MEETING_START_META_KEY
+
+    const MEETING_START_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgStartDt"
+
+
+
+
+
+### MEETING_END_META_KEY
+
+    const MEETING_END_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgEndDt"
+
+
+
+
+
+### MEETING_FEAT_META_KEY
+
+    const MEETING_FEAT_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgFeatured"
+
+
+
+
+
+### MEETING_STATUS_META_KEY
+
+    const MEETING_STATUS_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "status"
+
+
+
+
+
+### MEETING_INV_ID_META_KEY
+
+    const MEETING_INV_ID_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgInvId"
+
+
+
+
+
+Properties
+----------
+
+
+### startDt
+
+    public mixed startDt = null
+
+
+
+
+
+* Visibility: **public**
+
+
+### endDt
+
+    public mixed endDt = null
+
+
+
+
+
+* Visibility: **public**
+
+
+Methods
+-------
+
+
+### registerScriptsAndStyles
+
+    mixed tp\TouchPointWP\Meeting::registerScriptsAndStyles()
+
+Register scripts and styles to be used on display pages.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **mixed**
+
+### getTypeSettings
+
+    \tp\TouchPointWP\Involvement_PostTypeSettings tp\TouchPointWP\Meeting::getTypeSettings()
+
+Get the PostTypeSettings object for Meeting Involvements.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **\tp\TouchPointWP\Involvement_PostTypeSettings** - 
+
+### fromPost
+
+    ?\tp\TouchPointWP\PostTypeCapable tp\TouchPointWP\PostTypeCapable::fromPost(\WP_Post post)
+
+Create relevant objects from a given post
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* post **WP_Post**
+#### Returns
+* **?\tp\TouchPointWP\PostTypeCapable** - 
+
+### involvement
+
+    mixed tp\TouchPointWP\Meeting::involvement()
+
+Get the Involvement object associated with this Meeting.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
+
+### notableAttributes
+
+    string[] tp\TouchPointWP\PostTypeCapable::notableAttributes(array exclude)
+
+Get notable attributes.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* exclude **array** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
+
+#### Returns
+* **string[]** - 
+
+### getActionButtons
+
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string context, string btnClass, bool withTouchPointLink)
+
+
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* context **string** - A string that gives filters some context for where the request is coming from
+* btnClass **string** - HTML class names to put into the buttons/links
+* withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
+
+#### Returns
+* **\tp\TouchPointWP\Utilities\StringableArray** - 
+
+### isFeatured
+
+    mixed tp\TouchPointWP\Meeting::isFeatured()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
+
+### status
+
+    string tp\TouchPointWP\Meeting::status()
+
+Get the status of the meeting, in a code-oriented name (for css, etc.)
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 
+
+### status_i18n
+
+    string|null tp\TouchPointWP\Meeting::status_i18n(bool excludeScheduled)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* excludeScheduled **bool** - &quot;Scheduled&quot; is the default (and correct) status for most events.  Set this to true
+to return null instead of &quot;Scheduled&quot;.
+
+#### Returns
+* **string|null** - 
+
+### api
+
+    bool tp\TouchPointWP\api::api(array uri)
+
+Handle API requests
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+
+
+#### Arguments
+* uri **array** - The request URI already parsed by parse_url()
+
+#### Returns
+* **bool** - False if endpoint is not found.  Should print the result.
+
+### getJsInstantiationString
+
+    string tp\TouchPointWP\Meeting::getJsInstantiationString()
+
+Get the JS for instantiation.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is **static**.
+
+
+
+#### Returns
+* **string** - 
+
+### getTouchPointId
+
+    int tp\TouchPointWP\PostTypeCapable::getTouchPointId()
+
+Gets a TouchPoint item ID number, regardless of what type of object this is.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **int** - 
+
+### getRsvpButton
+
+    string tp\TouchPointWP\Meeting::getRsvpButton(btnClass)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* btnClass **mixed**
+#### Returns
+* **string** - 
+
+### postIsType
+
+    bool tp\TouchPointWP\PostTypeCapable::postIsType(\WP_Post post)
+
+Indicates if the given post can be instantiated as the given post type.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* post **WP_Post**
+#### Returns
+* **bool** - 
+
+### load
+
+    bool tp\TouchPointWP\module::load()
+
+Loads the module and initializes the other actions.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+
+
+
+#### Returns
+* **bool** - 
+
+### tense
+
+    string tp\TouchPointWP\Meeting::tense()
+
+Indicate the tense of the meeting.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 
+
+### isMultiDay
+
+    bool tp\TouchPointWP\Meeting::isMultiDay()
+
+Indicates if the meeting is multi-day.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **bool** - 
+
+### isAllDay
+
+    bool tp\TouchPointWP\Meeting::isAllDay()
+
+Indicates if the meeting is labeled as all-day.
+
+Currently, TouchPoint doesn't have the capacity for this.
+
+TODO When TouchPoint supports an all-day marker, add it here. #184
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **bool** - 
+
+### dateString
+
+    string tp\TouchPointWP\Meeting::dateString()
+
+Get the date portion for the meeting start, formatted.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 
+
+### startTimeString
+
+    ?string tp\TouchPointWP\Meeting::startTimeString()
+
+Get the time portion for the meeting start, formatted.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **?string** - 
+
+### endTimeString
+
+    ?string tp\TouchPointWP\Meeting::endTimeString()
+
+Get the time portion for the meeting end, formatted.  Null if no end is defined or end is same as start.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **?string** - 
+
+### requireAllObjectsInJs
+
+    mixed tp\TouchPointWP\Meeting::requireAllObjectsInJs(bool require)
+
+If all objects need to be included in the JS,
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* require **bool** - Whether all objects should be required.  Almost always should be left with the default.
+
+#### Returns
+* **mixed**
+
+### post_id
+
+    int tp\TouchPointWP\PostTypeCapable::post_id()
+
+Get the Post_id.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **int** - 
+
+### permalink
+
+    string tp\TouchPointWP\PostTypeCapable::permalink()
+
+Get the link for the post.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **string** - 

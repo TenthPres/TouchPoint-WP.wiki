@@ -26,7 +26,10 @@ The syncing agent could not find or create a post for the involvement.  The reas
 a problem connecting to the database. 
 
 ## 171002 - Invalid Involvement ID provided
-The TouchPoint-WP API was asked to find an involvement with an invalid Involvement ID.  A valid Involvement ID is required.
+The TouchPoint-WP API was asked to find an Involvement with an invalid Involvement ID.  A valid Involvement ID is required.
+
+## 171003 - Invalid Meeting ID provided
+The TouchPoint-WP API was asked to find a Meeting with an invalid Meeting ID.  A valid Meeting ID is required.
 
 # Partners
 

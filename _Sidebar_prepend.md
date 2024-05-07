@@ -1,3 +1,3 @@
-[WordPress Hooks](WP-Api)
+[WordPress Hooks](wp-Api)
 =========================
 
