@@ -98,17 +98,6 @@ Properties
 * Visibility: **public**
 
 
-### geo
-
-    public mixed geo = null
-
-
-
-
-
-* Visibility: **public**
-
-
 ### color
 
     public mixed color = "#999999"
@@ -922,6 +911,22 @@ Indicates if the given post can be instantiated as the given post type.
 * post **WP_Post**
 #### Returns
 * **bool** - 
+
+### locationName
+
+    ?string tp\TouchPointWP\hasGeo::locationName()
+
+Get the name of the location.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+
+
+
+#### Returns
+* **?string** - 
 
 ### requireAllObjectsInJs
 

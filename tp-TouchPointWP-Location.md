@@ -146,9 +146,9 @@ Return object properties are lat, lng, human, and type.
 
 ### getLocationForLatLng
 
-    mixed tp\TouchPointWP\Location::getLocationForLatLng(float lat, float lng)
+    \tp\TouchPointWP\Location|null tp\TouchPointWP\Location::getLocationForLatLng(float lat, float lng)
 
-
+Get a location that corresponds to a given lat/lng, or null if none match.
 
 
 
@@ -159,13 +159,13 @@ Return object properties are lat, lng, human, and type.
 #### Arguments
 * lat **float*** lng **float**
 #### Returns
-* **mixed**
+* **\tp\TouchPointWP\Location|null** - 
 
 ### validateSetting
 
-    mixed tp\TouchPointWP\Location::validateSetting(string settings)
+    false|string tp\TouchPointWP\Location::validateSetting(string settings)
 
-
+Validates and corrects the Locations settings value.
 
 
 
@@ -176,4 +176,20 @@ Return object properties are lat, lng, human, and type.
 #### Arguments
 * settings **string**
 #### Returns
-* **mixed**
+* **false|string** - 
+
+### locationName
+
+    ?string tp\TouchPointWP\hasGeo::locationName()
+
+Get the name of the location.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+
+
+
+#### Returns
+* **?string** - 

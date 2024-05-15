@@ -116,7 +116,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3469](Involvement.php#L3469-L3482)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3475](Involvement.php#L3475-L3488)
 
 ### `tp_involvement_actions`
 
@@ -138,7 +138,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3539](Involvement.php#L3539-L3554)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3545](Involvement.php#L3545-L3560)
 
 ### `tp_allow_contact`
 
@@ -148,7 +148,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3733](Involvement.php#L3733-L3733)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3739](Involvement.php#L3739-L3739)
 
 ### `tp_inv_allow_contact`
 
@@ -159,7 +159,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3746](Involvement.php#L3746-L3746)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3752](Involvement.php#L3752-L3752)
 
 ### `tp_get_involvement_type_settings`
 
@@ -203,7 +203,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 296](Meeting.php#L296-L309)
+Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 298](Meeting.php#L298-L311)
 
 ### `tp_meeting_actions`
 
@@ -225,7 +225,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 351](Meeting.php#L351-L366)
+Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 353](Meeting.php#L353-L368)
 
 ### `tp_use_default_templates`
 
@@ -269,7 +269,7 @@ Version | Description
 ------- | -----------
 `0.0.6` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1237](Partner.php#L1237-L1250)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1239](Partner.php#L1239-L1252)
 
 ### `tp_partner_actions`
 
@@ -291,7 +291,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1296](Partner.php#L1296-L1311)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1298](Partner.php#L1298-L1313)
 
 ### `tp_person_actions`
 
@@ -470,9 +470,9 @@ Version | Description
 
 Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 132](Utilities/DateFormats.php#L132-L140)
 
-### `tp_adjust_date_string`
+### `tp_adjust_date_string_short`
 
-*Allows for manipulation of the string returned as a formatted date.*
+*Allows for manipulation of the string returned as a (short) formatted date.*
 
 **Arguments**
 

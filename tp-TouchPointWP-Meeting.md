@@ -9,7 +9,7 @@ Handle meeting content, particularly RSVPs.
 * Class name: Meeting
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
 
 
 Constants
@@ -75,6 +75,14 @@ Constants
 ### MEETING_INV_ID_META_KEY
 
     const MEETING_INV_ID_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgInvId"
+
+
+
+
+
+### MEETING_LOCATION_META_KEY
+
+    const MEETING_LOCATION_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "locationName"
 
 
 
@@ -454,6 +462,56 @@ Get the time portion for the meeting end, formatted.  Null if no end is defined 
 
 
 * Visibility: **public**
+
+
+
+#### Returns
+* **?string** - 
+
+### hasGeo
+
+    bool tp\TouchPointWP\hasGeo::hasGeo()
+
+Indicates whether a map of a *single* item can be displayed.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+
+
+
+#### Returns
+* **bool** - 
+
+### asGeoIFace
+
+    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
+
+Returns a standardized stdObject, or null if not viable.
+
+Return object properties are lat, lng, human, and type.
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+
+
+#### Arguments
+* type **string** - &#039;loc&#039; for navigator location, or &#039;ip&#039; for ip address location
+
+#### Returns
+* **object|null** - 
+
+### locationName
+
+    ?string tp\TouchPointWP\hasGeo::locationName()
+
+Get the name of the location.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
 
 
 

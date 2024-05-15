@@ -50,3 +50,18 @@ Return object properties are lat, lng, human, and type.
 
 #### Returns
 * **object|null** - 
+
+### locationName
+
+    ?string tp\TouchPointWP\hasGeo::locationName()
+
+Get the name of the location.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **?string** - 
