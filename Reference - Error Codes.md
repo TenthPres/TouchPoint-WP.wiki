@@ -19,6 +19,9 @@ Data extracted from the database didn't match the expected type. This issue shou
 More than one post exist with the same Post Type and TouchPoint ID.  This is extremely unlikely.  If you encounter this
 condition, let the developers know.
 
+## 170007 - Multiple Posts Exist, Attempting to Remedy Automatically
+More than one post exist with the same Post Type and TouchPoint ID.  This happens sometimes, but can usually be corrected automatically. 
+
 # Involvements & Meetings
 
 ## 171001 - Could not find or create Post

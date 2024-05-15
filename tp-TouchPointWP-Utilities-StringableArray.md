@@ -67,11 +67,42 @@ Append to the end of the array.
 #### Returns
 * **mixed**
 
+### contains
+
+    bool tp\TouchPointWP\Utilities\StringableArray::contains(needle)
+
+Determine if the stringable array (haystack) contains the given needle
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* needle **mixed**
+#### Returns
+* **bool** - 
+
 ### __toString
 
     string tp\TouchPointWP\Utilities\StringableArray::__toString()
 
 Standard method to stringify.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 
+
+### toListString
+
+    string tp\TouchPointWP\Utilities\StringableArray::toListString()
+
+Convert the array to a list string with ampersands and such.
 
 
 

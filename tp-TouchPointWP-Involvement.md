@@ -9,7 +9,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), JsonSerializable
 
 
 Constants
@@ -362,6 +362,21 @@ Get the next meeting date/time from either the meetings or schedules.
     string[] tp\TouchPointWP\Involvement::getDivisionsStrings()
 
 Returns an array of the Involvement's Divisions, excluding those that cause it to be included.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string[]** - 
+
+### getDivisionsLinks
+
+    string[] tp\TouchPointWP\Involvement::getDivisionsLinks()
+
+Returns an array of links to the Involvement's Divisions, excluding those that cause it to be included.
 
 
 
@@ -854,6 +869,22 @@ Get notable attributes.
 #### Returns
 * **\tp\TouchPointWP\Utilities\StringableArray** - 
 
+### getRegisterButton
+
+    ?string tp\TouchPointWP\Involvement::getRegisterButton(string btnClass, bool includeRsvp)
+
+Get the HTML for the register button.  Labels depend on several settings within TouchPoint.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* btnClass **string*** includeRsvp **bool**
+#### Returns
+* **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.
+
 ### getJsInstantiationString
 
     string tp\TouchPointWP\Involvement::getJsInstantiationString()
@@ -924,6 +955,21 @@ If all objects need to be included in the JS,
 
 #### Returns
 * **mixed**
+
+### jsonSerialize
+
+    object tp\TouchPointWP\Involvement::jsonSerialize()
+
+Get the JS for instantiation.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **object** - 
 
 ### getPermalink
 

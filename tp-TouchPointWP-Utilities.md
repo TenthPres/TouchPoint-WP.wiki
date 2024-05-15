@@ -453,6 +453,23 @@ If the $newUrl is blank or null, the image is removed.
 #### Returns
 * **string** - 
 
+### forceSlugUpdate
+
+    void tp\TouchPointWP\Utilities::forceSlugUpdate(postId, newSlug)
+
+Sometimes WordPress tries to be smarter than we want it to be.
+
+THIS DOES NOT DO ANY KIND OF VALIDATION OR REPLACEMENT.  It is assumed that the input is already completely ready
+to go and won't cause collisions.
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* postId **mixed*** newSlug **mixed**
+
+
 ### checkForUpdate
 
     ?object tp\TouchPointWP\Utilities::checkForUpdate()

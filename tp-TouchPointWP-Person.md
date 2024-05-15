@@ -439,9 +439,9 @@ on page load.  (e.g. if the page contains an RSVP button)
 
 ### jsonSerialize
 
-    array tp\TouchPointWP\Person::jsonSerialize()
+    object tp\TouchPointWP\Person::jsonSerialize()
 
-Controls the information that's actually serialized for jsInstantiation
+Get the JS for instantiation.
 
 
 
@@ -450,7 +450,7 @@ Controls the information that's actually serialized for jsInstantiation
 
 
 #### Returns
-* **array** - 
+* **object** - 
 
 ### getJsInstantiationString
 
@@ -532,7 +532,7 @@ Returns the person's TouchPoint profile URL.
 
 ### arrangeNamesForPeople
 
-    ?string tp\TouchPointWP\Person::arrangeNamesForPeople(\tp\TouchPointWP\Person[]|\tp\TouchPointWP\Utilities\PersonArray people, int familyLimit)
+    ?string tp\TouchPointWP\Person::arrangeNamesForPeople(\tp\TouchPointWP\Person[]|\tp\TouchPointWP\Utilities\PersonArray people, bool asLink, int familyLimit)
 
 Take an array of Person-ish objects and return a nicely human-readable list of names.
 
@@ -544,7 +544,7 @@ Take an array of Person-ish objects and return a nicely human-readable list of n
 
 #### Arguments
 * people **tp\TouchPointWP\Person[]|[tp\TouchPointWP\Person[]](tp-TouchPointWP-Utilities-PersonArray)** - TODO make api compliant with Person object--remove coalesces.  (#120)
-* familyLimit **int**
+* asLink **bool*** familyLimit **int**
 #### Returns
 * **?string** - Returns a human-readable list of names, nicely formatted with commas and such.
 

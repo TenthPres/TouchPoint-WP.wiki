@@ -107,6 +107,22 @@ Render the grid as HTML.
 #### Returns
 * **string** - 
 
+### enqueueCalendarStyle
+
+    mixed tp\TouchPointWP\CalendarGrid::enqueueCalendarStyle()
+
+This function enqueues the stylesheet for the calendar grid.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **mixed**
+
 ### navBar
 
     string tp\TouchPointWP\CalendarGrid::navBar(bool withMonthName)

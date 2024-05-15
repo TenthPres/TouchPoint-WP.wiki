@@ -606,7 +606,7 @@ Indicates if the given post can be instantiated as the given post type.
 
     object tp\TouchPointWP\Partner::jsonSerialize()
 
-Serialize.  Mostly, manage the security requirements.
+Get the JS for instantiation.
 
 
 

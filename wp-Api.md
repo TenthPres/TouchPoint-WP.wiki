@@ -83,7 +83,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 425](Involvement.php#L425-L425)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 439](Involvement.php#L439-L439)
 
 ### `tp_use_css`
 
@@ -94,7 +94,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1439](Involvement.php#L1439-L1439)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1510](Involvement.php#L1510-L1510)
 
 ### `tp_involvement_attributes`
 
@@ -116,7 +116,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3375](Involvement.php#L3375-L3388)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3489](Involvement.php#L3489-L3502)
 
 ### `tp_involvement_actions`
 
@@ -138,7 +138,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3490](Involvement.php#L3490-L3505)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3559](Involvement.php#L3559-L3574)
 
 ### `tp_allow_contact`
 
@@ -148,7 +148,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3595](Involvement.php#L3595-L3595)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3750](Involvement.php#L3750-L3750)
 
 ### `tp_inv_allow_contact`
 
@@ -159,7 +159,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3608](Involvement.php#L3608-L3608)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3763](Involvement.php#L3763-L3763)
 
 ### `tp_get_involvement_type_settings`
 
@@ -203,7 +203,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 292](Meeting.php#L292-L305)
+Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 296](Meeting.php#L296-L309)
 
 ### `tp_meeting_actions`
 
@@ -225,7 +225,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 343](Meeting.php#L343-L358)
+Source: [./src/TouchPoint-WP\Meeting.php](Meeting.php), [line 351](Meeting.php#L351-L366)
 
 ### `tp_use_default_templates`
 
@@ -236,7 +236,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 550](Partner.php#L550-L550)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 558](Partner.php#L558-L558)
 
 ### `tp_use_css`
 
@@ -247,7 +247,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 676](Partner.php#L676-L676)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 684](Partner.php#L684-L684)
 
 ### `tp_partner_attributes`
 
@@ -269,7 +269,7 @@ Version | Description
 ------- | -----------
 `0.0.6` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1229](Partner.php#L1229-L1242)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1237](Partner.php#L1237-L1250)
 
 ### `tp_partner_actions`
 
@@ -291,7 +291,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1288](Partner.php#L1288-L1303)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1296](Partner.php#L1296-L1311)
 
 ### `tp_person_actions`
 
@@ -323,7 +323,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1769](Person.php#L1769-L1769)
+Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1786](Person.php#L1786-L1786)
 
 ### `tp_person_allow_contact`
 
@@ -333,7 +333,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `$allowed` |  | 
 
-Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1781](Person.php#L1781-L1781)
+Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1798](Person.php#L1798-L1798)
 
 ### `tp_rpt_figure_class`
 
@@ -549,7 +549,7 @@ Version | Description
 ------- | -----------
 `0.0.34` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 602](Utilities.php#L602-L613)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 603](Utilities.php#L603-L614)
 
 ### `tp_pre_standardize_html`
 
@@ -568,7 +568,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 618](Utilities.php#L618-L628)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 619](Utilities.php#L619-L629)
 
 ### `tp_standardize_h_tags_max_h`
 
@@ -579,11 +579,11 @@ Argument | Type | Description
 `2` |  | 
 `$context` |  | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 641](Utilities.php#L641-L641)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 642](Utilities.php#L642-L642)
 
 ### `tp_standardize_allowed_tags`
 
-*The allowed tags in the HTML standardization process.  Default is a set of common tags.*
+*The allowed tags in the HTML standardization process.  Default is a set of common tags, but tags such as script, style, img, and others are stripped.*
 
 **Arguments**
 
@@ -598,7 +598,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 649](Utilities.php#L649-L659)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 650](Utilities.php#L650-L660)
 
 ### `tp_post_standardize_html`
 
@@ -617,7 +617,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 665](Utilities.php#L665-L675)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 666](Utilities.php#L666-L676)
 
 
 <p align="center"><a href="https://github.com/pronamic/wp-documentor"><img src="https://cdn.jsdelivr.net/gh/pronamic/wp-documentor@main/logos/pronamic-wp-documentor.svgo-min.svg" alt="Pronamic WordPress Documentor" width="32" height="32"></a><br><em>Generated by <a href="https://github.com/pronamic/wp-documentor">Pronamic WordPress Documentor</a> <code>1.2.0</code></em><p>

@@ -110,7 +110,7 @@ Get a string for the period between $start and $end.
 
 ### DurationToStringArray
 
-    array|string[] tp\TouchPointWP\Utilities\DateFormats::DurationToStringArray(?\DateTimeInterface start, ?\DateTimeInterface end, bool multiDay, bool allDay)
+    array|string[] tp\TouchPointWP\Utilities\DateFormats::DurationToStringArray(?\DateTimeInterface start, ?\DateTimeInterface end, ?bool multiDay, ?bool allDay)
 
 Takes a start and end and returns one or two strings that are intended for use in a Meeting's Notable Attributes,
 but can be used for other similar cases.
@@ -122,6 +122,6 @@ but can be used for other similar cases.
 
 
 #### Arguments
-* start **?\DateTimeInterface*** end **?\DateTimeInterface*** multiDay **bool*** allDay **bool**
+* start **?\DateTimeInterface*** end **?\DateTimeInterface*** multiDay **?bool*** allDay **?bool**
 #### Returns
 * **array|string[]** - 

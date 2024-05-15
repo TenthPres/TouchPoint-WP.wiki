@@ -34,3 +34,18 @@ Methods
 
 #### Returns
 * **mixed**
+
+### toLinks
+
+    string tp\TouchPointWP\Utilities\PersonArray::toLinks()
+
+Get the list of people, as a human-readable list of people, with links to their author pages.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 

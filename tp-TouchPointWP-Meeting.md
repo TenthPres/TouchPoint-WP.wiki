@@ -318,7 +318,7 @@ Gets a TouchPoint item ID number, regardless of what type of object this is.
 
 ### getRsvpButton
 
-    string tp\TouchPointWP\Meeting::getRsvpButton(btnClass)
+    string tp\TouchPointWP\Meeting::getRsvpButton(string btnClass)
 
 
 
@@ -328,7 +328,7 @@ Gets a TouchPoint item ID number, regardless of what type of object this is.
 
 
 #### Arguments
-* btnClass **mixed**
+* btnClass **string**
 #### Returns
 * **string** - 
 
@@ -477,6 +477,21 @@ If all objects need to be included in the JS,
 
 #### Returns
 * **mixed**
+
+### jsonSerialize
+
+    object tp\TouchPointWP\Meeting::jsonSerialize()
+
+Get the JS for instantiation.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **object** - 
 
 ### post_id
 

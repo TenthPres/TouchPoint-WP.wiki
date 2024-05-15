@@ -3,7 +3,7 @@ tp\TouchPointWP\RegistrationType
 
 an enum.
 
-TODO 8.1: convert to enum
+TODO PHP 8.1: convert to enum
 
 
 * Class name: RegistrationType
