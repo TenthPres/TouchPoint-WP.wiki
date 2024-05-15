@@ -83,7 +83,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 439](Involvement.php#L439-L439)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 438](Involvement.php#L438-L438)
 
 ### `tp_use_css`
 
@@ -94,7 +94,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1510](Involvement.php#L1510-L1510)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1492](Involvement.php#L1492-L1492)
 
 ### `tp_involvement_attributes`
 
@@ -116,7 +116,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3489](Involvement.php#L3489-L3502)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3469](Involvement.php#L3469-L3482)
 
 ### `tp_involvement_actions`
 
@@ -138,7 +138,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3559](Involvement.php#L3559-L3574)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3539](Involvement.php#L3539-L3554)
 
 ### `tp_allow_contact`
 
@@ -148,7 +148,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3750](Involvement.php#L3750-L3750)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3733](Involvement.php#L3733-L3733)
 
 ### `tp_inv_allow_contact`
 
@@ -159,7 +159,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3763](Involvement.php#L3763-L3763)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3746](Involvement.php#L3746-L3746)
 
 ### `tp_get_involvement_type_settings`
 
@@ -431,7 +431,7 @@ Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.ph
 ### `tp_adjust_time_range_string`
 
 *Allows for manipulation of a time range string.  For example, combined with `tp_adjust_time_string`, you
-can change a range of 1:00pm - 2:00pm to 1pm - 2pm.*
+can change a range of 1:00pm - 2:00pm to 1-2pm.*
 
 **Arguments**
 

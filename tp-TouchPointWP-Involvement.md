@@ -327,21 +327,6 @@ when the content is cached.  (10x faster or more)
 #### Returns
 * **?string** - 
 
-### Meeting
-
-    ?\tp\TouchPointWP\Meeting tp\TouchPointWP\Involvement::Meeting()
-
-If this post can also be a single meeting, return that meeting.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **?\tp\TouchPointWP\Meeting** - 
-
 ### nextMeeting
 
     \tp\TouchPointWP\Utilities\DateTimeExtended|null tp\TouchPointWP\Involvement::nextMeeting()
