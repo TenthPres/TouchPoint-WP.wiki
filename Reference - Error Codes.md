@@ -22,6 +22,11 @@ condition, let the developers know.
 ## 170007 - Multiple Posts Exist, Attempting to Remedy Automatically
 More than one post exist with the same Post Type and TouchPoint ID.  This happens sometimes, but can usually be corrected automatically. 
 
+## 170008 - Image import appears to have gotten stuck.
+Sometimes large images, or plugins that handle images, can cause the import process to timeout.  This error appears if 
+this seems to have happened recently. Image updates are disabled until this issue is resolved.  Get in touch with the 
+plugin developers for help troubleshooting this issue. 
+
 # Involvements & Meetings
 
 ## 171001 - Could not find or create Post
