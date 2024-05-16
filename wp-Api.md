@@ -83,7 +83,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 438](Involvement.php#L438-L438)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 443](Involvement.php#L443-L443)
 
 ### `tp_use_css`
 
@@ -94,7 +94,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1492](Involvement.php#L1492-L1492)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 1503](Involvement.php#L1503-L1503)
 
 ### `tp_involvement_attributes`
 
@@ -116,7 +116,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3475](Involvement.php#L3475-L3488)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3486](Involvement.php#L3486-L3499)
 
 ### `tp_involvement_actions`
 
@@ -138,7 +138,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3545](Involvement.php#L3545-L3560)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3556](Involvement.php#L3556-L3571)
 
 ### `tp_allow_contact`
 
@@ -148,7 +148,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3739](Involvement.php#L3739-L3739)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3750](Involvement.php#L3750-L3750)
 
 ### `tp_inv_allow_contact`
 
@@ -159,7 +159,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3752](Involvement.php#L3752-L3752)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3763](Involvement.php#L3763-L3763)
 
 ### `tp_get_involvement_type_settings`
 
@@ -236,7 +236,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 558](Partner.php#L558-L558)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 573](Partner.php#L573-L573)
 
 ### `tp_use_css`
 
@@ -247,7 +247,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 684](Partner.php#L684-L684)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 699](Partner.php#L699-L699)
 
 ### `tp_partner_attributes`
 
@@ -269,7 +269,7 @@ Version | Description
 ------- | -----------
 `0.0.6` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1239](Partner.php#L1239-L1252)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1259](Partner.php#L1259-L1272)
 
 ### `tp_partner_actions`
 
@@ -291,7 +291,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1298](Partner.php#L1298-L1313)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1318](Partner.php#L1318-L1333)
 
 ### `tp_person_actions`
 
@@ -377,7 +377,7 @@ Argument | Type | Description
 `true` |  | 
 `$action` |  | 
 
-Source: [./src/TouchPoint-WP\TouchPointWP.php](TouchPointWP.php), [line 2399](TouchPointWP.php#L2399-L2399)
+Source: [./src/TouchPoint-WP\TouchPointWP.php](TouchPointWP.php), [line 2431](TouchPointWP.php#L2431-L2431)
 
 ### `tp_settings_fields`
 
@@ -449,7 +449,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 57](Utilities/DateFormats.php#L57-L69)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 58](Utilities/DateFormats.php#L58-L70)
 
 ### `tp_adjust_date_string`
 
@@ -468,7 +468,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 132](Utilities/DateFormats.php#L132-L140)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 133](Utilities/DateFormats.php#L133-L141)
 
 ### `tp_adjust_date_string_short`
 
@@ -487,7 +487,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 204](Utilities/DateFormats.php#L204-L212)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 205](Utilities/DateFormats.php#L205-L213)
 
 ### `tp_custom_color_function`
 
@@ -549,7 +549,7 @@ Version | Description
 ------- | -----------
 `0.0.34` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 603](Utilities.php#L603-L614)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 615](Utilities.php#L615-L626)
 
 ### `tp_pre_standardize_html`
 
@@ -568,7 +568,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 619](Utilities.php#L619-L629)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 631](Utilities.php#L631-L641)
 
 ### `tp_standardize_h_tags_max_h`
 
@@ -579,7 +579,7 @@ Argument | Type | Description
 `2` |  | 
 `$context` |  | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 642](Utilities.php#L642-L642)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 654](Utilities.php#L654-L654)
 
 ### `tp_standardize_allowed_tags`
 
@@ -598,7 +598,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 650](Utilities.php#L650-L660)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 662](Utilities.php#L662-L672)
 
 ### `tp_post_standardize_html`
 
@@ -617,7 +617,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | 
 
-Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 666](Utilities.php#L666-L676)
+Source: [./src/TouchPoint-WP\Utilities.php](Utilities.php), [line 678](Utilities.php#L678-L688)
 
 
 <p align="center"><a href="https://github.com/pronamic/wp-documentor"><img src="https://cdn.jsdelivr.net/gh/pronamic/wp-documentor@main/logos/pronamic-wp-documentor.svgo-min.svg" alt="Pronamic WordPress Documentor" width="32" height="32"></a><br><em>Generated by <a href="https://github.com/pronamic/wp-documentor">Pronamic WordPress Documentor</a> <code>1.2.0</code></em><p>

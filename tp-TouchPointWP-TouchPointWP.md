@@ -215,6 +215,14 @@ Constants
 
 
 
+### MAX_API_CALLS
+
+    const MAX_API_CALLS = 20
+
+
+
+
+
 Properties
 ----------
 

@@ -27,6 +27,10 @@ Sometimes large images, or plugins that handle images, can cause the import proc
 this seems to have happened recently. Image updates are disabled until this issue is resolved.  Get in touch with the 
 plugin developers for help troubleshooting this issue. 
 
+## 170009 - TouchPoint has received too many requests.
+TouchPoint is imposing rate limiting because it has received an unusually high number of requests.  This will likely pass
+in a few moments. 
+
 # Involvements & Meetings
 
 ## 171001 - Could not find or create Post
