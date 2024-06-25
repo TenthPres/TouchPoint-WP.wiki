@@ -58,7 +58,8 @@ Argument | Type | Description
 
 Version | Description
 ------- | -----------
-`0.0.2` | 
+`0.0.90` | Deprecated
+`0.0.2` | Added
 
 Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 70](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L70-L79)
 
@@ -443,7 +444,7 @@ Argument | Type | Description
 
 Version | Description
 ------- | -----------
-`0.0.90` | 
+`0.0.90` | Added
 
 Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1226](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1226-L1231)
 
@@ -478,7 +479,7 @@ Argument | Type | Description
 
 Version | Description
 ------- | -----------
-`0.0.34` | 
+`0.0.34` | Added
 
 Source: [src/TouchPoint-WP/Utilities/DateFormats.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/DateFormats.php), [line 27](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/DateFormats.php#L27-L35)
 
