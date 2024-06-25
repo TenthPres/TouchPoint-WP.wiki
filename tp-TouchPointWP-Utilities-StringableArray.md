@@ -69,7 +69,7 @@ Append to the end of the array.
 
 ### contains
 
-    bool tp\TouchPointWP\Utilities\StringableArray::contains(needle)
+    bool tp\TouchPointWP\Utilities\StringableArray::contains(mixed needle)
 
 Determine if the stringable array (haystack) contains the given needle
 

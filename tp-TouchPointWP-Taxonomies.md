@@ -176,7 +176,7 @@ removes any items that are no longer present in the list.
 
 ### getTaxTermId
 
-    ?int tp\TouchPointWP\Taxonomies::getTaxTermId(taxonomy, value)
+    ?int tp\TouchPointWP\Taxonomies::getTaxTermId(mixed taxonomy, mixed value)
 
 Get the term id for a given taxonomy and value.
 
@@ -195,7 +195,7 @@ Get the term id for a given taxonomy and value.
 
 ### getTermsClauses
 
-    mixed tp\TouchPointWP\Taxonomies::getTermsClauses(clauses, taxonomy, args)
+    mixed tp\TouchPointWP\Taxonomies::getTermsClauses(mixed clauses, mixed taxonomy, mixed args)
 
 Filter to add a tp_post_type option to get_terms that takes either a string of one post type or an array of post
 types.
@@ -207,14 +207,16 @@ types.
 
 
 #### Arguments
-* clauses **mixed*** taxonomy **mixed*** args **mixed** - Hat tip https://dfactory.eu/wp-how-to-get-terms-post-type/
+* clauses **mixed*** taxonomy **mixed*** args **mixed** - 
+
+Hat tip https://dfactory.eu/wp-how-to-get-terms-post-type/
 
 #### Returns
 * **mixed** - 
 
 ### insertTerms
 
-    void tp\TouchPointWP\Taxonomies::insertTerms(?\tp\TouchPointWP\TouchPointWP instance)
+    void tp\TouchPointWP\Taxonomies::insertTerms(?\tp\TouchPointWP\TouchPointWP|string instance)
 
 Insert the terms for the registered taxonomies.  (This is supposed to happen a while after the taxonomies are
 loaded.)
@@ -226,7 +228,8 @@ loaded.)
 
 
 #### Arguments
-* instance **?\tp\TouchPointWP\TouchPointWP**
+* instance **?\tp\TouchPointWP\TouchPointWP|string** - Default value for init call may be null or &#039;&#039;.
+
 
 
 ### termExists

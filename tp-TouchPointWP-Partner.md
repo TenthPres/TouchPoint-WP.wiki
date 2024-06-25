@@ -424,7 +424,7 @@ Register scripts and styles to be used on display pages.
 
 ### filterPublishDate
 
-    string tp\TouchPointWP\Partner::filterPublishDate(theDate, format, post)
+    string tp\TouchPointWP\Partner::filterPublishDate(mixed theDate, mixed format, mixed post)
 
 Replace the date with information that's relevant
 
@@ -441,7 +441,7 @@ Replace the date with information that's relevant
 
 ### filterAuthor
 
-    string tp\TouchPointWP\Partner::filterAuthor(author)
+    string tp\TouchPointWP\Partner::filterAuthor(mixed author)
 
 Prevents the author from being shown
 
@@ -667,39 +667,6 @@ Get the name of the location.
 #### Returns
 * **?string** - 
 
-### requireAllObjectsInJs
-
-    mixed tp\TouchPointWP\Partner::requireAllObjectsInJs(bool require)
-
-If all objects need to be included in the JS,
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* require **bool** - Whether all objects should be required.  Almost always should be left with the default.
-
-#### Returns
-* **mixed**
-
-### ExtraValues
-
-    ?\tp\TouchPointWP\ExtraValueHandler tp\TouchPointWP\Partner::ExtraValues()
-
-
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **?\tp\TouchPointWP\ExtraValueHandler** - 
-
 ### post_id
 
     int tp\TouchPointWP\PostTypeCapable::post_id()
@@ -731,3 +698,36 @@ Get the link for the post.
 
 #### Returns
 * **string** - 
+
+### ExtraValues
+
+    ?\tp\TouchPointWP\ExtraValueHandler tp\TouchPointWP\Partner::ExtraValues()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **?\tp\TouchPointWP\ExtraValueHandler** - 
+
+### requireAllObjectsInJs
+
+    mixed tp\TouchPointWP\Partner::requireAllObjectsInJs(bool require)
+
+If all objects need to be included in the JS,
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* require **bool** - Whether all objects should be required.  Almost always should be left with the default.
+
+#### Returns
+* **mixed**

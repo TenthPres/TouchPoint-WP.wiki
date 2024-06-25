@@ -78,7 +78,7 @@ Methods
 
 ### __construct
 
-    mixed tp\TouchPointWP\InvolvementMembership::__construct(pid, iid)
+    mixed tp\TouchPointWP\InvolvementMembership::__construct(mixed pid, mixed iid)
 
 
 

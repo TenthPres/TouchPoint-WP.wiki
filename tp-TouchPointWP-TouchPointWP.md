@@ -337,7 +337,7 @@ Indicates that the current request is being processed through the API.
 
 ### cronAdd15Minutes
 
-    mixed tp\TouchPointWP\TouchPointWP::cronAdd15Minutes(schedules)
+    mixed tp\TouchPointWP\TouchPointWP::cronAdd15Minutes(mixed schedules)
 
 
 
@@ -579,7 +579,7 @@ Compare the version numbers to determine if a migration is needed.
 
 ### load
 
-    \tp\TouchPointWP\TouchPointWP tp\TouchPointWP\TouchPointWP::load(file)
+    \tp\TouchPointWP\TouchPointWP tp\TouchPointWP\TouchPointWP::load(mixed file)
 
 Load the settings, connect the references, and check that there aren't pending migrations.
 

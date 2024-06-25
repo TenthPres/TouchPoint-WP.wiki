@@ -168,14 +168,15 @@ Get a random string with a timestamp on the end.
 provided.
 
 #### Returns
-* **string|bool** - Returns true if the key is valid.
+* **string|bool** - 
+Returns true if the key is valid.
 Returns false is the key is invalid.
 Returns a new key if the provided key is valid, but expired. (Does not send it to the server -- that needs to be
     handled separately.)
 
 ### replaceApiKey
 
-    string tp\TouchPointWP\Auth::replaceApiKey(host)
+    string tp\TouchPointWP\Auth::replaceApiKey(mixed host)
 
 Generates a key and saves it.
 

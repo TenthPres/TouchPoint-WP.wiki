@@ -128,7 +128,7 @@ Methods
 
 ### fromQueryResult
 
-    \tp\TouchPointWP\Person|\tp\TouchPointWP\TouchPointWP_Exception tp\TouchPointWP\Person::fromQueryResult(queryResult)
+    \tp\TouchPointWP\Person|\tp\TouchPointWP\TouchPointWP_Exception tp\TouchPointWP\Person::fromQueryResult(mixed queryResult)
 
 
 
@@ -145,7 +145,7 @@ Methods
 
 ### fromId
 
-    \tp\TouchPointWP\Person|null tp\TouchPointWP\Person::fromId(id)
+    \tp\TouchPointWP\Person|null tp\TouchPointWP\Person::fromId(mixed id)
 
 Get a person from a WordPress User ID
 
@@ -180,7 +180,7 @@ Get a person from a TouchPoint PeopleID
 
 ### from
 
-    \tp\TouchPointWP\Person|null tp\TouchPointWP\Person::from(field, value)
+    \tp\TouchPointWP\Person|null tp\TouchPointWP\Person::from(mixed field, mixed value)
 
 
 
@@ -317,7 +317,7 @@ email, WP_User object, WP_Post object, or WP_Comment object.
 
 ### userContactMethods
 
-    string[] tp\TouchPointWP\Person::userContactMethods(methods)
+    string[] tp\TouchPointWP\Person::userContactMethods(mixed methods)
 
 Controls the list of Contact Methods visible on the wp-admin/user-edit view.  Allows admins to add/edit
 TouchPoint People IDs. Array is keyed on the Meta name.
@@ -582,11 +582,11 @@ Objects must have a FamilyId or familyId field.  TODO standardize...   (#120)
 
 ### ident
 
-    array tp\TouchPointWP\Person::ident(inputData)
+    array tp\TouchPointWP\Person::ident(mixed inputData)
 
 Make the API call to get family members, store the results to the Session, and return them.
 
-
+This is used for both formal and informal auth.  Email addresses should be checked for spam likelihood before this point.
 
 * Visibility: **public**
 * This method is **static**.
@@ -667,6 +667,21 @@ Get an Extra Value.
 #### Returns
 * **mixed** - The value of the extra value.  Returns null if it doesn&#039;t exist.
 
+### ExtraValues
+
+    ?\tp\TouchPointWP\ExtraValueHandler tp\TouchPointWP\Person::ExtraValues()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **?\tp\TouchPointWP\ExtraValueHandler** - 
+
 ### requireAllObjectsInJs
 
     mixed tp\TouchPointWP\Person::requireAllObjectsInJs(bool require)
@@ -684,18 +699,3 @@ If all objects need to be included in the JS,
 
 #### Returns
 * **mixed**
-
-### ExtraValues
-
-    ?\tp\TouchPointWP\ExtraValueHandler tp\TouchPointWP\Person::ExtraValues()
-
-
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **?\tp\TouchPointWP\ExtraValueHandler** - 

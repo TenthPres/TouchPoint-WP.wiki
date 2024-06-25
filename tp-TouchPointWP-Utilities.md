@@ -278,7 +278,7 @@ Convert a list (string or array) to an int array.  Strips out non-numerics and e
 
 ### getPostContentWithShortcode
 
-    object[] tp\TouchPointWP\Utilities::getPostContentWithShortcode(shortcode)
+    object[] tp\TouchPointWP\Utilities::getPostContentWithShortcode(mixed shortcode)
 
 Gets the post content for all posts that contain a particular shortcode.
 
@@ -289,7 +289,9 @@ Gets the post content for all posts that contain a particular shortcode.
 
 
 #### Arguments
-* shortcode **mixed** - TODO MULTI: does not update for all sites in the network.
+* shortcode **mixed** - 
+
+TODO MULTI: does not update for all sites in the network.
 
 #### Returns
 * **object[]** - 
@@ -368,7 +370,7 @@ Generates a Microsoft-friendly globally unique identifier (Guid).
 
 ### var_dump_expandable
 
-    void tp\TouchPointWP\Utilities::var_dump_expandable(args)
+    void tp\TouchPointWP\Utilities::var_dump_expandable(mixed args)
 
 Do a var_dump, but within a container that can be expanded or contracted.
 
@@ -455,7 +457,7 @@ If the $newUrl is blank or null, the image is removed.
 
 ### forceSlugUpdate
 
-    void tp\TouchPointWP\Utilities::forceSlugUpdate(postId, newSlug)
+    void tp\TouchPointWP\Utilities::forceSlugUpdate(mixed postId, mixed newSlug)
 
 Sometimes WordPress tries to be smarter than we want it to be.
 

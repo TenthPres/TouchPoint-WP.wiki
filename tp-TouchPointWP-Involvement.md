@@ -707,7 +707,7 @@ Return object properties are lat, lng, human, and type.
 
 ### filterPublishDate
 
-    mixed tp\TouchPointWP\Involvement::filterPublishDate(theDate, format, post)
+    mixed tp\TouchPointWP\Involvement::filterPublishDate(mixed theDate, mixed format, mixed post)
 
 Replace the date with the schedule summary
 
@@ -724,7 +724,7 @@ Replace the date with the schedule summary
 
 ### filterAuthor
 
-    string tp\TouchPointWP\Involvement::filterAuthor(author)
+    string tp\TouchPointWP\Involvement::filterAuthor(mixed author)
 
 Replace the author with the leaders
 
@@ -855,7 +855,8 @@ Get the HTML for the register button.  Labels depend on several settings within 
 
 
 #### Arguments
-* btnClass **string*** includeRsvp **bool**
+* btnClass **string** - Class names
+* includeRsvp **bool**
 #### Returns
 * **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.
 
@@ -928,6 +929,68 @@ Get the name of the location.
 #### Returns
 * **?string** - 
 
+### post_id
+
+    int tp\TouchPointWP\PostTypeCapable::post_id()
+
+Get the Post_id.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **int** - 
+
+### permalink
+
+    string tp\TouchPointWP\PostTypeCapable::permalink()
+
+Get the link for the post.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **string** - 
+
+### getPermalink
+
+    string tp\TouchPointWP\Involvement::getPermalink()
+
+Returns the permalink corresponding to the JSON-LD object.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **string** - 
+
+### printJsonLd
+
+    void tp\TouchPointWP\Involvement::printJsonLd()
+
+Print the full JSON-LD info, including script tags.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
+
 ### requireAllObjectsInJs
 
     mixed tp\TouchPointWP\Involvement::requireAllObjectsInJs(bool require)
@@ -960,65 +1023,3 @@ Get the JS for instantiation.
 
 #### Returns
 * **object** - 
-
-### getPermalink
-
-    string tp\TouchPointWP\Involvement::getPermalink()
-
-Returns the permalink corresponding to the JSON-LD object.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **string** - 
-
-### printJsonLd
-
-    void tp\TouchPointWP\Involvement::printJsonLd()
-
-Print the full JSON-LD info, including script tags.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-
-### post_id
-
-    int tp\TouchPointWP\PostTypeCapable::post_id()
-
-Get the Post_id.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **int** - 
-
-### permalink
-
-    string tp\TouchPointWP\PostTypeCapable::permalink()
-
-Get the link for the post.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **string** - 

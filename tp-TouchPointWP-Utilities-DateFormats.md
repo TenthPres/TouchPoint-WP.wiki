@@ -37,6 +37,23 @@ Get a string for a single given DateTime.
 #### Returns
 * **string** - 
 
+### timestampAndOffset
+
+    int tp\TouchPointWP\Utilities\DateFormats::timestampAndOffset(?\DateTimeInterface dt)
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* dt **?\DateTimeInterface**
+#### Returns
+* **int** - 
+
 ### TimeRangeStringFormatted
 
     string tp\TouchPointWP\Utilities\DateFormats::TimeRangeStringFormatted(\DateTimeInterface startDt, \DateTimeInterface endDt)

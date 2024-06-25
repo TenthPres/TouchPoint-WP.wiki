@@ -116,7 +116,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3486](Involvement.php#L3486-L3499)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3492](Involvement.php#L3492-L3505)
 
 ### `tp_involvement_actions`
 
@@ -138,7 +138,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3556](Involvement.php#L3556-L3571)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3562](Involvement.php#L3562-L3577)
 
 ### `tp_allow_contact`
 
@@ -148,7 +148,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3750](Involvement.php#L3750-L3750)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3760](Involvement.php#L3760-L3760)
 
 ### `tp_inv_allow_contact`
 
@@ -159,7 +159,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3763](Involvement.php#L3763-L3763)
+Source: [./src/TouchPoint-WP\Involvement.php](Involvement.php), [line 3773](Involvement.php#L3773-L3773)
 
 ### `tp_get_involvement_type_settings`
 
@@ -269,7 +269,7 @@ Version | Description
 ------- | -----------
 `0.0.6` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1259](Partner.php#L1259-L1272)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1261](Partner.php#L1261-L1274)
 
 ### `tp_partner_actions`
 
@@ -291,7 +291,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | 
 
-Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1318](Partner.php#L1318-L1333)
+Source: [./src/TouchPoint-WP\Partner.php](Partner.php), [line 1320](Partner.php#L1320-L1335)
 
 ### `tp_person_actions`
 
@@ -323,7 +323,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `true` |  | 
 
-Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1786](Person.php#L1786-L1786)
+Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1792](Person.php#L1792-L1792)
 
 ### `tp_person_allow_contact`
 
@@ -333,7 +333,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `$allowed` |  | 
 
-Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1798](Person.php#L1798-L1798)
+Source: [./src/TouchPoint-WP\Person.php](Person.php), [line 1804](Person.php#L1804-L1804)
 
 ### `tp_rpt_figure_class`
 
@@ -377,7 +377,7 @@ Argument | Type | Description
 `true` |  | 
 `$action` |  | 
 
-Source: [./src/TouchPoint-WP\TouchPointWP.php](TouchPointWP.php), [line 2431](TouchPointWP.php#L2431-L2431)
+Source: [./src/TouchPoint-WP\TouchPointWP.php](TouchPointWP.php), [line 2446](TouchPointWP.php#L2446-L2446)
 
 ### `tp_settings_fields`
 
@@ -405,7 +405,7 @@ Source: [./src/TouchPoint-WP\TouchPointWP_Settings.php](TouchPointWP_Settings.ph
 
 Argument | Type | Description
 -------- | ---- | -----------
-`$settings` | `array` | The settings array.  Default values below.
+`$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,
 
 Source: [./src/TouchPoint-WP\TouchPointWP_Settings.php](TouchPointWP_Settings.php), [line 1314](TouchPointWP_Settings.php#L1314-L1330)
 
@@ -449,7 +449,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 58](Utilities/DateFormats.php#L58-L70)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 73](Utilities/DateFormats.php#L73-L85)
 
 ### `tp_adjust_date_string`
 
@@ -468,7 +468,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 133](Utilities/DateFormats.php#L133-L141)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 148](Utilities/DateFormats.php#L148-L156)
 
 ### `tp_adjust_date_string_short`
 
@@ -487,7 +487,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | 
 
-Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 205](Utilities/DateFormats.php#L205-L213)
+Source: [./src/TouchPoint-WP\Utilities\DateFormats.php](Utilities/DateFormats.php), [line 220](Utilities/DateFormats.php#L220-L228)
 
 ### `tp_custom_color_function`
 

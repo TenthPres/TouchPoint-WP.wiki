@@ -52,7 +52,7 @@ Create an exception, and log it where it can be reported to the TouchPoint-WP De
 
 ### debugLog
 
-    void tp\TouchPointWP\TouchPointWP_Exception::debugLog(code, file, line, message)
+    void tp\TouchPointWP\TouchPointWP_Exception::debugLog(mixed code, mixed file, mixed line, mixed message)
 
 
 

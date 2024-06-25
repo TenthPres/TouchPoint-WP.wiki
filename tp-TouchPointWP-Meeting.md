@@ -518,6 +518,38 @@ Get the name of the location.
 #### Returns
 * **?string** - 
 
+### post_id
+
+    int tp\TouchPointWP\PostTypeCapable::post_id()
+
+Get the Post_id.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **int** - 
+
+### permalink
+
+    string tp\TouchPointWP\PostTypeCapable::permalink()
+
+Get the link for the post.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+
+#### Returns
+* **string** - 
+
 ### requireAllObjectsInJs
 
     mixed tp\TouchPointWP\Meeting::requireAllObjectsInJs(bool require)
@@ -550,35 +582,3 @@ Get the JS for instantiation.
 
 #### Returns
 * **object** - 
-
-### post_id
-
-    int tp\TouchPointWP\PostTypeCapable::post_id()
-
-Get the Post_id.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **int** - 
-
-### permalink
-
-    string tp\TouchPointWP\PostTypeCapable::permalink()
-
-Get the link for the post.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **string** - 
