@@ -10,6 +10,7 @@ There are separate pages for each major feature.
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
 - [SQL Reports](Reports)
+- [Events Calendar from Meetings](Meeting-Calendar) (Beta)
 - [Events Calendar Integration](Events-Calendar-Integration) (Deprecated)
 
 ## Advanced Topics
