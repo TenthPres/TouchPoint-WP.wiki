@@ -61,7 +61,7 @@ Version | Description
 `0.0.90` | Deprecated
 `0.0.2` | Added
 
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 89](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L89-L98)
+Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 134](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L134-L143)
 
 
 
@@ -82,43 +82,7 @@ Version | Description
 `0.0.90` | Deprecated
 `0.0.3` | Added
 
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 139](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L139-L148)
-
-
-
-### `tp_app_events_content`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$content` |  | 
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | Added and Deprecated.  Will be removed once v2.0 apps are no longer in use, as this won't be necessary for 3.0+.
-
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 191](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L191-L299)
-
-
-
-### `tp_app_events_css_url`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$cssUrl` |  | 
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | Added and Deprecated.  Will be removed once v2.0 apps are no longer in use, as this won't be necessary for 3.0+.
-
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 191](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L191-L340)
+Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 183](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L183-L192)
 
 
 
