@@ -1,7 +1,7 @@
 tp\TouchPointWP\EventsCalendar
 ===============
 
-Provides an interface to bridge the gap between The Events Calendar plugin (by ModernTribe) and the TouchPoint
+Provides an interface to bridge the gap between The Events Calendar plugin (by Modern Tribe) and the TouchPoint
 mobile app.
 
 
