@@ -102,7 +102,7 @@ Standard method to stringify.
 
     string tp\TouchPointWP\Utilities\StringableArray::join(string|null separator)
 
-
+Link the items together with a given separator, which may be different from the separator used in the constructor.
 
 
 
