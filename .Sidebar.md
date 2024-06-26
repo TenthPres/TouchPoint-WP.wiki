@@ -6,7 +6,7 @@ Features
 - [Outreach Partners](Outreach-Partners)
 - [SQL Reports](Reports)
 - [Events Calendar from Meetings](Meeting-Calendar) (Beta)
-- [Events Calendar Integration](Events-Calendar-Integration) (Deprecated)
+- [Events Calendar Plugin Integration](Events-Calendar-Integration) (Deprecated)
 
 
 [WordPress Hooks](wp-Api)

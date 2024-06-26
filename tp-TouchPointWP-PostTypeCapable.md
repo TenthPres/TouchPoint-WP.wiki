@@ -87,7 +87,7 @@ Get notable attributes.
 
 ### getActionButtons
 
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string context, string btnClass, bool withTouchPointLink)
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
 
 
 
@@ -98,9 +98,10 @@ Get notable attributes.
 
 
 #### Arguments
-* context **string** - A string that gives filters some context for where the request is coming from
+* context **string|null** - A string that gives filters some context for where the request is coming from
 * btnClass **string** - HTML class names to put into the buttons/links
 * withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
+* absoluteLinks **bool** - Set true to make the links absolute, so they work from apps or emails.
 
 #### Returns
 * **\tp\TouchPointWP\Utilities\StringableArray** - 

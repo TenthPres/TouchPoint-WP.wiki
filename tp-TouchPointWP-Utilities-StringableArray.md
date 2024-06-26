@@ -98,6 +98,22 @@ Standard method to stringify.
 #### Returns
 * **string** - 
 
+### join
+
+    string tp\TouchPointWP\Utilities\StringableArray::join(string|null separator)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* separator **string|null**
+#### Returns
+* **string** - 
+
 ### toListString
 
     string tp\TouchPointWP\Utilities\StringableArray::toListString()

@@ -13,3 +13,10 @@ by enabling this, when an Involvement is imported from TouchPoint, all of its me
 To show and feature an event on the calendar, go to the Involvement's page in TouchPoint > Registration > Mobile/Sites 
 and check the box for "Show in Sites".  Photos from this page will also be imported.  When the next synchronization of involvements happens overnight, any meetings 
 for these involvements will be featured on the calendar. 
+
+## For Mobile App Version 2
+
+If your church is still on mobile app version 2, you can still have your app events list be automatically synced from 
+TouchPoint Meetings.  To do this, simply enable the Meeting Calendar as described above, and then go to the "App 2.0
+Calendar" tab in the TouchPoint-WP settings.  From there, you'll get a link that you can put into the TouchPoint App 
+management interface. This will allow the app to pull in the events from the calendar matching your website. 
