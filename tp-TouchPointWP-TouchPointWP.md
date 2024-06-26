@@ -888,6 +888,22 @@ Indicates that Tribe Calendar is enabled.
 #### Returns
 * **bool** - 
 
+### useTribeOrMeetingCalendars
+
+    bool tp\TouchPointWP\TouchPointWP::useTribeOrMeetingCalendars()
+
+Indicates that a calendar function is available, especially for the 2.0 mobile app option.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **bool** - 
+
 ### orderHierarchicalTerms
 
     \WP_Term[] tp\TouchPointWP\TouchPointWP::orderHierarchicalTerms(\WP_Term[] terms, bool noChildlessParents)

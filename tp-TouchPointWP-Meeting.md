@@ -168,6 +168,21 @@ Create relevant objects from a given post
 #### Returns
 * **?\tp\TouchPointWP\PostTypeCapable** - 
 
+### involvementId
+
+    int tp\TouchPointWP\Meeting::involvementId()
+
+Get the involvement ID (without necessarily instantiating the Involvement)
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **int** - 
+
 ### involvement
 
     mixed tp\TouchPointWP\Meeting::involvement()
@@ -182,6 +197,38 @@ Get the Involvement object associated with this Meeting.
 
 #### Returns
 * **mixed**
+
+### scheduleString
+
+    ?string tp\TouchPointWP\Meeting::scheduleString(string join)
+
+Get the human-readable schedule for the meeting as a string.  If multiple elements exist, they will be joined by
+$join.  Returns null if the schedule string is unavailable for some reason.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* join **string**
+#### Returns
+* **?string** - 
+
+### scheduleStringArray
+
+    array tp\TouchPointWP\Meeting::scheduleStringArray()
+
+Get the human-readable schedule for the meeting as a string or set of strings in an array.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **array** - 
 
 ### notableAttributes
 
