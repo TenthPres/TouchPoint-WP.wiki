@@ -88,43 +88,37 @@ Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/Touc
 
 ### `tp_app_events_content`
 
-*Allows for manipulation of the html returned to the calendar feature of 2.0 Mobile apps.*
-
 **Arguments**
 
 Argument | Type | Description
 -------- | ---- | -----------
-`$content` | `string` | The html thus far.
+`$content` |  | 
 
 **Changelog**
 
 Version | Description
 ------- | -----------
-`0.0.90` | Deprecated
-`0.0.2` | Added
+`0.0.90` | Added and Deprecated.  Will be removed once v2.0 apps are no longer in use, as this won't be necessary for 3.0+.
 
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 299](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L299-L309)
+Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 191](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L191-L299)
 
 
 
 ### `tp_app_events_css_url`
 
-*Insert a CSS file into all event content for mobile 2.0 app.*
-
 **Arguments**
 
 Argument | Type | Description
 -------- | ---- | -----------
-`$cssUrl` | `string` | The url for a CSS file.  By default, one provided with the plugin is used.
+`$cssUrl` |  | 
 
 **Changelog**
 
 Version | Description
 ------- | -----------
-`0.0.90` | Deprecated
-`0.0.3` | Added
+`0.0.90` | Added and Deprecated.  Will be removed once v2.0 apps are no longer in use, as this won't be necessary for 3.0+.
 
-Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 350](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L350-L360)
+Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php), [line 191](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/EventsCalendar.php#L191-L340)
 
 
 
