@@ -4,6 +4,9 @@ that, too.)
 
 There are separate pages for each major feature.
 
+[Sign up here for occasional, non-annoying email updates.](https://my.tenth.org/OnePageReg/396) (They're usually just 
+when updates are coming out, a couple of times per year.)
+
 - **Start here: [Installation](Installation)**
 - [Simple RSVP](RSVP)
 - [People Lists](People-Lists)
