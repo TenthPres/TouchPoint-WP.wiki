@@ -12,7 +12,7 @@ when updates are coming out, a couple of times per year.)
 - [People Lists](People-Lists)
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
-- [SQL Reports](Reports)
+- [SQL & Python Reports](Reports)
 - [Events Calendar from Meetings](Meeting-Calendar) (Beta)
 - [Events Calendar Plugin Integration](Events-Calendar-Integration) (Deprecated)
 
