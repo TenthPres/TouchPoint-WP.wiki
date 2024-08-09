@@ -26,6 +26,7 @@ PHP API Index
         * [ExtraValueHandler](tp-TouchPointWP-ExtraValueHandler)
         * [Geo](tp-TouchPointWP-Geo)
         * [hasGeo](tp-TouchPointWP-hasGeo)
+        * [hierarchical](tp-TouchPointWP-hierarchical)
         * [Involvement](tp-TouchPointWP-Involvement)
         * [Involvement_PostTypeSettings](tp-TouchPointWP-Involvement_PostTypeSettings)
         * [InvolvementMembership](tp-TouchPointWP-InvolvementMembership)

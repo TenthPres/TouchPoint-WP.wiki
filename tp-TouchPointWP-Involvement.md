@@ -9,7 +9,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), JsonSerializable
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical), JsonSerializable
 
 
 Constants
@@ -297,6 +297,22 @@ Whether the involvement should link to a registration form, rather than directly
 #### Returns
 * **bool** - 
 
+### getParent
+
+    mixed tp\TouchPointWP\hierarchical::getParent()
+
+Get the parent of this object **which may be an object of a different class**.
+
+Returns null if there is no parent.
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical)
+
+
+
+#### Returns
+* **mixed** - 
+
 ### scheduleString
 
     ?string tp\TouchPointWP\Involvement::scheduleString(int invId, ?\tp\TouchPointWP\Involvement inv)
@@ -304,8 +320,8 @@ Whether the involvement should link to a registration form, rather than directly
 Get a description of the meeting schedule in a human-friendly phrase, e.g. Sundays at 11:00am, starting January
 14.
 
-This is separated out to a static method to prevent involvement from being instantiated (with those database hits)
-when the content is cached.  (10x faster or more)
+This is separated out to a static method to prevent involvement from being instantiated (with those database
+hits) when the content is cached.  (10x faster or more)
 
 * Visibility: **public**
 * This method is **static**.
@@ -857,7 +873,8 @@ Get the HTML for the register button.  Labels depend on several settings within 
 
 #### Arguments
 * btnClass **string** - Class names
-* absoluteLinks **bool** - Whether only absolute links should be provided that can be used in emails, apps, etc.
+* absoluteLinks **bool** - Whether only absolute links should be provided that can be used in emails, apps,
+etc.
 
 #### Returns
 * **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.

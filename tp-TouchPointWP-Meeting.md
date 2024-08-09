@@ -9,7 +9,7 @@ Handle meeting content, particularly RSVPs.
 * Class name: Meeting
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical)
 
 
 Constants
@@ -75,6 +75,30 @@ Constants
 ### MEETING_INV_ID_META_KEY
 
     const MEETING_INV_ID_META_KEY = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "mtgInvId"
+
+
+
+
+
+### STATUS_CANCELLED
+
+    const STATUS_CANCELLED = "cancelled"
+
+
+
+
+
+### STATUS_SCHEDULED
+
+    const STATUS_SCHEDULED = "scheduled"
+
+
+
+
+
+### STATUS_UNKNOWN
+
+    const STATUS_UNKNOWN = "unknown"
 
 
 
@@ -185,7 +209,7 @@ Get the involvement ID (without necessarily instantiating the Involvement)
 
 ### involvement
 
-    mixed tp\TouchPointWP\Meeting::involvement()
+    \tp\TouchPointWP\Involvement tp\TouchPointWP\Meeting::involvement()
 
 Get the Involvement object associated with this Meeting.
 
@@ -196,7 +220,23 @@ Get the Involvement object associated with this Meeting.
 
 
 #### Returns
-* **mixed**
+* **\tp\TouchPointWP\Involvement** - 
+
+### getParent
+
+    mixed tp\TouchPointWP\hierarchical::getParent()
+
+Get the parent of this object **which may be an object of a different class**.
+
+Returns null if there is no parent.
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical)
+
+
+
+#### Returns
+* **mixed** - 
 
 ### scheduleString
 
@@ -319,6 +359,25 @@ to return null instead of &quot;Scheduled&quot;.
 #### Returns
 * **string|null** - 
 
+### filterThumbnailId
+
+    mixed tp\TouchPointWP\Meeting::filterThumbnailId(int|false thumbnail_id, int|\WP_Post|null post)
+
+Filters the post thumbnail ID.  Allows meetings to have the image of their parent without having an image themselves.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* thumbnail_id **int|false** - Post thumbnail ID or false if the post does not exist.
+* post **int|WP_Post|null** - Post ID or WP_Post object. Default is global `$post`.
+
+#### Returns
+* **mixed**
+
 ### api
 
     bool tp\TouchPointWP\api::api(array uri)
@@ -439,6 +498,22 @@ Loads the module and initializes the other actions.
 
 #### Returns
 * **bool** - 
+
+### init
+
+    mixed tp\TouchPointWP\Meeting::init()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **mixed**
 
 ### tense
 

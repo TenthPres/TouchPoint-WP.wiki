@@ -544,6 +544,8 @@ Take an array of Person-ish objects and return a nicely human-readable list of n
 
 #### Arguments
 * people **tp\TouchPointWP\Person[]|[tp\TouchPointWP\Person[]](tp-TouchPointWP-Utilities-PersonArray)** - TODO make api compliant with Person object--remove coalesces.  (#120)
+
+TODO merge with Utilities::stringArrayToListString()
 * asLink **bool*** familyLimit **int**
 #### Returns
 * **?string** - Returns a human-readable list of names, nicely formatted with commas and such.

@@ -120,6 +120,22 @@ Methods
 #### Returns
 * **\DateTimeImmutable** - 
 
+### utcTimeZone
+
+    \DateTimeZone tp\TouchPointWP\Utilities::utcTimeZone()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **\DateTimeZone** - 
+
 ### getPluralDayOfWeekNameForNumber
 
     string tp\TouchPointWP\Utilities::getPluralDayOfWeekNameForNumber(int dayNum)
@@ -241,7 +257,7 @@ work here.
 
 ### stringArrayToListString
 
-    string tp\TouchPointWP\Utilities::stringArrayToListString(string[] strings)
+    string tp\TouchPointWP\Utilities::stringArrayToListString(string[] strings, int limit, bool andOthers)
 
 Join an array of strings into a properly-formatted (English-style) list. Uses commas and ampersands by default.
 
@@ -255,7 +271,9 @@ Turn ['apples', 'oranges', 'pears'] into "apples, oranges & pears"
 
 
 #### Arguments
-* strings **string[]**
+* strings **string[]*** limit **int** - The maximum number of items to include.  Default is very, very high.
+* andOthers **bool** - If true, the last item will be &quot;others&quot; instead of the actual last item.
+
 #### Returns
 * **string** - 
 
