@@ -684,6 +684,25 @@ Get the Post_id.
 #### Returns
 * **int** - 
 
+### getPost
+
+    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+
+Get the WP_Post object corresponding to the object.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+
+
+#### Arguments
+* create **bool** - Set true if the post should be created if it doesn&#039;t exist.  This would need to be
+implemented in each module, and is not implemented in most.
+
+#### Returns
+* **\WP_Post|null** - 
+
 ### permalink
 
     string tp\TouchPointWP\PostTypeCapable::permalink()

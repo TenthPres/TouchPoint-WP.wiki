@@ -9,7 +9,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical), JsonSerializable
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical), JsonSerializable, [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
 
 
 Constants
@@ -315,20 +315,20 @@ Returns null if there is no parent.
 
 ### scheduleString
 
-    ?string tp\TouchPointWP\Involvement::scheduleString(int invId, ?\tp\TouchPointWP\Involvement inv)
+    ?string tp\TouchPointWP\scheduled::scheduleString(int objId, mixed obj)
 
-Get a description of the meeting schedule in a human-friendly phrase, e.g. Sundays at 11:00am, starting January
-14.
+Get a description of the schedule in a human-friendly phrase, e.g. Sunday, March 31 at 2:00pm.
 
-This is separated out to a static method to prevent involvement from being instantiated (with those database
-hits) when the content is cached.  (10x faster or more)
+These strings should be cached.
 
 * Visibility: **public**
 * This method is **static**.
+* This method is defined by [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
 
 
 #### Arguments
-* invId **int*** inv **?\tp\TouchPointWP\Involvement**
+* objId **int*** obj **mixed** - Needs to be of the type that implements this interface.
+
 #### Returns
 * **?string** - 
 
@@ -963,6 +963,25 @@ Get the Post_id.
 
 #### Returns
 * **int** - 
+
+### getPost
+
+    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+
+Get the WP_Post object corresponding to the object.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+
+
+#### Arguments
+* create **bool** - Set true if the post should be created if it doesn&#039;t exist.  This would need to be
+implemented in each module, and is not implemented in most.
+
+#### Returns
+* **\WP_Post|null** - 
 
 ### permalink
 

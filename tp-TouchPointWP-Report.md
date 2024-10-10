@@ -8,7 +8,7 @@ The Report class gets and processes a SQL or Python report from TouchPoint and p
 
 * Class name: Report
 * Namespace: \tp\TouchPointWP
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), JsonSerializable, [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), JsonSerializable, [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
 
 
 Constants
@@ -197,17 +197,19 @@ Handle the report shortcode.
 
 ### getPost
 
-    \WP_Post|null tp\TouchPointWP\Report::getPost(bool create)
+    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
 
-Get the WP_Post object corresponding to the Report.
+Get the WP_Post object corresponding to the object.
 
 
 
 * Visibility: **public**
+* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
 
 
 #### Arguments
-* create **bool** - Set true if the post should be created if it doesn&#039;t exist.
+* create **bool** - Set true if the post should be created if it doesn&#039;t exist.  This would need to be
+implemented in each module, and is not implemented in most.
 
 #### Returns
 * **\WP_Post|null** - 
@@ -244,21 +246,6 @@ Update all reports from TouchPoint that are due for an update.
 * forceEvenIfNotDue **bool**
 #### Returns
 * **int** - 
-
-### intervalAsDateInterval
-
-    \DateInterval tp\TouchPointWP\Report::intervalAsDateInterval()
-
-Get the update Interval as a DateInterval for use with DateTime functions.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **\DateInterval** - 
 
 ### needsUpdate
 

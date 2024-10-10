@@ -78,7 +78,7 @@ Methods
 
 ### __construct
 
-    mixed tp\TouchPointWP\CalendarGrid::__construct(\WP_Query q, int|null month, int|null year)
+    void tp\TouchPointWP\CalendarGrid::__construct(\WP_Query q, int|null month, int|null year)
 
 Create a calendar grid for a given month and year.
 
@@ -89,8 +89,7 @@ Create a calendar grid for a given month and year.
 
 #### Arguments
 * q **WP_Query*** month **int|null*** year **int|null**
-#### Returns
-* **mixed**
+
 
 ### __toString
 
@@ -125,7 +124,7 @@ This function enqueues the stylesheet for the calendar grid.
 
 ### navBar
 
-    string tp\TouchPointWP\CalendarGrid::navBar(bool withMonthName)
+    string tp\TouchPointWP\CalendarGrid::navBar(bool withMonthName, string class)
 
 This method returns a navigation bar for the calendar grid with simply next/prev month links.
 
@@ -135,7 +134,7 @@ This method returns a navigation bar for the calendar grid with simply next/prev
 
 
 #### Arguments
-* withMonthName **bool**
+* withMonthName **bool*** class **string**
 #### Returns
 * **string** - 
 

@@ -53,7 +53,7 @@ Length of array.
 
 ### prepend
 
-    mixed tp\TouchPointWP\Utilities\StringableArray::prepend(mixed value)
+    mixed tp\TouchPointWP\Utilities\StringableArray::prepend(mixed value, null key)
 
 Append to the start of the array.
 
@@ -63,7 +63,7 @@ Append to the start of the array.
 
 
 #### Arguments
-* value **mixed**
+* value **mixed*** key **null**
 #### Returns
 * **mixed**
 
@@ -116,7 +116,7 @@ Link the items together with a given separator, which may be different from the 
 
 ### toListString
 
-    string tp\TouchPointWP\Utilities\StringableArray::toListString(int limit)
+    string tp\TouchPointWP\Utilities\StringableArray::toListString(int limit, bool andOthers)
 
 Convert the array to a list string with ampersands and such.
 
@@ -126,6 +126,6 @@ Convert the array to a list string with ampersands and such.
 
 
 #### Arguments
-* limit **int**
+* limit **int*** andOthers **bool**
 #### Returns
 * **string** - 

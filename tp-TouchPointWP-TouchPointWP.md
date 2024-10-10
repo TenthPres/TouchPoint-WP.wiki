@@ -17,7 +17,7 @@ Constants
 
 ### VERSION
 
-    const VERSION = "0.0.92"
+    const VERSION = "0.0.93"
 
 
 
@@ -1401,3 +1401,47 @@ Create a basic parameter array for doPersonQuery
 
 #### Returns
 * **array** - 
+
+### validateThatTpWpUserExists
+
+    mixed tp\TouchPointWP\TouchPointWP::validateThatTpWpUserExists()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
+
+### setTpWpUserAsCurrent
+
+    void tp\TouchPointWP\TouchPointWP::setTpWpUserAsCurrent()
+
+Make the TPWP user the active one, so permissions are not dependent on whoever happens to be running things
+at the moment.
+
+
+
+* Visibility: **public**
+
+
+
+
+
+### unsetTpWpUserAsCurrent
+
+    void tp\TouchPointWP\TouchPointWP::unsetTpWpUserAsCurrent()
+
+Restore the actual user to the user position.
+
+
+
+* Visibility: **public**
+
+
+
+
