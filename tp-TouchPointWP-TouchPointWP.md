@@ -183,6 +183,14 @@ Constants
 
 
 
+### TTL_IP_GEO
+
+    const TTL_IP_GEO = 5
+
+
+
+
+
 ### CACHE_PUBLIC
 
     const CACHE_PUBLIC = 0
