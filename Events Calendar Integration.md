@@ -1,4 +1,4 @@
-If you use [The Events Calendar plugin (free or pro)](https://theeventscalendar.com/), TouchPoint-WP provides the required API endpoint for the TouchPoint Custom Mobile app. 
+If you use [The Events Calendar plugin (free or pro)](https://theeventscalendar.com/), TouchPoint-WP provides the required API endpoint for the now-deprecated version (v2) of the TouchPoint Custom Mobile app. 
 
 ## Usage
 

@@ -20,8 +20,9 @@ when updates are coming out, a couple of times per year.)
 - **[Customizing Styling](Advanced---Customizing-Styling)** - Some methods for customizing styling, and 
 preventing your site from loading resources it doesn't need.
 - **[Customizing WebPublicPerson.py](Advanced---Customizing-WebPublicPerson)** - In several situations, 
-personal info may be imported from TouchPoint to your website.  This guide allows you total control of which info is
-transferred.  As an example, we use this tool to protect the work of partners working in particularly difficult places. 
+personal info may be imported from TouchPoint to your website.  This script allows you total control of which info is
+transferred.  As an example, we use this tool to protect the identities of global partners working in particularly 
+difficult places. 
 
 ## Quick References
 - **[Error Codes](Reference---Error-Codes)** - A complete listing of error codes and possible causes
