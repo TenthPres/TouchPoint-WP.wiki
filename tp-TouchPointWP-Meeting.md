@@ -453,7 +453,8 @@ Gets a TouchPoint item ID number, regardless of what type of object this is.
 
     string tp\TouchPointWP\Meeting::getRsvpLink(string btnClass)
 
-Get a link to RSVP for the meeting that can be used in emails, apps, or other contexts.
+Get a link to RSVP for the meeting that can be used in emails, apps, or other contexts.  This is a link to the
+RSVP function in WordPress, not an RSVP magic link used in TouchPoint emails.
 
 
 

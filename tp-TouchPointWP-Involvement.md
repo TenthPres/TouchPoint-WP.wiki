@@ -862,7 +862,7 @@ Get notable attributes.
 
 ### getRegisterButton
 
-    ?string tp\TouchPointWP\Involvement::getRegisterButton(string btnClass, bool absoluteLinks)
+    ?string tp\TouchPointWP\Involvement::getRegisterButton(string btnClass, bool absoluteLinks, ?\tp\TouchPointWP\Meeting forMeeting)
 
 Get the HTML for the register button.  Labels depend on several settings within TouchPoint.
 
@@ -875,6 +875,7 @@ Get the HTML for the register button.  Labels depend on several settings within 
 * btnClass **string** - Class names
 * absoluteLinks **bool** - Whether only absolute links should be provided that can be used in emails, apps,
 etc.
+* forMeeting **?\tp\TouchPointWP\Meeting** - If these buttons are for a meeting, pass the meeting
 
 #### Returns
 * **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.
