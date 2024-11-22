@@ -575,7 +575,7 @@ Returns true if a new release is available.
 
 ### validateRegistrantEmailAddress
 
-    bool tp\TouchPointWP\Utilities::validateRegistrantEmailAddress(string nickname, string emailAddress, ?string resultComment)
+    bool tp\TouchPointWP\Utilities::validateRegistrantEmailAddress(?string nickname, ?string emailAddress, ?string resultComment)
 
 Determine if an email address or user should be accepted as a new registrant. (e.g. informal auth)
 
@@ -586,7 +586,7 @@ Determine if an email address or user should be accepted as a new registrant. (e
 
 
 #### Arguments
-* nickname **string*** emailAddress **string*** resultComment **?string** - If a spam provider provides a comment about why content was allowed or rejected,
+* nickname **?string*** emailAddress **?string*** resultComment **?string** - If a spam provider provides a comment about why content was allowed or rejected,
 it goes here.
 
 #### Returns
@@ -594,7 +594,7 @@ it goes here.
 
 ### validateMessage
 
-    bool tp\TouchPointWP\Utilities::validateMessage(string nickname, string emailAddress, string message, ?string resultComment)
+    bool tp\TouchPointWP\Utilities::validateMessage(?string nickname, ?string emailAddress, ?string message, ?string resultComment)
 
 Determine if an email address or user should be accepted as a new registrant. (e.g. informal auth)
 
@@ -605,7 +605,7 @@ Determine if an email address or user should be accepted as a new registrant. (e
 
 
 #### Arguments
-* nickname **string*** emailAddress **string*** message **string*** resultComment **?string** - If a spam provider provides a comment about why content was allowed or rejected,
+* nickname **?string*** emailAddress **?string*** message **?string*** resultComment **?string** - If a spam provider provides a comment about why content was allowed or rejected,
 it goes here.
 
 #### Returns

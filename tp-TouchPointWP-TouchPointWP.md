@@ -87,6 +87,14 @@ Constants
 
 
 
+### API_ENDPOINT_STATS
+
+    const API_ENDPOINT_STATS = "stats"
+
+
+
+
+
 ### API_ENDPOINT_AUTH
 
     const API_ENDPOINT_AUTH = "auth"
@@ -170,6 +178,14 @@ Constants
 ### TABLE_IP_GEO
 
     const TABLE_IP_GEO = self::TABLE_PREFIX . "ipGeo"
+
+
+
+
+
+### TABLE_STATS
+
+    const TABLE_STATS = self::TABLE_PREFIX . "stats"
 
 
 
@@ -563,6 +579,22 @@ Load plugin textdomain
 
 
 * Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
+
+### isTenth
+
+    mixed tp\TouchPointWP\TouchPointWP::isTenth()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
 
 
 

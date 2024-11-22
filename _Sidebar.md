@@ -40,6 +40,7 @@ PHP API Index
         * [Report](tp-TouchPointWP-Report)
         * [Rsvp](tp-TouchPointWP-Rsvp)
         * [scheduled](tp-TouchPointWP-scheduled)
+        * [Stats](tp-TouchPointWP-Stats)
         * [storedAsPost](tp-TouchPointWP-storedAsPost)
         * [Taxonomies](tp-TouchPointWP-Taxonomies)
         * [TouchPointWP](tp-TouchPointWP-TouchPointWP)
