@@ -17,7 +17,7 @@ Constants
 
 ### VERSION
 
-    const VERSION = "0.0.93"
+    const VERSION = "0.0.95"
 
 
 
