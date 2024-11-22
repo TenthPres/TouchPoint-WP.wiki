@@ -148,7 +148,7 @@ Setter.  Allows particular statistics to be set.
 
 ### getStatsForSubmission
 
-    array tp\TouchPointWP\Stats::getStatsForSubmission()
+    array tp\TouchPointWP\Stats::getStatsForSubmission(bool updateQueried)
 
 Assemble the information that's submitted.
 
@@ -157,7 +157,8 @@ Assemble the information that's submitted.
 * Visibility: **public**
 
 
-
+#### Arguments
+* updateQueried **bool**
 #### Returns
 * **array** - 
 

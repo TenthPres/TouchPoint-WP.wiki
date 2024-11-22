@@ -120,6 +120,22 @@ Methods
 #### Returns
 * **\DateTimeImmutable** - 
 
+### dateTimeNowMinus1D
+
+    \DateTimeImmutable tp\TouchPointWP\Utilities::dateTimeNowMinus1D()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **\DateTimeImmutable** - 
+
 ### utcTimeZone
 
     \DateTimeZone tp\TouchPointWP\Utilities::utcTimeZone()
