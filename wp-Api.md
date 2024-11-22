@@ -148,7 +148,7 @@ Argument | Type | Description
 `$ret` | `\tp\TouchPointWP\Utilities\StringableArray` | The list of action buttons.
 `$this` | `\tp\TouchPointWP\Involvement` | The Involvement object.
 `$context` | `?string` | A reference to where the action buttons are meant to be used.
-`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.
+`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.<br>elements.
 
 **Changelog**
 
@@ -245,7 +245,7 @@ Argument | Type | Description
 `$ret` | `\tp\TouchPointWP\Utilities\StringableArray` | The list of action buttons.
 `$this` | `\tp\TouchPointWP\Meeting` | The Meeting object.
 `$context` | `?string` | A reference to where the action buttons are meant to be used.
-`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.
+`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.<br>elements.
 
 **Changelog**
 
@@ -319,7 +319,7 @@ Argument | Type | Description
 `$ret` | `\tp\TouchPointWP\Utilities\StringableArray` | The list of action buttons.
 `$this` | `\tp\TouchPointWP\Partner` | The Partner object.
 `$context` | `?string` | A reference to where the action buttons are meant to be used.
-`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.
+`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.<br>elements.
 `$absoluteLinks` | `bool` | Set true to make the links absolute, so they work from apps or emails.
 
 **Changelog**
@@ -344,7 +344,7 @@ Argument | Type | Description
 `$ret` | `\tp\TouchPointWP\Utilities\StringableArray` | The list of action buttons.
 `$this` | `\tp\TouchPointWP\Person` | The Person object.
 `$context` | `?string` | A reference to where the action buttons are meant to be used.
-`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.
+`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be 'a' or 'button'<br>elements.<br>elements.
 
 **Changelog**
 
@@ -460,7 +460,7 @@ Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPr
 
 Argument | Type | Description
 -------- | ---- | -----------
-`$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,
+`$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,<br>'position'    => null,
 
 Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1362](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1362-L1378)
 
