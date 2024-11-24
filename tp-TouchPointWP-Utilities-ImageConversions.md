@@ -22,7 +22,7 @@ Methods
 
 ### svgToPng
 
-    mixed tp\TouchPointWP\Utilities\ImageConversions::svgToPng(mixed svgContent)
+    mixed tp\TouchPointWP\Utilities\ImageConversions::svgToPng(mixed svgContent, ?string backgroundColor)
 
 
 
@@ -33,6 +33,6 @@ Methods
 
 
 #### Arguments
-* svgContent **mixed**
+* svgContent **mixed*** backgroundColor **?string**
 #### Returns
 * **mixed**

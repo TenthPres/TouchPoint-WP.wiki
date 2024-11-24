@@ -52,6 +52,7 @@ PHP API Index
         * [updatesViaCron](tp-TouchPointWP-updatesViaCron)
         * [Utilities](tp-TouchPointWP-Utilities)
             * [Cleanup](tp-TouchPointWP-Utilities-Cleanup)
+            * [Database](tp-TouchPointWP-Utilities-Database)
             * [DateFormats](tp-TouchPointWP-Utilities-DateFormats)
             * [DateTimeExtended](tp-TouchPointWP-Utilities-DateTimeExtended)
             * [Http](tp-TouchPointWP-Utilities-Http)
