@@ -92,10 +92,10 @@ Source: [src/TouchPoint-WP/EventsCalendar.php](https://github.com/TenthPres/Touc
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
-`self::class` |  | 
+`$useTemplates` |  | 
+`$className` |  | 
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 450](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L450-L450)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 453](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L453-L453)
 
 
 
@@ -108,7 +108,7 @@ Argument | Type | Description
 `true` |  | 
 `self::class` |  | 
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 1598](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L1598-L1598)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 1601](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L1601-L1601)
 
 
 
@@ -132,7 +132,7 @@ Version | Description
 ------- | -----------
 `0.0.11` | Added
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3589](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3589-L3602)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3592](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3592-L3605)
 
 
 
@@ -156,7 +156,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | Added
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3670](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3670-L3685)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3673](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3673-L3688)
 
 
 
@@ -166,9 +166,9 @@ Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPo
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
+`$allowed` |  | 
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3902](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3902-L3902)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3907](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3907-L3907)
 
 
 
@@ -181,7 +181,7 @@ Argument | Type | Description
 `$allowed` |  | 
 `$invType` |  | 
 
-Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3915](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3915-L3915)
+Source: [src/TouchPoint-WP/Involvement.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php), [line 3920](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Involvement.php#L3920-L3920)
 
 
 
@@ -263,10 +263,10 @@ Source: [src/TouchPoint-WP/Meeting.php](https://github.com/TenthPres/TouchPoint-
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
-`self::class` |  | 
+`$useTemplates` |  | 
+`$className` |  | 
 
-Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 577](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L577-L577)
+Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 583](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L583-L583)
 
 
 
@@ -276,10 +276,10 @@ Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
-`self::class` |  | 
+`$useCss` |  | 
+`$className` |  | 
 
-Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 703](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L703-L703)
+Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 714](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L714-L714)
 
 
 
@@ -303,7 +303,7 @@ Version | Description
 ------- | -----------
 `0.0.6` | Added
 
-Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 1265](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L1265-L1278)
+Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 1276](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L1276-L1289)
 
 
 
@@ -328,7 +328,7 @@ Version | Description
 ------- | -----------
 `0.0.7` | Added
 
-Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 1324](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L1324-L1340)
+Source: [src/TouchPoint-WP/Partner.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php), [line 1335](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Partner.php#L1335-L1351)
 
 
 
@@ -388,10 +388,10 @@ Source: [src/TouchPoint-WP/Person.php](https://github.com/TenthPres/TouchPoint-W
 
 Argument | Type | Description
 -------- | ---- | -----------
-`self::$classDefault` |  | 
+`$class` | `string` | The class name to be used.
 `$report` | `\tp\TouchPointWP\Report` | The report being displayed.
 
-Source: [src/TouchPoint-WP/Report.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Report.php), [line 397](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Report.php#L397-L403)
+Source: [src/TouchPoint-WP/Report.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Report.php), [line 399](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Report.php#L399-L405)
 
 
 
@@ -438,9 +438,9 @@ Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchP
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
+`$includeStyle` |  | 
 
-Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php), [line 986](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php#L986-L986)
+Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php), [line 989](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php#L989-L989)
 
 
 
@@ -450,10 +450,10 @@ Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchP
 
 Argument | Type | Description
 -------- | ---- | -----------
-`true` |  | 
+`$includeActionsStyle` |  | 
 `$action` |  | 
 
-Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php), [line 2549](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php#L2549-L2549)
+Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php), [line 2555](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php#L2555-L2555)
 
 
 
@@ -473,7 +473,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1259](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1259-L1264)
+Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1259](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1259-L1266)
 
 
 
@@ -487,7 +487,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,<br>'position'    => null,
 
-Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1347](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1347-L1363)
+Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1349](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1349-L1365)
 
 
 
@@ -525,7 +525,7 @@ Argument | Type | Description
 `$startStr` | `string` | The start string, with default formatting.
 `$endStr` | `string` | The end string, with default formatting
 `$startDt` | `\DateTimeInterface` | The DateTimeInterface object for the start.
-`$endDt` | `\DateTimeInterface` | The DateTimeInterface object for the $end.
+`$endDt` | `\DateTimeInterface` | The DateTimeInterface object for the end.
 
 **Changelog**
 
@@ -587,7 +587,7 @@ Source: [src/TouchPoint-WP/Utilities/DateFormats.php](https://github.com/TenthPr
 
 Argument | Type | Description
 -------- | ---- | -----------
-`null` |  | 
+`$current` | `?string` | The current value.  Null is provided to the function because the color hasn't otherwise been determined yet.
 `$itemName` | `string` | The name of the current item.
 `$setName` | `string` | The name of the set to which the item belongs.
 
@@ -597,7 +597,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 360](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L360-L371)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 362](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L362-L373)
 
 
 
@@ -612,7 +612,7 @@ filter instead.*
 
 Argument | Type | Description
 -------- | ---- | -----------
-`[]` |  | 
+`$array` | `string[]` | The array of colors in hex format strings, starting with '#'.
 `$setName` | `string` | The name of the set for which the colors are needed.
 
 **Changelog**
@@ -621,7 +621,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 389](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L389-L400)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 392](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L392-L403)
 
 
 
@@ -643,7 +643,7 @@ Version | Description
 ------- | -----------
 `0.0.34` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 654](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L654-L665)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 657](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L657-L668)
 
 
 
@@ -664,7 +664,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 670](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L670-L680)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 673](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L673-L683)
 
 
 
@@ -674,10 +674,10 @@ Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoin
 
 Argument | Type | Description
 -------- | ---- | -----------
-`2` |  | 
+`$maxHeader` |  | 
 `$context` |  | 
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 693](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L693-L693)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 696](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L696-L696)
 
 
 
@@ -698,7 +698,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 701](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L701-L711)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 704](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L704-L714)
 
 
 
@@ -719,7 +719,7 @@ Version | Description
 ------- | -----------
 `0.0.25` | Added
 
-Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 717](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L717-L727)
+Source: [src/TouchPoint-WP/Utilities.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php), [line 720](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities.php#L720-L730)
 
 
 
