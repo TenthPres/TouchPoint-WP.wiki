@@ -408,7 +408,7 @@ The URL must use https.
 
 Argument | Type | Description
 -------- | ---- | -----------
-`self::SUBMISSION_ENDPOINT` |  | 
+`$endpoint` | `string` | The endpoint value to use.
 
 **Changelog**
 
@@ -416,7 +416,7 @@ Version | Description
 ------- | -----------
 `0.0.96` | Added
 
-Source: [src/TouchPoint-WP/Stats.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Stats.php), [line 283](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Stats.php#L283-L295)
+Source: [src/TouchPoint-WP/Stats.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Stats.php), [line 285](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Stats.php#L285-L297)
 
 
 
