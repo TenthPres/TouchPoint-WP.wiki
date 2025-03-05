@@ -8,7 +8,7 @@ Keep track of some basic stats that are helpful for Tenth to support other churc
 
 * Class name: Stats
 * Namespace: \tp\TouchPointWP
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), JsonSerializable, [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), JsonSerializable, [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 Constants
@@ -36,6 +36,21 @@ Constants
 Methods
 -------
 
+
+### __destruct
+
+    mixed tp\TouchPointWP\Stats::__destruct()
+
+Make sure saves have happened before the object is destroyed.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
 
 ### load
 
@@ -70,7 +85,7 @@ Call home, triggered by migration.
 
 ### updateCron
 
-    void tp\TouchPointWP\updatesViaCron::updateCron()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::updateCron()
 
 Run the updating cron task.  Fail quietly to not disturb the visitor experience if using WP default cron
 handling.
@@ -79,7 +94,7 @@ handling.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -87,7 +102,7 @@ handling.
 
 ### checkUpdates
 
-    void tp\TouchPointWP\updatesViaCron::checkUpdates()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::checkUpdates()
 
 Check to see if a cron run is needed, and run it if so.  Connected to an init function.
 
@@ -95,7 +110,7 @@ Check to see if a cron run is needed, and run it if so.  Connected to an init fu
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -197,7 +212,7 @@ Get the singleton.
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -205,7 +220,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments

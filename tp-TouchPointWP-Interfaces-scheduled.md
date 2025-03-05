@@ -1,4 +1,4 @@
-tp\TouchPointWP\scheduled
+tp\TouchPointWP\Interfaces\scheduled
 ===============
 
 This is a base interface for classes that have &quot;schedule&quot; strings.
@@ -7,7 +7,7 @@ This is a base interface for classes that have &quot;schedule&quot; strings.
 
 
 * Interface name: scheduled
-* Namespace: \tp\TouchPointWP
+* Namespace: \tp\TouchPointWP\Interfaces
 * This is an **interface**
 
 
@@ -21,7 +21,7 @@ Methods
 
 ### scheduleString
 
-    ?string tp\TouchPointWP\scheduled::scheduleString(int objId, mixed obj)
+    ?string tp\TouchPointWP\Interfaces\scheduled::scheduleString(int objId, mixed obj)
 
 Get a description of the schedule in a human-friendly phrase, e.g. Sunday, March 31 at 2:00pm.
 

@@ -1,38 +1,117 @@
-tp\TouchPointWP\api
+tp\TouchPointWP\Api
 ===============
 
-API Interface
+This class handles communication with the TouchPoint API.
 
 
 
 
-* Interface name: api
+* Class name: Api
 * Namespace: \tp\TouchPointWP
-* This is an **interface**
+
+
+
+Constants
+----------
+
+
+### MAX_API_CALLS
+
+    const MAX_API_CALLS = 20
 
 
 
 
+
+Properties
+----------
+
+
+### parent
+
+    public mixed parent = null
+
+The main plugin object.
+
+
+
+* Visibility: **public**
 
 
 Methods
 -------
 
 
-### api
+### __construct
 
-    bool tp\TouchPointWP\api::api(array uri)
+    mixed tp\TouchPointWP\Api::__construct(\tp\TouchPointWP\TouchPointWP parent)
 
-Handle API requests
+Constructor function.
 
 
+
+* Visibility: **public**
+
+
+#### Arguments
+* parent **[tp\TouchPointWP\TouchPointWP](tp-TouchPointWP-TouchPointWP)** - Parent object.
+
+#### Returns
+* **mixed**
+
+### instance
+
+    \tp\TouchPointWP\Api tp\TouchPointWP\Api::instance(?\tp\TouchPointWP\TouchPointWP parent)
+
+Main Api Instance
+
+Ensures only one instance of Api is loaded or can be loaded.
 
 * Visibility: **public**
 * This method is **static**.
 
 
 #### Arguments
-* uri **array** - The request URI already parsed by parse_url()
+* parent **?\tp\TouchPointWP\TouchPointWP** - Object instance.
 
 #### Returns
-* **bool** - False if endpoint is not found.  Should print the result.
+* **\tp\TouchPointWP\Api** - instance
+
+### pyGet
+
+    \stdClass|array tp\TouchPointWP\Api::pyGet(string command, ?array parameters, int timeout, mixed verbose)
+
+Gets data from the API via the python script.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* command **string** - The thing to get
+* parameters **?array** - URL parameters to be added.
+* timeout **int** - Amount of time in sec to wait before timing out.
+* verbose **mixed**
+#### Returns
+* **\stdClass|array** - An array with headers, body, and other keys
+Data is generally in json_decode($response[&#039;body&#039;])-&gt;data
+
+### pyPost
+
+    \stdClass|array tp\TouchPointWP\Api::pyPost(string command, ?mixed data, int timeout)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* command **string** - The thing to post
+* data **?mixed** - Data to post
+* timeout **int** - Amount of time in sec to wait before timing out.
+
+#### Returns
+* **\stdClass|array** - An object that corresponds to the Data python object in TouchPoint.

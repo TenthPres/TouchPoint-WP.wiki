@@ -8,7 +8,7 @@ Admin API class.
 
 * Class name: TouchPointWP_AdminAPI
 * Namespace: \tp\TouchPointWP
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 Constants
@@ -46,7 +46,7 @@ Constructor function
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -54,7 +54,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments

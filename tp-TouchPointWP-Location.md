@@ -9,7 +9,7 @@ don&#039;t necessarily need to.
 
 * Class name: Location
 * Namespace: \tp\TouchPointWP
-* This class implements: [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This class implements: [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -112,14 +112,14 @@ Get an array of the
 
 ### hasGeo
 
-    bool tp\TouchPointWP\hasGeo::hasGeo()
+    bool tp\TouchPointWP\Interfaces\hasGeo::hasGeo()
 
 Indicates whether a map of a *single* item can be displayed.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -128,14 +128,14 @@ Indicates whether a map of a *single* item can be displayed.
 
 ### asGeoIFace
 
-    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
+    object|null tp\TouchPointWP\Interfaces\hasGeo::asGeoIFace(string type)
 
 Returns a standardized stdObject, or null if not viable.
 
 Return object properties are lat, lng, human, and type.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 #### Arguments
@@ -180,14 +180,14 @@ Validates and corrects the Locations settings value.
 
 ### locationName
 
-    ?string tp\TouchPointWP\hasGeo::locationName()
+    ?string tp\TouchPointWP\Interfaces\hasGeo::locationName()
 
 Get the name of the location.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 

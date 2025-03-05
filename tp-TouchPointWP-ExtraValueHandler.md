@@ -1,7 +1,9 @@
 tp\TouchPointWP\ExtraValueHandler
 ===============
 
-Manages the handling of Extra Values.  Items that support Extra Values MUST use the ExtraValues Trait.
+Classes that have extra values should implement the ExtraValues trait, which provides a ExtraValues() method which
+returns an instance of this class and allows getting the values via its getter. That trait has the abstract methods
+that need to be implemented for Extra Values to be available.
 
 
 

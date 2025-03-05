@@ -10,7 +10,7 @@ functionality.
 * Class name: Auth
 * Namespace: \tp\TouchPointWP
 * This is an **abstract** class
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -39,7 +39,7 @@ Methods
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -47,7 +47,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -242,7 +242,7 @@ Replace the default WordPress profile link with a link to the user's TouchPoint 
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -250,7 +250,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments

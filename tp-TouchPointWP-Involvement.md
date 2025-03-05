@@ -9,7 +9,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical), JsonSerializable, [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical), JsonSerializable, [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
 
 
 Constants
@@ -186,7 +186,7 @@ Register stuff
 
 ### checkUpdates
 
-    void tp\TouchPointWP\updatesViaCron::checkUpdates()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::checkUpdates()
 
 Check to see if a cron run is needed, and run it if so.  Connected to an init function.
 
@@ -194,7 +194,7 @@ Check to see if a cron run is needed, and run it if so.  Connected to an init fu
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -299,14 +299,14 @@ Whether the involvement should link to a registration form, rather than directly
 
 ### getParent
 
-    mixed tp\TouchPointWP\hierarchical::getParent()
+    mixed tp\TouchPointWP\Interfaces\hierarchical::getParent()
 
 Get the parent of this object **which may be an object of a different class**.
 
 Returns null if there is no parent.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical)
+* This method is defined by [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical)
 
 
 
@@ -315,7 +315,7 @@ Returns null if there is no parent.
 
 ### scheduleString
 
-    ?string tp\TouchPointWP\scheduled::scheduleString(int objId, mixed obj)
+    ?string tp\TouchPointWP\Interfaces\scheduled::scheduleString(int objId, mixed obj)
 
 Get a description of the schedule in a human-friendly phrase, e.g. Sunday, March 31 at 2:00pm.
 
@@ -323,7 +323,7 @@ These strings should be cached.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
+* This method is defined by [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
 
 
 #### Arguments
@@ -517,7 +517,7 @@ Create relevant objects from a given post
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -525,7 +525,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments
@@ -552,7 +552,7 @@ Handles the API call to get nearby involvements (probably small groups)
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -560,7 +560,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -569,7 +569,7 @@ Loads the module and initializes the other actions.
 
 ### updateCron
 
-    void tp\TouchPointWP\updatesViaCron::updateCron()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::updateCron()
 
 Run the updating cron task.  Fail quietly to not disturb the visitor experience if using WP default cron
 handling.
@@ -578,7 +578,7 @@ handling.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -689,14 +689,14 @@ Register scripts and styles to be used on display pages.
 
 ### hasGeo
 
-    bool tp\TouchPointWP\hasGeo::hasGeo()
+    bool tp\TouchPointWP\Interfaces\hasGeo::hasGeo()
 
 Indicates whether a map of a *single* item can be displayed.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -705,14 +705,14 @@ Indicates whether a map of a *single* item can be displayed.
 
 ### asGeoIFace
 
-    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
+    object|null tp\TouchPointWP\Interfaces\hasGeo::asGeoIFace(string type)
 
 Returns a standardized stdObject, or null if not viable.
 
 Return object properties are lat, lng, human, and type.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 #### Arguments
@@ -933,16 +933,35 @@ Indicates if the given post can be instantiated as the given post type.
 #### Returns
 * **bool** - 
 
+### postTypeMatches
+
+    bool tp\TouchPointWP\PostTypeCapable::postTypeMatches(string postType)
+
+Indicates if the given post type name is the post type for this class.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* postType **string**
+#### Returns
+* **bool** - 
+
 ### locationName
 
-    ?string tp\TouchPointWP\hasGeo::locationName()
+    ?string tp\TouchPointWP\Interfaces\hasGeo::locationName()
 
 Get the name of the location.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -967,14 +986,14 @@ Get the Post_id.
 
 ### getPost
 
-    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+    \WP_Post|null tp\TouchPointWP\Interfaces\storedAsPost::getPost(bool create)
 
 Get the WP_Post object corresponding to the object.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This method is defined by [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 #### Arguments

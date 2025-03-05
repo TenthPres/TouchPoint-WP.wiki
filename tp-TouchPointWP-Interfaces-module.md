@@ -1,4 +1,4 @@
-tp\TouchPointWP\module
+tp\TouchPointWP\Interfaces\module
 ===============
 
 This is a base interface for all feature classes.
@@ -7,7 +7,7 @@ This is a base interface for all feature classes.
 
 
 * Interface name: module
-* Namespace: \tp\TouchPointWP
+* Namespace: \tp\TouchPointWP\Interfaces
 * This is an **interface**
 
 
@@ -31,7 +31,7 @@ Methods
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 

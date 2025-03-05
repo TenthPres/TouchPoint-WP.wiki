@@ -9,7 +9,7 @@ The Person class connects a WordPress User with a TouchPoint Person.
 * Class name: Person
 * Namespace: \tp\TouchPointWP
 * Parent class: WP_User
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), JsonSerializable, [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), JsonSerializable, [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 Constants
@@ -336,7 +336,7 @@ TouchPoint People IDs. Array is keyed on the Meta name.
 
 ### updateCron
 
-    void tp\TouchPointWP\updatesViaCron::updateCron()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::updateCron()
 
 Run the updating cron task.  Fail quietly to not disturb the visitor experience if using WP default cron
 handling.
@@ -345,7 +345,7 @@ handling.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -601,7 +601,7 @@ This is used for both formal and informal auth.  Email addresses should be check
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -609,7 +609,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments
@@ -620,7 +620,7 @@ Handle API requests
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -628,7 +628,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -637,7 +637,7 @@ Loads the module and initializes the other actions.
 
 ### checkUpdates
 
-    void tp\TouchPointWP\updatesViaCron::checkUpdates()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::checkUpdates()
 
 Check to see if a cron run is needed, and run it if so.  Connected to an init function.
 
@@ -645,7 +645,7 @@ Check to see if a cron run is needed, and run it if so.  Connected to an init fu
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 

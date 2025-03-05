@@ -9,7 +9,7 @@ Handle meeting content, particularly RSVPs.
 * Class name: Meeting
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical), [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo), [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical), [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
 
 
 Constants
@@ -80,6 +80,14 @@ Constants
 
 
 
+### SHORTCODE_GRID
+
+    const SHORTCODE_GRID = \tp\TouchPointWP\TouchPointWP::SHORTCODE_PREFIX . "Calendar"
+
+
+
+
+
 ### STATUS_CANCELLED
 
     const STATUS_CANCELLED = "cancelled"
@@ -141,6 +149,21 @@ Properties
 Methods
 -------
 
+
+### mtgId
+
+    int tp\TouchPointWP\Meeting::mtgId()
+
+Get the Meeting ID.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **int** - 
 
 ### registerScriptsAndStyles
 
@@ -224,14 +247,14 @@ Get the Involvement object associated with this Meeting.
 
 ### getParent
 
-    mixed tp\TouchPointWP\hierarchical::getParent()
+    mixed tp\TouchPointWP\Interfaces\hierarchical::getParent()
 
 Get the parent of this object **which may be an object of a different class**.
 
 Returns null if there is no parent.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hierarchical](tp-TouchPointWP-hierarchical)
+* This method is defined by [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical)
 
 
 
@@ -240,7 +263,7 @@ Returns null if there is no parent.
 
 ### scheduleString
 
-    ?string tp\TouchPointWP\scheduled::scheduleString(int objId, mixed obj)
+    ?string tp\TouchPointWP\Interfaces\scheduled::scheduleString(int objId, mixed obj)
 
 Get a description of the schedule in a human-friendly phrase, e.g. Sunday, March 31 at 2:00pm.
 
@@ -248,7 +271,7 @@ These strings should be cached.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\scheduled](tp-TouchPointWP-scheduled)
+* This method is defined by [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
 
 
 #### Arguments
@@ -382,7 +405,7 @@ Filters the post thumbnail ID.  Allows meetings to have the image of their paren
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -390,7 +413,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments
@@ -485,9 +508,28 @@ Indicates if the given post can be instantiated as the given post type.
 #### Returns
 * **bool** - 
 
+### postTypeMatches
+
+    bool tp\TouchPointWP\PostTypeCapable::postTypeMatches(string postType)
+
+Indicates if the given post type name is the post type for this class.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is **static**.
+* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+
+
+#### Arguments
+* postType **string**
+#### Returns
+* **bool** - 
+
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -495,7 +537,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -612,14 +654,14 @@ Get the time portion for the meeting end, formatted.  Null if no end is defined 
 
 ### hasGeo
 
-    bool tp\TouchPointWP\hasGeo::hasGeo()
+    bool tp\TouchPointWP\Interfaces\hasGeo::hasGeo()
 
 Indicates whether a map of a *single* item can be displayed.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -628,14 +670,14 @@ Indicates whether a map of a *single* item can be displayed.
 
 ### asGeoIFace
 
-    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
+    object|null tp\TouchPointWP\Interfaces\hasGeo::asGeoIFace(string type)
 
 Returns a standardized stdObject, or null if not viable.
 
 Return object properties are lat, lng, human, and type.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 #### Arguments
@@ -646,14 +688,14 @@ Return object properties are lat, lng, human, and type.
 
 ### locationName
 
-    ?string tp\TouchPointWP\hasGeo::locationName()
+    ?string tp\TouchPointWP\Interfaces\hasGeo::locationName()
 
 Get the name of the location.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
 
 
 
@@ -678,14 +720,14 @@ Get the Post_id.
 
 ### getPost
 
-    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+    \WP_Post|null tp\TouchPointWP\Interfaces\storedAsPost::getPost(bool create)
 
 Get the WP_Post object corresponding to the object.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This method is defined by [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 #### Arguments

@@ -9,7 +9,7 @@ Used for data cleanliness and maintenance tasks.
 * Class name: Cleanup
 * Namespace: \tp\TouchPointWP\Utilities
 * This is an **abstract** class
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 Constants
@@ -49,7 +49,7 @@ Called by the cron task. (and also by ::api() )
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -57,7 +57,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments

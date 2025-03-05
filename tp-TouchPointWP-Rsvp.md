@@ -9,7 +9,7 @@ This class provides the RSVP functionality for Meetings.
 * Class name: Rsvp
 * Namespace: \tp\TouchPointWP
 * This is an **abstract** class
-* This class implements: [tp\TouchPointWP\module](tp-TouchPointWP-module)* **Warning:** this class is **deprecated**. This means that this class will likely be removed in a future version.
+* This class implements: [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)* **Warning:** this class is **deprecated**. This means that this class will likely be removed in a future version.
 
 
 
@@ -34,7 +34,7 @@ Methods
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -42,7 +42,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 

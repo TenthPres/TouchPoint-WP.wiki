@@ -9,7 +9,7 @@ This is a base class for those objects that can be derived from a Post.
 * Class name: PostTypeCapable
 * Namespace: \tp\TouchPointWP
 * This is an **abstract** class
-* This class implements: [tp\TouchPointWP\module](tp-TouchPointWP-module), [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This class implements: [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 
@@ -37,14 +37,14 @@ Get the Post_id.
 
 ### getPost
 
-    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+    \WP_Post|null tp\TouchPointWP\Interfaces\storedAsPost::getPost(bool create)
 
 Get the WP_Post object corresponding to the object.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This method is defined by [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 #### Arguments
@@ -143,6 +143,24 @@ Indicates if the given post can be instantiated as the given post type.
 #### Returns
 * **bool** - 
 
+### postTypeMatches
+
+    bool tp\TouchPointWP\PostTypeCapable::postTypeMatches(string postType)
+
+Indicates if the given post type name is the post type for this class.
+
+
+
+* Visibility: **public**
+* This method is **abstract**.
+* This method is **static**.
+
+
+#### Arguments
+* postType **string**
+#### Returns
+* **bool** - 
+
 ### getTouchPointId
 
     int tp\TouchPointWP\PostTypeCapable::getTouchPointId()
@@ -161,7 +179,7 @@ Gets a TouchPoint item ID number, regardless of what type of object this is.
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -169,7 +187,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 

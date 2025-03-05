@@ -8,7 +8,7 @@ The Report class gets and processes a SQL or Python report from TouchPoint and p
 
 * Class name: Report
 * Namespace: \tp\TouchPointWP
-* This class implements: [tp\TouchPointWP\api](tp-TouchPointWP-api), [tp\TouchPointWP\module](tp-TouchPointWP-module), JsonSerializable, [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), JsonSerializable, [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 Constants
@@ -128,7 +128,7 @@ Get a Report object, based on standard parameters (generally, the parameters use
 
 ### load
 
-    bool tp\TouchPointWP\module::load()
+    bool tp\TouchPointWP\Interfaces\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -136,7 +136,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
+* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
 
 
 
@@ -161,7 +161,7 @@ Register stuff
 
 ### api
 
-    bool tp\TouchPointWP\api::api(array uri)
+    bool tp\TouchPointWP\Interfaces\api::api(array uri)
 
 Handle API requests
 
@@ -169,7 +169,7 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\api](tp-TouchPointWP-api)
+* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments
@@ -197,14 +197,14 @@ Handle the report shortcode.
 
 ### getPost
 
-    \WP_Post|null tp\TouchPointWP\storedAsPost::getPost(bool create)
+    \WP_Post|null tp\TouchPointWP\Interfaces\storedAsPost::getPost(bool create)
 
 Get the WP_Post object corresponding to the object.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\storedAsPost](tp-TouchPointWP-storedAsPost)
+* This method is defined by [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
 
 
 #### Arguments
@@ -264,7 +264,7 @@ Determines if THIS report is due for an update.  Does NOT process the update its
 
 ### updateCron
 
-    void tp\TouchPointWP\updatesViaCron::updateCron()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::updateCron()
 
 Run the updating cron task.  Fail quietly to not disturb the visitor experience if using WP default cron
 handling.
@@ -273,7 +273,7 @@ handling.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 
@@ -296,7 +296,7 @@ Handle which data should be converted to JSON.  Used for posting to the API.
 
 ### checkUpdates
 
-    void tp\TouchPointWP\updatesViaCron::checkUpdates()
+    void tp\TouchPointWP\Interfaces\updatesViaCron::checkUpdates()
 
 Check to see if a cron run is needed, and run it if so.  Connected to an init function.
 
@@ -304,7 +304,7 @@ Check to see if a cron run is needed, and run it if so.  Connected to an init fu
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
 
 
 

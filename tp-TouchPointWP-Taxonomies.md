@@ -98,7 +98,7 @@ Constants
 
 ### TAX_DAYTIME
 
-    const TAX_DAYTIME = \tp\TouchPointWP\TouchPointWP::HOOK_PREFIX . "timeOfDay"
+    const TAX_DAYTIME = \tp\TouchPointWP\TouchPointWP::HOOK_PREFIX . "timeofday"
 
 
 

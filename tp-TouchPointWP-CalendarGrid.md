@@ -19,7 +19,7 @@ Properties
 
 ### next
 
-    public mixed next = null
+    public  next = null
 
 
 
@@ -30,7 +30,7 @@ Properties
 
 ### prev
 
-    public mixed prev = null
+    public  prev = null
 
 
 
@@ -167,3 +167,34 @@ Get HTML for a link to the previous month.
 
 #### Returns
 * **string** - 
+
+### getDefaultGrid
+
+    \tp\TouchPointWP\CalendarGrid tp\TouchPointWP\CalendarGrid::getDefaultGrid()
+
+Get a standard calendar grid, as would be used for most applications on a standard archive page.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **\tp\TouchPointWP\CalendarGrid** - 
+
+### shortcode
+
+    void tp\TouchPointWP\CalendarGrid::shortcode()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+

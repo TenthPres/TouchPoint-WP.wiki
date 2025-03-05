@@ -1,4 +1,4 @@
-tp\TouchPointWP\hasGeo
+tp\TouchPointWP\Interfaces\hasGeo
 ===============
 
 For classes that have geographic attributes, or potential geographic attributes
@@ -7,7 +7,7 @@ For classes that have geographic attributes, or potential geographic attributes
 
 
 * Interface name: hasGeo
-* Namespace: \tp\TouchPointWP
+* Namespace: \tp\TouchPointWP\Interfaces
 * This is an **interface**
 
 
@@ -21,7 +21,7 @@ Methods
 
 ### hasGeo
 
-    bool tp\TouchPointWP\hasGeo::hasGeo()
+    bool tp\TouchPointWP\Interfaces\hasGeo::hasGeo()
 
 Indicates whether a map of a *single* item can be displayed.
 
@@ -36,7 +36,7 @@ Indicates whether a map of a *single* item can be displayed.
 
 ### asGeoIFace
 
-    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
+    object|null tp\TouchPointWP\Interfaces\hasGeo::asGeoIFace(string type)
 
 Returns a standardized stdObject, or null if not viable.
 
@@ -53,7 +53,7 @@ Return object properties are lat, lng, human, and type.
 
 ### locationName
 
-    ?string tp\TouchPointWP\hasGeo::locationName()
+    ?string tp\TouchPointWP\Interfaces\hasGeo::locationName()
 
 Get the name of the location.
 

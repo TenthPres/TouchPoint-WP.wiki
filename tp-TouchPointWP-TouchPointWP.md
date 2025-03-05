@@ -207,6 +207,14 @@ Constants
 
 
 
+### TTU_IP_GEO
+
+    const TTU_IP_GEO = 180
+
+
+
+
+
 ### CACHE_PUBLIC
 
     const CACHE_PUBLIC = 0
@@ -239,14 +247,6 @@ Constants
 
 
 
-### MAX_API_CALLS
-
-    const MAX_API_CALLS = 20
-
-
-
-
-
 Properties
 ----------
 
@@ -267,6 +267,17 @@ Properties
     public mixed settings = null
 
 Settings object
+
+
+
+* Visibility: **public**
+
+
+### api
+
+    public mixed api = null
+
+API object
 
 
 
@@ -587,9 +598,9 @@ Load plugin textdomain
 
 ### isTenth
 
-    mixed tp\TouchPointWP\TouchPointWP::isTenth()
+    bool tp\TouchPointWP\TouchPointWP::isTenth()
 
-
+A few things are only relevant for the mother ship.  This is particularly for setting up telemetry.
 
 
 
@@ -599,7 +610,7 @@ Load plugin textdomain
 
 
 #### Returns
-* **mixed**
+* **bool** - 
 
 ### migrate
 

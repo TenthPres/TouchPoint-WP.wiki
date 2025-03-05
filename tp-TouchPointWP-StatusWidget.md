@@ -1,12 +1,12 @@
-tp\TouchPointWP\TouchPointWP_Widget
+tp\TouchPointWP\StatusWidget
 ===============
 
-Class TouchPointWP_Widget
+Class StatusWidget
 
 Provides an admin dashboard widget that shows some basic stats about the plugin.
 
 
-* Class name: TouchPointWP_Widget
+* Class name: StatusWidget
 * Namespace: \tp\TouchPointWP
 * This is an **abstract** class
 
@@ -22,7 +22,7 @@ Methods
 
 ### init
 
-    mixed tp\TouchPointWP\TouchPointWP_Widget::init()
+    mixed tp\TouchPointWP\StatusWidget::init()
 
 Initialize the widget.
 
@@ -38,7 +38,7 @@ Initialize the widget.
 
 ### dashboardSetup
 
-    mixed tp\TouchPointWP\TouchPointWP_Widget::dashboardSetup()
+    mixed tp\TouchPointWP\StatusWidget::dashboardSetup()
 
 Setup the dashboard widget.
 
@@ -54,7 +54,7 @@ Setup the dashboard widget.
 
 ### render
 
-    void tp\TouchPointWP\TouchPointWP_Widget::render()
+    void tp\TouchPointWP\StatusWidget::render()
 
 Print the widget content.
 
