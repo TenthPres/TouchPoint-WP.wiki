@@ -104,6 +104,22 @@ Methods
 #### Returns
 * **\DateTimeImmutable** - 
 
+### dateTimeNowPlus90D
+
+    \DateTimeImmutable tp\TouchPointWP\Utilities::dateTimeNowPlus90D()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **\DateTimeImmutable** - 
+
 ### dateTimeNowPlus1D
 
     \DateTimeImmutable tp\TouchPointWP\Utilities::dateTimeNowPlus1D()
@@ -436,7 +452,7 @@ Get all HTTP request headers.
 
 ### updatePostImageFromUrl
 
-    int|string tp\TouchPointWP\Utilities::updatePostImageFromUrl(int postId, string|null newUrl, string title)
+    int tp\TouchPointWP\Utilities::updatePostImageFromUrl(int postId, string|null newUrl, string title, bool verbose)
 
 Updates or removes a post's featured image from a URL (e.g. from TouchPoint).
 
@@ -447,9 +463,9 @@ If the $newUrl is blank or null, the image is removed.
 
 
 #### Arguments
-* postId **int*** newUrl **string|null*** title **string**
+* postId **int*** newUrl **string|null*** title **string*** verbose **bool**
 #### Returns
-* **int|string** - The attachmentId for the image.  Can be reused for other posts.
+* **int** - The attachmentId for the image.  Can be reused for other posts.
 
 ### standardizeHTags
 

@@ -368,21 +368,6 @@ Update a single person's information on WordPress, and WP User ID TouchPoint.
 #### Returns
 * **?\tp\TouchPointWP\Person** - The updated person, or null if no user was found/updated.
 
-### setLoginTokens
-
-    void tp\TouchPointWP\Person::setLoginTokens(string|null session, string|null login)
-
-Used for setting or clearing a user's login tokens
-
-
-
-* Visibility: **public**
-
-
-#### Arguments
-* session **string|null*** login **string|null**
-
-
 ### getActionButtons
 
     string tp\TouchPointWP\Person::getActionButtons(?string context, string btnClass, bool withTouchPointLink)
@@ -586,7 +571,7 @@ Objects must have a FamilyId or familyId field.  TODO standardize...   (#120)
 
     array tp\TouchPointWP\Person::ident(mixed inputData)
 
-Make the API call to get family members, store the results to the Session, and return them.
+Make the API call to get family members and return them.
 
 This is used for both formal and informal auth.  Email addresses should be checked for spam likelihood before this point.
 

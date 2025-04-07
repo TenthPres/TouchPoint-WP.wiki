@@ -99,9 +99,9 @@ Data is generally in json_decode($response[&#039;body&#039;])-&gt;data
 
 ### pyPost
 
-    \stdClass|array tp\TouchPointWP\Api::pyPost(string command, ?mixed data, int timeout)
+    \stdClass|array tp\TouchPointWP\Api::pyPost(string command, ?mixed data, int timeout, float timeTaken)
 
-
+Do a POST to the Python-Defined API.
 
 
 
@@ -112,6 +112,50 @@ Data is generally in json_decode($response[&#039;body&#039;])-&gt;data
 * command **string** - The thing to post
 * data **?mixed** - Data to post
 * timeout **int** - Amount of time in sec to wait before timing out.
+* timeTaken **float** - The time taken to complete the request.
 
 #### Returns
 * **\stdClass|array** - An object that corresponds to the Data python object in TouchPoint.
+
+### get
+
+    array|\WP_Error tp\TouchPointWP\Api::get(string command, array headers, ?int onBehalfPid, int timeout, float timeTaken)
+
+Do a GET to the standard API using a PAB.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* command **string** - The API endpoint to call
+* headers **array** - Headers to send with the request.
+* onBehalfPid **?int** - The PID of the user to act on behalf of.
+* timeout **int** - Amount of time in sec to wait before timing out.
+* timeTaken **float** - The time taken to complete the request.
+
+#### Returns
+* **array|\WP_Error** - The response from the Http request call.
+
+### post
+
+    array|\WP_Error tp\TouchPointWP\Api::post(string command, ?mixed data, array headers, ?int onBehalfPid, int timeout, float timeTaken)
+
+Do a POST to the standard API using a PAB.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* command **string** - The API endpoint to call
+* data **?mixed** - Data to post
+* headers **array** - Headers to send with the request.
+* onBehalfPid **?int** - The PID of the user to act on behalf of.
+* timeout **int** - Amount of time in sec to wait before timing out.
+* timeTaken **float** - The time taken to complete the request.
+
+#### Returns
+* **array|\WP_Error** - The response from the Http request call.

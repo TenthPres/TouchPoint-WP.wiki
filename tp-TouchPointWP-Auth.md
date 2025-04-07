@@ -54,22 +54,6 @@ Loads the module and initializes the other actions.
 #### Returns
 * **bool** - 
 
-### startSession
-
-    mixed tp\TouchPointWP\Auth::startSession()
-
-Starts a new session.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-#### Returns
-* **mixed**
-
 ### logout
 
     mixed tp\TouchPointWP\Auth::logout()
@@ -92,7 +76,7 @@ Does NOT actually log out of WordPress as this should be called by wp_logout, wh
 
 Placeholder for automatic login.
 
-
+TODO: this
 
 * Visibility: **public**
 * This method is **static**.
@@ -133,63 +117,6 @@ Generates the URL used to initiate a sign-in with TouchPoint.
 
 #### Returns
 * **string** - The authorization URL used for a TouchPoint login.
-
-### generateAntiForgeryId
-
-    string tp\TouchPointWP\Auth::generateAntiForgeryId()
-
-Get a random string with a timestamp on the end.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-#### Returns
-* **string** - 
-
-### validateApiKey
-
-    string|bool tp\TouchPointWP\Auth::validateApiKey(?string key, ?string host)
-
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* key **?string** - The api key to test against.  If no key is provided, validates the saved key.
-* host **?string** - The http hostname to use for this key. Will use $_SERVER[&#039;HTTP_HOST&#039;] if no value is
-provided.
-
-#### Returns
-* **string|bool** - 
-Returns true if the key is valid.
-Returns false is the key is invalid.
-Returns a new key if the provided key is valid, but expired. (Does not send it to the server -- that needs to be
-    handled separately.)
-
-### replaceApiKey
-
-    string tp\TouchPointWP\Auth::replaceApiKey(mixed host)
-
-Generates a key and saves it.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* host **mixed**
-#### Returns
-* **string** - 
 
 ### redirectLoginFormMaybe
 
@@ -261,7 +188,7 @@ Handle API requests
 
 ### authenticate
 
-    \WP_User|\WP_Error tp\TouchPointWP\Auth::authenticate(\WP_User|\WP_Error user, mixed username, mixed password)
+    \WP_Error|\WP_User|null tp\TouchPointWP\Auth::authenticate(\WP_Error|\WP_User|null user, mixed username, mixed password)
 
 Authenticates the user with TouchPoint
 
@@ -272,10 +199,10 @@ Authenticates the user with TouchPoint
 
 
 #### Arguments
-* user **WP_User|WP_Error** - A WP_User, if the user has already authenticated.
+* user **WP_Error|WP_User|null** - A WP_User, if the user has already authenticated.
 * username **mixed** - The username provided during form-based sign in. Not used.
 * password **mixed** - The password provided during form-based sign in. Not used.
 
 #### Returns
-* **\WP_User|\WP_Error** - The authenticated WP_User, or a WP_Error if there were errors.  The WP API expects
+* **\WP_Error|\WP_User|null** - The authenticated WP_User, or a WP_Error if there were errors.  The WP API expects
 WP_Error

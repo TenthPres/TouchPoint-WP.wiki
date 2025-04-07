@@ -8,6 +8,7 @@ This class wraps handlers for $_SESSION to make it more easily workable.
 
 * Class name: Session
 * Namespace: \tp\TouchPointWP\Utilities
+* **Warning:** this class is **deprecated**. This means that this class will likely be removed in a future version.
 
 
 
@@ -29,6 +30,7 @@ Start a session if one doesn't already exist.
 
 * Visibility: **public**
 * This method is **static**.
+* **Warning:** this method is **deprecated**. This means that this method will likely be removed in a future version.
 
 
 #### Arguments
@@ -47,6 +49,7 @@ Start a session if one doesn't already exist.
 
 * Visibility: **public**
 * This method is **static**.
+* **Warning:** this method is **deprecated**. This means that this method will likely be removed in a future version.
 
 
 
@@ -63,6 +66,7 @@ Start a session if one doesn't already exist.
 
 * Visibility: **public**
 * This method is **static**.
+* **Warning:** this method is **deprecated**. This means that this method will likely be removed in a future version.
 
 
 
@@ -78,6 +82,7 @@ Standard getter, though returns null if unset or session isn't established.
 
 
 * Visibility: **public**
+* **Warning:** this method is **deprecated**. This means that this method will likely be removed in a future version.
 
 
 #### Arguments
@@ -94,6 +99,7 @@ Standard setter
 
 
 * Visibility: **public**
+* **Warning:** this method is **deprecated**. This means that this method will likely be removed in a future version.
 
 
 #### Arguments

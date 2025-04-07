@@ -1,4 +1,4 @@
-tp\TouchPointWP\TouchPointWP_Settings
+tp\TouchPointWP\Settings
 ===============
 
 The Settings class - most settings are available through the default getter.
@@ -6,7 +6,7 @@ The Settings class - most settings are available through the default getter.
 
 
 
-* Class name: TouchPointWP_Settings
+* Class name: Settings
 * Namespace: \tp\TouchPointWP
 
 
@@ -44,7 +44,7 @@ Methods
 
 ### __construct
 
-    mixed tp\TouchPointWP\TouchPointWP_Settings::__construct(\tp\TouchPointWP\TouchPointWP parent)
+    mixed tp\TouchPointWP\Settings::__construct(\tp\TouchPointWP\TouchPointWP parent)
 
 Constructor function.
 
@@ -61,7 +61,7 @@ Constructor function.
 
 ### instance
 
-    \tp\TouchPointWP\TouchPointWP_Settings tp\TouchPointWP\TouchPointWP_Settings::instance(?\tp\TouchPointWP\TouchPointWP parent)
+    \tp\TouchPointWP\Settings tp\TouchPointWP\Settings::instance(?\tp\TouchPointWP\TouchPointWP parent)
 
 Main TouchPointWP_Settings Instance
 
@@ -75,11 +75,11 @@ Ensures only one instance of TouchPointWP_Settings is loaded or can be loaded.
 * parent **?\tp\TouchPointWP\TouchPointWP** - Object instance.
 
 #### Returns
-* **\tp\TouchPointWP\TouchPointWP_Settings** - instance
+* **\tp\TouchPointWP\Settings** - instance
 
 ### initSettings
 
-    void tp\TouchPointWP\TouchPointWP_Settings::initSettings()
+    void tp\TouchPointWP\Settings::initSettings()
 
 Initialise settings
 
@@ -93,7 +93,7 @@ Initialise settings
 
 ### hasValidApiSettings
 
-    bool tp\TouchPointWP\TouchPointWP_Settings::hasValidApiSettings()
+    bool tp\TouchPointWP\Settings::hasValidApiSettings()
 
 Indicates whether there are adequate settings in place for API calls.
 
@@ -108,7 +108,7 @@ Indicates whether there are adequate settings in place for API calls.
 
 ### addMenuItems
 
-    void tp\TouchPointWP\TouchPointWP_Settings::addMenuItems()
+    void tp\TouchPointWP\Settings::addMenuItems()
 
 Add settings page to admin menu
 
@@ -122,7 +122,7 @@ Add settings page to admin menu
 
 ### configureSettings
 
-    array tp\TouchPointWP\TouchPointWP_Settings::configureSettings(?array settings)
+    array tp\TouchPointWP\Settings::configureSettings(?array settings)
 
 Container for settings page arguments
 
@@ -139,7 +139,7 @@ Container for settings page arguments
 
 ### addSettingsLink
 
-    array tp\TouchPointWP\TouchPointWP_Settings::addSettingsLink(array links)
+    array tp\TouchPointWP\Settings::addSettingsLink(array links)
 
 Add settings link to plugin list table
 
@@ -156,7 +156,7 @@ Add settings link to plugin list table
 
 ### __get
 
-    string|false tp\TouchPointWP\TouchPointWP_Settings::__get(string what)
+    string|false tp\TouchPointWP\Settings::__get(string what)
 
 
 
@@ -173,7 +173,7 @@ Add settings link to plugin list table
 
 ### get
 
-    false|string|array tp\TouchPointWP\TouchPointWP_Settings::get(string what)
+    false|string|array tp\TouchPointWP\Settings::get(string what)
 
 Returns the setting, including default values.  Returns false if the value is undefined.
 
@@ -189,7 +189,7 @@ Returns the setting, including default values.  Returns false if the value is un
 
 ### set
 
-    bool tp\TouchPointWP\TouchPointWP_Settings::set(string what, mixed value, ?bool autoload)
+    bool tp\TouchPointWP\Settings::set(string what, mixed value, ?bool autoload)
 
 
 
@@ -205,7 +205,7 @@ Returns the setting, including default values.  Returns false if the value is un
 
 ### migrate
 
-    mixed tp\TouchPointWP\TouchPointWP_Settings::migrate()
+    mixed tp\TouchPointWP\Settings::migrate()
 
 Migrate settings from version to version.  This may be called even when a migration isn't necessary.
 
@@ -220,7 +220,7 @@ Migrate settings from version to version.  This may be called even when a migrat
 
 ### updateDeployedScripts
 
-    void tp\TouchPointWP\TouchPointWP_Settings::updateDeployedScripts()
+    void tp\TouchPointWP\Settings::updateDeployedScripts()
 
 Generate new scripts and deploy to TouchPoint.
 
@@ -234,7 +234,7 @@ Generate new scripts and deploy to TouchPoint.
 
 ### registerSettings
 
-    void tp\TouchPointWP\TouchPointWP_Settings::registerSettings()
+    void tp\TouchPointWP\Settings::registerSettings()
 
 Register plugin settings
 
@@ -248,7 +248,7 @@ Register plugin settings
 
 ### settings_section
 
-    void tp\TouchPointWP\TouchPointWP_Settings::settings_section(array section)
+    void tp\TouchPointWP\Settings::settings_section(array section)
 
 Settings section.
 
@@ -264,7 +264,7 @@ Settings section.
 
 ### settingsPage
 
-    void tp\TouchPointWP\TouchPointWP_Settings::settingsPage()
+    void tp\TouchPointWP\Settings::settingsPage()
 
 Load settings page content.
 
@@ -278,7 +278,7 @@ Load settings page content.
 
 ### validation_lowercase
 
-    string tp\TouchPointWP\TouchPointWP_Settings::validation_lowercase(string data)
+    string tp\TouchPointWP\Settings::validation_lowercase(string data)
 
 Force a value to lowercase; used as a validator
 
@@ -295,7 +295,7 @@ Force a value to lowercase; used as a validator
 
 ### __clone
 
-    mixed tp\TouchPointWP\TouchPointWP_Settings::__clone()
+    mixed tp\TouchPointWP\Settings::__clone()
 
 Cloning is forbidden.
 
@@ -310,7 +310,7 @@ Cloning is forbidden.
 
 ### __wakeup
 
-    mixed tp\TouchPointWP\TouchPointWP_Settings::__wakeup()
+    mixed tp\TouchPointWP\Settings::__wakeup()
 
 Unserializing instances of this class is forbidden.
 

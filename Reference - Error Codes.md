@@ -66,10 +66,12 @@ connecting to the database.
 # Login & User Processing
 
 ## 177001 - Site Not Authorized
+Deprecated.
 The authentication tool can be used, within a single script, for authenticating the user to multiple domains.  But, those
 domains much each have a valid API key in the TouchPoint settings. 
 
 ## 177002 - Expired Login Token
+Deprecated. 
 The token passed between TouchPoint and WordPress expired.  This will happen if the internet connection was lost during
 the login process.  Try again.
 
@@ -78,6 +80,7 @@ The token passed between TouchPoint and WordPress either has been used before, o
 logging in again.
 
 ## 177004 - Session could not be validated
+Deprecated. 
 The token passed between TouchPoint and WordPress either has been used before, or has otherwise been invalidated.  Try
 logging in again.
 
@@ -90,6 +93,10 @@ The user session was not initialized correctly and therefore can't be used.
 ## 177007 - No User Found
 The TouchPoint user's information has successfully been passed to WordPress, but there is no matching user in WordPress
 and automatic user provisioning is not enabled.  Enable automatic provisioning and this message should go away forever.
+
+## 177008 - No User Found
+The TouchPoint user's information is not acceptable as a WordPress user.  This is most likely because there is a 
+restriction in place that prevents the user from being created.
 
 
 # Geolocation Services
@@ -123,3 +130,7 @@ Something went wrong in calling the API. This is most likely from data changing 
 
 ## 179004 - People Query Failed
 A Person query in the API failed.
+
+## 179005 - Error Creating PAT
+A token used for communication between TouchPoint and WordPress could not be created.  This should be reported to the
+TouchPoint-WP developers.

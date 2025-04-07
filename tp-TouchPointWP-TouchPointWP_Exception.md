@@ -79,3 +79,18 @@ Get this in a JSON-compatible format
 
 #### Returns
 * **string** - 
+
+### toWpError
+
+    \WP_Error tp\TouchPointWP\TouchPointWP_Exception::toWpError()
+
+Convert this exception to a WP_Error object that can be passed through the WordPress API.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **\WP_Error** - 
