@@ -131,6 +131,9 @@ Something went wrong in calling the API. This is most likely from data changing 
 ## 179004 - People Query Failed
 A Person query in the API failed.
 
-## 179005 - Error Creating PAT
+## 179005 - People Count Failed
+A Person count in the API failed.
+
+## 179006 - Error Creating PAT
 A token used for communication between TouchPoint and WordPress could not be created.  This should be reported to the
 TouchPoint-WP developers.

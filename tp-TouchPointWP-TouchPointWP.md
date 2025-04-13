@@ -17,7 +17,7 @@ Constants
 
 ### VERSION
 
-    const VERSION = "0.0.95"
+    const VERSION = "0.0.96"
 
 
 
@@ -1321,6 +1321,22 @@ Data is generally in json_decode($response[&#039;body&#039;])-&gt;data
 #### Returns
 * **array** - An array with headers, body, and other keys.
 
+### doPersonCount
+
+    int tp\TouchPointWP\TouchPointWP::doPersonCount(array q, int timeout)
+
+Submit a person query to TouchPoint with a structured array with the parameters.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* q **array*** timeout **int**
+#### Returns
+* **int** - The number of people returned.
+
 ### doPersonQuery
 
     \stdClass tp\TouchPointWP\TouchPointWP::doPersonQuery(array q, bool verbose, int timeout)
@@ -1467,6 +1483,21 @@ Create a basic parameter array for doPersonQuery
 
 #### Returns
 * **mixed**
+
+### logOutTpWpUser
+
+    void tp\TouchPointWP\TouchPointWP::logOutTpWpUser()
+
+If the TPWP user is logged in, log them out.  This is useful for testing.  This user should never be used
+interactively.
+
+
+
+* Visibility: **public**
+
+
+
+
 
 ### setTpWpUserAsCurrent
 

@@ -60,7 +60,7 @@ Loads the module and initializes the other actions.
 
 Clear variables and potentially create a flag for the logout of TouchPoint.
 
-Does NOT actually log out of WordPress as this should be called by wp_logout, which accomplishes that.
+
 
 * Visibility: **public**
 * This method is **static**.

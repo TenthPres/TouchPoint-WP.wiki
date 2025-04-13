@@ -159,3 +159,17 @@ Do a POST to the standard API using a PAB.
 
 #### Returns
 * **array|\WP_Error** - The response from the Http request call.
+
+### invalidatePAT
+
+    void tp\TouchPointWP\Api::invalidatePAT()
+
+Invalidate the existing PAT, both here and on the server.
+
+
+
+* Visibility: **public**
+
+
+
+
