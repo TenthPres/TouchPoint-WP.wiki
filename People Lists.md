@@ -27,16 +27,17 @@ Use this filter to change the generated HTML for a Person.  The parameters are:
 1. A StringableArray containing the actions to be listed. 
 2. The Person object, which can be used for fetching other details
 3. An optional Context variable which is passed from the `Person::getActionButtons($context)` 
+4. An optional CSS class to apply to the buttons.
 
 **Example:** Adds a link to directly email the person if they have a church email account.
 ```php
-function my_person_actions_filter($content, $person, $context) {
+function my_person_actions_filter($content, $person, $context, $btnClass) {
     if (substr($person->user_email, -9) === 'tenth.org') {
-        $content->append("<a href=\"mailto:{$person->user_email}\">Email</a>");
+        $content->append("<a class=\"$btnClass\" href=\"mailto:{$person->user_email}\">Email</a>");
     }
     return $content;
 }
-add_filter('tp_person_actions', 'my_person_actions_filter', 10, 3);
+add_filter('tp_person_actions', 'my_person_actions_filter', 10, 4);
 ```
 
 ### tp_person_allow_contact
