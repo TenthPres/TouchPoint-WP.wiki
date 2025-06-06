@@ -522,6 +522,23 @@ to go and won't cause collisions.
 * postId **mixed*** newSlug **mixed**
 
 
+### stringToSlug
+
+    string tp\TouchPointWP\Utilities::stringToSlug(string s)
+
+Convert a string to something that's acceptable for use as a slug.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* s **string**
+#### Returns
+* **string** - 
+
 ### checkForUpdate
 
     ?object tp\TouchPointWP\Utilities::checkForUpdate()

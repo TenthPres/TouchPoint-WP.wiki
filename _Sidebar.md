@@ -21,12 +21,15 @@ PHP API Index
     * tp\TouchPointWP
         * [Api](tp-TouchPointWP-Api)
         * [Auth](tp-TouchPointWP-Auth)
+        * tp\TouchPointWP\Blocks
+            * [BlocksController](tp-TouchPointWP-Blocks-BlocksController)
         * [CalendarGrid](tp-TouchPointWP-CalendarGrid)
         * [EventsCalendar](tp-TouchPointWP-EventsCalendar)
         * [ExtraValueHandler](tp-TouchPointWP-ExtraValueHandler)
         * [Geo](tp-TouchPointWP-Geo)
         * tp\TouchPointWP\Interfaces
             * [api](tp-TouchPointWP-Interfaces-api)
+            * [apiMeeting](tp-TouchPointWP-Interfaces-apiMeeting)
             * [hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
             * [hierarchical](tp-TouchPointWP-Interfaces-hierarchical)
             * [module](tp-TouchPointWP-Interfaces-module)

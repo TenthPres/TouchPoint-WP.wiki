@@ -370,7 +370,7 @@ Update a single person's information on WordPress, and WP User ID TouchPoint.
 
 ### getActionButtons
 
-    string tp\TouchPointWP\Person::getActionButtons(?string context, string btnClass, bool withTouchPointLink)
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Person::getActionButtons(?string context, string btnClass, bool withTouchPointLink)
 
 Returns the html with buttons for actions the user can perform.  This must be called *within* an element with
 the `data-tp-person` attribute with the invId as the value.
@@ -386,7 +386,7 @@ the `data-tp-person` attribute with the invId as the value.
 elements.
 * withTouchPointLink **bool**
 #### Returns
-* **string** - 
+* **\tp\TouchPointWP\Utilities\StringableArray** - 
 
 ### enqueueForJS_byPeopleId
 

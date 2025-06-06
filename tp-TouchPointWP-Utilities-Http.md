@@ -288,6 +288,22 @@ Constants
 
 
 
+### PRECONDITION_REQUIRED
+
+    const PRECONDITION_REQUIRED = 428
+
+
+
+
+
+### TOO_MANY_REQUESTS
+
+    const TOO_MANY_REQUESTS = 429
+
+
+
+
+
 ### SERVER_ERROR
 
     const SERVER_ERROR = 500

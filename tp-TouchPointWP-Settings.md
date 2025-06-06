@@ -79,15 +79,17 @@ Ensures only one instance of TouchPointWP_Settings is loaded or can be loaded.
 
 ### initSettings
 
-    void tp\TouchPointWP\Settings::initSettings()
+    void tp\TouchPointWP\Settings::initSettings(bool withStrings)
 
-Initialise settings
+Initialize settings
 
 
 
 * Visibility: **public**
 
 
+#### Arguments
+* withStrings **bool** - Indicates that labels need to be included
 
 
 

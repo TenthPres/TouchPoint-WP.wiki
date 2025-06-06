@@ -134,6 +134,23 @@ Determines whether to redirect to the TouchPoint login automatically, and does s
 #### Returns
 * **mixed**
 
+### redirectLoginCompleteMaybe
+
+    mixed tp\TouchPointWP\Auth::redirectLoginCompleteMaybe(string redirect_to, ?string requested_redirect_to, \WP_User|\WP_Error|null user)
+
+Determines whether to redirect to allow the user to continue to the destination page after logging in.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* redirect_to **string*** requested_redirect_to **?string*** user **WP_User|WP_Error|null**
+#### Returns
+* **mixed**
+
 ### removeAdminBarMaybe
 
     mixed tp\TouchPointWP\Auth::removeAdminBarMaybe()
@@ -149,6 +166,21 @@ Prevents the admin bar from being displayed for users who can't edit or change a
 
 #### Returns
 * **mixed**
+
+### preventAdminAccessMaybe
+
+    void tp\TouchPointWP\Auth::preventAdminAccessMaybe()
+
+Prevents access to the WordPress admin area for users who can't edit or change anything.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
 
 ### overwriteProfileUrl
 
@@ -166,6 +198,23 @@ Replace the default WordPress profile link with a link to the user's TouchPoint 
 * url **string**
 #### Returns
 * **string** - 
+
+### getProfileUrl
+
+    string|null tp\TouchPointWP\Auth::getProfileUrl(int|null peopleId)
+
+Assembles the URL to the TouchPoint profile for a given People ID.  Assumes current user if no peopleId is given.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* peopleId **int|null**
+#### Returns
+* **string|null** - 
 
 ### api
 

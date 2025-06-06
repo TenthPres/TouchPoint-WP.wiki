@@ -80,6 +80,38 @@ Constants
 
 
 
+### MEETING_IS_GROUP_MEMBER
+
+    const MEETING_IS_GROUP_MEMBER = \tp\TouchPointWP\TouchPointWP::SETTINGS_PREFIX . "isGroupMember"
+
+
+
+
+
+### GROUP_NONE
+
+    const GROUP_NONE = "none"
+
+
+
+
+
+### GROUP_UNSCHEDULED
+
+    const GROUP_UNSCHEDULED = "unscheduled"
+
+
+
+
+
+### GROUP_ALL
+
+    const GROUP_ALL = "all"
+
+
+
+
+
 ### SHORTCODE_GRID
 
     const SHORTCODE_GRID = \tp\TouchPointWP\TouchPointWP::SHORTCODE_PREFIX . "Calendar"
@@ -335,6 +367,36 @@ Get notable attributes.
 
 #### Returns
 * **\tp\TouchPointWP\Utilities\StringableArray** - 
+
+### isMeetingGroup
+
+    mixed tp\TouchPointWP\Meeting::isMeetingGroup()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
+
+### isMeetingGroupMember
+
+    mixed tp\TouchPointWP\Meeting::isMeetingGroupMember()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **mixed**
 
 ### isFeatured
 

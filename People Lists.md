@@ -24,7 +24,7 @@ adjusted using the `tp_person_actions` filter described below.
 
 #### tp_person_actions
 Use this filter to change the generated HTML for a Person.  The parameters are:
-1. The existing string after it's generated
+1. A StringableArray containing the actions to be listed. 
 2. The Person object, which can be used for fetching other details
 3. An optional Context variable which is passed from the `Person::getActionButtons($context)` 
 
@@ -32,7 +32,7 @@ Use this filter to change the generated HTML for a Person.  The parameters are:
 ```php
 function my_person_actions_filter($content, $person, $context) {
     if (substr($person->user_email, -9) === 'tenth.org') {
-        $content .= "<a href=\"mailto:{$person->user_email}\">Email</a>";
+        $content->append("<a href=\"mailto:{$person->user_email}\">Email</a>");
     }
     return $content;
 }

@@ -456,7 +456,7 @@ things happen.
 
 ### doCacheHeaders
 
-    mixed tp\TouchPointWP\TouchPointWP::doCacheHeaders(int cacheLevel)
+    mixed tp\TouchPointWP\TouchPointWP::doCacheHeaders(?int cacheLevel)
 
 Spit out headers that prevent caching.  Useful for API calls.
 
@@ -467,7 +467,7 @@ Spit out headers that prevent caching.  Useful for API calls.
 
 
 #### Arguments
-* cacheLevel **int**
+* cacheLevel **?int**
 #### Returns
 * **mixed**
 
@@ -535,6 +535,23 @@ Whether the current user is an admin.
 
 
 
+#### Returns
+* **bool** - 
+
+### userHasEditingPermissions
+
+    bool tp\TouchPointWP\TouchPointWP::userHasEditingPermissions(int|null userId)
+
+Determine if the current user can edit anything and therefore may need access to wp-admin.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* userId **int|null**
 #### Returns
 * **bool** - 
 
@@ -1484,21 +1501,6 @@ Create a basic parameter array for doPersonQuery
 #### Returns
 * **mixed**
 
-### logOutTpWpUser
-
-    void tp\TouchPointWP\TouchPointWP::logOutTpWpUser()
-
-If the TPWP user is logged in, log them out.  This is useful for testing.  This user should never be used
-interactively.
-
-
-
-* Visibility: **public**
-
-
-
-
-
 ### setTpWpUserAsCurrent
 
     void tp\TouchPointWP\TouchPointWP::setTpWpUserAsCurrent()
@@ -1523,6 +1525,22 @@ Restore the actual user to the user position.
 
 
 * Visibility: **public**
+
+
+
+
+
+### handlePhpShutdown
+
+    void tp\TouchPointWP\TouchPointWP::handlePhpShutdown()
+
+Deal with the fallout should PHP timeout, probably on a sync operation.  This needs to be very VERY
+graceful since its tied into fatal error handling.
+
+
+
+* Visibility: **public**
+* This method is **static**.
 
 
 

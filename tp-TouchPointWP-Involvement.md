@@ -66,7 +66,7 @@ Constants
 
 ### CRON_OFFSET
 
-    const CRON_OFFSET = 86400 + 3600
+    const CRON_OFFSET = 86400 - 3600
 
 
 
@@ -514,6 +514,23 @@ Create relevant objects from a given post
 * post **WP_Post**
 #### Returns
 * **?\tp\TouchPointWP\PostTypeCapable** - 
+
+### fromInvolvementId
+
+    ?\tp\TouchPointWP\Involvement tp\TouchPointWP\Involvement::fromInvolvementId(string postType, int involvementId)
+
+Create an Involvement object from an object from its involvement ID.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* postType **string*** involvementId **int**
+#### Returns
+* **?\tp\TouchPointWP\Involvement** - 
 
 ### api
 

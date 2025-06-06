@@ -95,7 +95,7 @@ Get an array of the
 
 ### getLocationForIP
 
-    mixed tp\TouchPointWP\Location::getLocationForIP(string ipAddress)
+    mixed tp\TouchPointWP\Location::getLocationForIP(?string ipAddress)
 
 
 
@@ -106,7 +106,7 @@ Get an array of the
 
 
 #### Arguments
-* ipAddress **string**
+* ipAddress **?string**
 #### Returns
 * **mixed**
 
