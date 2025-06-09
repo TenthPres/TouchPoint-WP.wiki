@@ -28,6 +28,7 @@ PHP API Index
         * [ExtraValueHandler](tp-TouchPointWP-ExtraValueHandler)
         * [Geo](tp-TouchPointWP-Geo)
         * tp\TouchPointWP\Interfaces
+            * [actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
             * [api](tp-TouchPointWP-Interfaces-api)
             * [apiMeeting](tp-TouchPointWP-Interfaces-apiMeeting)
             * [hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
@@ -63,6 +64,7 @@ PHP API Index
             * [DateTimeExtended](tp-TouchPointWP-Utilities-DateTimeExtended)
             * [Http](tp-TouchPointWP-Utilities-Http)
             * [ImageConversions](tp-TouchPointWP-Utilities-ImageConversions)
+            * [NotableAttributes](tp-TouchPointWP-Utilities-NotableAttributes)
             * [PersonArray](tp-TouchPointWP-Utilities-PersonArray)
             * [PersonQuery](tp-TouchPointWP-Utilities-PersonQuery)
             * [Session](tp-TouchPointWP-Utilities-Session)

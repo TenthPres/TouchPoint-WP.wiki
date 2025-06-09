@@ -329,7 +329,7 @@ Get the human-readable schedule for the meeting as a string or set of strings in
 
 ### notableAttributes
 
-    string[] tp\TouchPointWP\PostTypeCapable::notableAttributes(array exclude)
+    \tp\TouchPointWP\Utilities\NotableAttributes tp\TouchPointWP\PostTypeCapable::notableAttributes(array|\tp\TouchPointWP\Utilities\StringableArray exclude)
 
 Get notable attributes.
 
@@ -341,22 +341,21 @@ Get notable attributes.
 
 
 #### Arguments
-* exclude **array** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
+* exclude **array|[array](tp-TouchPointWP-Utilities-StringableArray)** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
 
 #### Returns
-* **string[]** - 
+* **\tp\TouchPointWP\Utilities\NotableAttributes** - 
 
 ### getActionButtons
 
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Interfaces\actionButtons::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
 
 
 
 
 
 * Visibility: **public**
-* This method is **abstract**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+* This method is defined by [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
 
 
 #### Arguments

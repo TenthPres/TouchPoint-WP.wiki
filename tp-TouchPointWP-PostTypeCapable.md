@@ -9,7 +9,7 @@ This is a base class for those objects that can be derived from a Post.
 * Class name: PostTypeCapable
 * Namespace: \tp\TouchPointWP
 * This is an **abstract** class
-* This class implements: [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
+* This class implements: [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost), [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
 
 
 
@@ -88,7 +88,7 @@ Get the link for the post.
 
 ### notableAttributes
 
-    string[] tp\TouchPointWP\PostTypeCapable::notableAttributes(array exclude)
+    \tp\TouchPointWP\Utilities\NotableAttributes tp\TouchPointWP\PostTypeCapable::notableAttributes(array|\tp\TouchPointWP\Utilities\StringableArray exclude)
 
 Get notable attributes.
 
@@ -99,31 +99,10 @@ Get notable attributes.
 
 
 #### Arguments
-* exclude **array** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
+* exclude **array|[array](tp-TouchPointWP-Utilities-StringableArray)** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
 
 #### Returns
-* **string[]** - 
-
-### getActionButtons
-
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
-
-
-
-
-
-* Visibility: **public**
-* This method is **abstract**.
-
-
-#### Arguments
-* context **string|null** - A string that gives filters some context for where the request is coming from
-* btnClass **string** - HTML class names to put into the buttons/links
-* withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
-* absoluteLinks **bool** - Set true to make the links absolute, so they work from apps or emails.
-
-#### Returns
-* **\tp\TouchPointWP\Utilities\StringableArray** - 
+* **\tp\TouchPointWP\Utilities\NotableAttributes** - 
 
 ### postIsType
 
@@ -193,3 +172,24 @@ Loads the module and initializes the other actions.
 
 #### Returns
 * **bool** - 
+
+### getActionButtons
+
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Interfaces\actionButtons::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
+
+
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
+
+
+#### Arguments
+* context **string|null** - A string that gives filters some context for where the request is coming from
+* btnClass **string** - HTML class names to put into the buttons/links
+* withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
+* absoluteLinks **bool** - Set true to make the links absolute, so they work from apps or emails.
+
+#### Returns
+* **\tp\TouchPointWP\Utilities\StringableArray** - 

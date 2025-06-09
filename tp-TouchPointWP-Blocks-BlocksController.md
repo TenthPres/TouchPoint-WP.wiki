@@ -37,9 +37,9 @@ through the block editor in the corresponding context.
 #### Returns
 * **mixed**
 
-### enqueue_block_assets
+### enqueueBlockAssets
 
-    mixed tp\TouchPointWP\Blocks\BlocksController::enqueue_block_assets()
+    mixed tp\TouchPointWP\Blocks\BlocksController::enqueueBlockAssets()
 
 
 

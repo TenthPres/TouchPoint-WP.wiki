@@ -411,6 +411,22 @@ Get an array of Involvement Post Types
 #### Returns
 * **array** - 
 
+### getPostTypesSummary
+
+    array[] tp\TouchPointWP\Involvement::getPostTypesSummary()
+
+Get an array of Involvement Post Types, with some basic info
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+#### Returns
+* **array[]** - 
+
 ### actionsShortcode
 
     string tp\TouchPointWP\Involvement::actionsShortcode(array|string params, string content)
@@ -838,7 +854,7 @@ be printed to jsonLd for some reason (e.g. required fields are missing).
 
 ### notableAttributes
 
-    string[] tp\TouchPointWP\PostTypeCapable::notableAttributes(array exclude)
+    \tp\TouchPointWP\Utilities\NotableAttributes tp\TouchPointWP\PostTypeCapable::notableAttributes(array|\tp\TouchPointWP\Utilities\StringableArray exclude)
 
 Get notable attributes.
 
@@ -850,22 +866,21 @@ Get notable attributes.
 
 
 #### Arguments
-* exclude **array** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
+* exclude **array|[array](tp-TouchPointWP-Utilities-StringableArray)** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
 
 #### Returns
-* **string[]** - 
+* **\tp\TouchPointWP\Utilities\NotableAttributes** - 
 
 ### getActionButtons
 
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\PostTypeCapable::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Interfaces\actionButtons::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
 
 
 
 
 
 * Visibility: **public**
-* This method is **abstract**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
+* This method is defined by [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
 
 
 #### Arguments

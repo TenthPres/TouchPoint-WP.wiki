@@ -9,7 +9,7 @@ The Person class connects a WordPress User with a TouchPoint Person.
 * Class name: Person
 * Namespace: \tp\TouchPointWP
 * Parent class: WP_User
-* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), JsonSerializable, [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), JsonSerializable, [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
 
 
 Constants
@@ -370,21 +370,22 @@ Update a single person's information on WordPress, and WP User ID TouchPoint.
 
 ### getActionButtons
 
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Person::getActionButtons(?string context, string btnClass, bool withTouchPointLink)
+    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Interfaces\actionButtons::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
 
-Returns the html with buttons for actions the user can perform.  This must be called *within* an element with
-the `data-tp-person` attribute with the invId as the value.
+
 
 
 
 * Visibility: **public**
+* This method is defined by [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
 
 
 #### Arguments
-* context **?string** - A reference to where the action buttons are meant to be used.
-* btnClass **string** - A string for classes to add to the buttons.  Note that buttons can be a or button
-elements.
-* withTouchPointLink **bool**
+* context **string|null** - A string that gives filters some context for where the request is coming from
+* btnClass **string** - HTML class names to put into the buttons/links
+* withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
+* absoluteLinks **bool** - Set true to make the links absolute, so they work from apps or emails.
+
 #### Returns
 * **\tp\TouchPointWP\Utilities\StringableArray** - 
 

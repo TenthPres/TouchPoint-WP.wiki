@@ -22,7 +22,7 @@ Methods
 
 ### __construct
 
-    mixed tp\TouchPointWP\Utilities\StringableArray::__construct(string separator, object|array array, int flags, string iteratorClass)
+    mixed tp\TouchPointWP\Utilities\StringableArray::__construct(object|array array, int flags, string iteratorClass)
 
 StringableArray constructor.
 
@@ -32,7 +32,7 @@ StringableArray constructor.
 
 
 #### Arguments
-* separator **string*** array **object|array*** flags **int*** iteratorClass **string**
+* array **object|array*** flags **int*** iteratorClass **string**
 #### Returns
 * **mixed**
 
@@ -67,6 +67,21 @@ Append to the start of the array.
 #### Returns
 * **mixed**
 
+### toArray
+
+    array tp\TouchPointWP\Utilities\StringableArray::toArray()
+
+Get the stringable array, as an array.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **array** - 
+
 ### contains
 
     bool tp\TouchPointWP\Utilities\StringableArray::contains(mixed needle)
@@ -82,6 +97,21 @@ Determine if the stringable array (haystack) contains the given needle
 * needle **mixed**
 #### Returns
 * **bool** - 
+
+### keys
+
+    array tp\TouchPointWP\Utilities\StringableArray::keys()
+
+Get the keys of the array.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **array** - 
 
 ### __toString
 
@@ -100,7 +130,7 @@ Standard method to stringify.
 
 ### join
 
-    string tp\TouchPointWP\Utilities\StringableArray::join(string|null separator)
+    string tp\TouchPointWP\Utilities\StringableArray::join(string|null separator, string|null prefix, string|null postfix)
 
 Link the items together with a given separator, which may be different from the separator used in the constructor.
 
@@ -110,7 +140,7 @@ Link the items together with a given separator, which may be different from the 
 
 
 #### Arguments
-* separator **string|null**
+* separator **string|null*** prefix **string|null*** postfix **string|null**
 #### Returns
 * **string** - 
 
