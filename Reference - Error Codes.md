@@ -43,6 +43,9 @@ The TouchPoint-WP API was asked to find an Involvement with an invalid Involveme
 ## 171003 - Invalid Meeting ID provided
 The TouchPoint-WP API was asked to find a Meeting with an invalid Meeting ID.  A valid Meeting ID is required.
 
+## 171004 - The post is a Meeting, not an Involvement.
+A meeting was provided when an Involvement was expected.
+
 # Partners
 
 ## 172001 - Unexpected Date/Time Format

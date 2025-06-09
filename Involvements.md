@@ -78,11 +78,11 @@ are affiliated with a specific ministry on that ministry's separate page.
 - div - int - If you would like to filter the list down to only show involvements from one division, put the division ID here.
 
 #### Example
-This example shows the Involvements of the 'tp_inv_smallgroup' type which are also in Division 18.  At Tenth, this is College
+This example shows the Involvements of the 'inv_smallgroup' type which are also in Division 18.  At Tenth, this is College
 ministry Small Groups. 
 
 ```html
-[TP-Inv-List type=tp_inv_smallgroup div=18]
+[TP-Inv-List type=inv_smallgroup div=18]
 ```
 
 ## Filters
