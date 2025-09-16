@@ -3,8 +3,14 @@ install it into WordPress by going to Plugins > Add New  > Upload Plugin. Update
 updating system.
 
 2. Configure the options on the TouchPoint-WP Settings page (in the 'Settings' menu of WordPress Admin).
-    1. Most tools require a Username and Password from an API User account.  If you don't have one, you may need to open 
-       a support ticket with TouchPoint for one to be created. 
+    1. Among the most important settings, you will need a username and password for a user in TouchPoint.  We **strongly**
+    recommend creating a user account specifically for this purpose that is NOT connected to one of your staff people. 
+    This user will need ALL the following roles in TouchPoint:
+        - Admin
+        - Access
+        - ApiOnly (If you don't see this option, ask TouchPoint support to add it to the user)
+        - ApiWrite (If you don't see this option, ask TouchPoint support to add it to the user)
+        - Finance (if you want the plugin to access any reports that include giving information in any way)
        
 3. From the bottom of the Basic Settings page, click "Generate Scripts".  The scripts to be imported into 
 TouchPoint will be generated, and will be downloaded in a file named "TouchPoint-WP-Scripts.zip".  **The scripts change 
