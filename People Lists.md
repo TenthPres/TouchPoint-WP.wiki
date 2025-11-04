@@ -16,6 +16,9 @@ to show.
 Currently, you can only list all members of an involvement.  That is, you 
 cannot list the people on a status flag, nor can you only show the leaders.
 
+You can add options for the class of the whole list and the buttons using the
+`class` and `btnClass` attributes respectively. 
+
 By default, each person has a "Contact" button.  This button creates a new
 Task for the with the message provided by the user.  This action can be 
 adjusted using the `tp_person_actions` filter described below.
@@ -26,8 +29,8 @@ adjusted using the `tp_person_actions` filter described below.
 Use this filter to change the generated HTML for a Person.  The parameters are:
 1. A StringableArray containing the actions to be listed. 
 2. The Person object, which can be used for fetching other details
-3. An optional Context variable which is passed from the `Person::getActionButtons($context)` 
-4. An optional CSS class to apply to the buttons.
+3. An optional Context string indicating where the method is being called from.
+4. CSS classes that you may want to apply to the buttons from the `btnClass` attribute, or other plugins. 
 
 **Example:** Adds a link to directly email the person if they have a church email account.
 ```php
