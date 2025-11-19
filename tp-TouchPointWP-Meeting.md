@@ -9,7 +9,7 @@ Handle meeting content, particularly RSVPs.
 * Class name: Meeting
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo), [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical), [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
 
 
 Constants
@@ -635,6 +635,22 @@ Indicate the tense of the meeting.
 
 #### Returns
 * **string** - 
+
+### isPast
+
+    bool tp\TouchPointWP\Interfaces\involvementMeetingCommon::isPast()
+
+Indicates if the meeting is in the past.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
+
+
+
+#### Returns
+* **bool** - 
 
 ### isMultiDay
 

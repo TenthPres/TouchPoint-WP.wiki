@@ -542,7 +542,7 @@ Whether the current user is an admin.
 
     bool tp\TouchPointWP\TouchPointWP::userHasEditingPermissions(int|null userId)
 
-Determine if the current user can edit anything and therefore may need access to wp-admin.
+Determine if the current user can edit *anything* and therefore may need access to wp-admin.
 
 
 
@@ -1035,6 +1035,22 @@ Format the list of divisions into an array with form-name-friendly IDs as the ke
 #### Returns
 * **string[]** - 
 
+### getImportedDivisions
+
+    object[] tp\TouchPointWP\TouchPointWP::getImportedDivisions()
+
+Returns an array of objects that correspond to divisions that are actively being imported as a taxonomy.  Each
+Division has a name and an id.  The name is both the Program and Division.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **object[]** - 
+
 ### getDivisions
 
     mixed tp\TouchPointWP\TouchPointWP::getDivisions()
@@ -1507,6 +1523,20 @@ Create a basic parameter array for doPersonQuery
 
 Make the TPWP user the active one, so permissions are not dependent on whoever happens to be running things
 at the moment.
+
+
+
+* Visibility: **public**
+
+
+
+
+
+### logoutServiceMaybe
+
+    void tp\TouchPointWP\TouchPointWP::logoutServiceMaybe()
+
+If the current user is somehow making requests as the TouchPoint service, log out (or switch back to the proper user)
 
 
 

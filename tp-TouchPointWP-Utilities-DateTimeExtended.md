@@ -1,7 +1,7 @@
 tp\TouchPointWP\Utilities\DateTimeExtended
 ===============
 
-A collection of people, easily cast to string.
+A helper class for DateTimeImmutable.
 
 
 
@@ -46,5 +46,21 @@ Methods
 
 #### Arguments
 * time **mixed*** timezone **mixed**
+#### Returns
+* **mixed**
+
+### format
+
+    mixed tp\TouchPointWP\Utilities\DateTimeExtended::format(string format)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* format **string**
 #### Returns
 * **mixed**

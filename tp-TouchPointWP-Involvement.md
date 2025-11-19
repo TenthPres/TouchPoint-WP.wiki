@@ -9,7 +9,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
 * Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical), JsonSerializable, [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
+* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), JsonSerializable, [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
 
 
 Constants
@@ -492,7 +492,8 @@ Print a list of involvements that match the given criteria.
 
 
 #### Arguments
-* params **array|string*** content **string**
+* params **array|string*** content **string** - A string that is shown if no content is available.
+
 #### Returns
 * **string** - 
 
@@ -672,7 +673,7 @@ Put SmallGroup objects in order of increasing distance.  Closed groups go to the
 
 ### sortPosts
 
-    int tp\TouchPointWP\Involvement::sortPosts(\WP_Post a, \WP_Post b)
+    int tp\TouchPointWP\Involvement::sortPosts(\WP_Post|\tp\TouchPointWP\Involvement a, \WP_Post|\tp\TouchPointWP\Involvement b)
 
 Put Post objects that represent Small Groups in order of increasing distance.
 
@@ -683,7 +684,7 @@ Put Post objects that represent Small Groups in order of increasing distance.
 
 
 #### Arguments
-* a **WP_Post*** b **WP_Post**
+* a **WP_Post|[WP_Post](tp-TouchPointWP-Involvement)*** b **WP_Post|[WP_Post](tp-TouchPointWP-Involvement)**
 #### Returns
 * **int** - 
 
@@ -911,6 +912,22 @@ etc.
 
 #### Returns
 * **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.
+
+### isPast
+
+    bool tp\TouchPointWP\Interfaces\involvementMeetingCommon::isPast()
+
+Indicates if the meeting is in the past.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
+
+
+
+#### Returns
+* **bool** - 
 
 ### getJsInstantiationString
 

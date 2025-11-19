@@ -77,6 +77,28 @@ Ensures only one instance of Api is loaded or can be loaded.
 #### Returns
 * **\tp\TouchPointWP\Api** - instance
 
+### uGet
+
+    array|\WP_Error tp\TouchPointWP\Api::uGet(string command, array parameters, array headers, ?int onBehalfPid, int timeout, float timeTaken)
+
+Gets data from the API with Basic User Auth.
+
+This method is provided until TouchPoint has been updated to allow PAT authentication on more endpoints.  The
+signature is identical to the PAT version so replacement later should be easy, however, onbehalf
+
+* Visibility: **public**
+
+
+#### Arguments
+* command **string** - The API endpoint to call
+* parameters **array*** headers **array** - Headers to send with the request.
+* onBehalfPid **?int** - The PID of the user to act on behalf of.
+* timeout **int** - Amount of time in sec to wait before timing out.
+* timeTaken **float** - The time taken to complete the request.
+
+#### Returns
+* **array|\WP_Error** - An array with headers, body, and other keys
+
 ### pyGet
 
     \stdClass|array tp\TouchPointWP\Api::pyGet(string command, ?array parameters, int timeout, mixed verbose)
@@ -119,9 +141,9 @@ Do a POST to the Python-Defined API.
 
 ### get
 
-    array|\WP_Error tp\TouchPointWP\Api::get(string command, array headers, ?int onBehalfPid, int timeout, float timeTaken)
+    array|\WP_Error tp\TouchPointWP\Api::get(string command, array parameters, array headers, ?int onBehalfPid, int timeout, float timeTaken)
 
-Do a GET to the standard API using a PAB.
+Do a GET to the standard API using a PAT.
 
 
 
@@ -130,6 +152,7 @@ Do a GET to the standard API using a PAB.
 
 #### Arguments
 * command **string** - The API endpoint to call
+* parameters **array** - URL parameters to be added.
 * headers **array** - Headers to send with the request.
 * onBehalfPid **?int** - The PID of the user to act on behalf of.
 * timeout **int** - Amount of time in sec to wait before timing out.
@@ -142,7 +165,7 @@ Do a GET to the standard API using a PAB.
 
     array|\WP_Error tp\TouchPointWP\Api::post(string command, ?mixed data, array headers, ?int onBehalfPid, int timeout, float timeTaken)
 
-Do a POST to the standard API using a PAB.
+Do a POST to the standard API using a PAT.
 
 
 
