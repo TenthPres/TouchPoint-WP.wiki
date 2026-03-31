@@ -17,7 +17,7 @@ Constants
 
 ### VERSION
 
-    const VERSION = "0.0.96"
+    const VERSION = "0.0.97"
 
 
 
@@ -103,6 +103,14 @@ Constants
 
 
 
+### API_ENDPOINT_LOOKUP
+
+    const API_ENDPOINT_LOOKUP = "lookup"
+
+
+
+
+
 ### API_ENDPOINT_REPORT
 
     const API_ENDPOINT_REPORT = "report"
@@ -122,6 +130,14 @@ Constants
 ### API_ENDPOINT_CLEANUP
 
     const API_ENDPOINT_CLEANUP = "cleanup"
+
+
+
+
+
+### API_ENDPOINT_BLOCKS
+
+    const API_ENDPOINT_BLOCKS = "blocks"
 
 
 
@@ -193,7 +209,15 @@ Constants
 
 ### CACHE_TTL
 
-    const CACHE_TTL = 8
+    const CACHE_TTL = 8 * 3600
+
+
+
+
+
+### CACHE_TTL_SHORT
+
+    const CACHE_TTL_SHORT = 120
 
 
 
@@ -1004,6 +1028,22 @@ Sort a list of hierarchical terms into a list in which each parent is immediatel
 #### Returns
 * **?string** - The URL of the TouchPoint instance.  Null if not set.
 
+### getMemberTypesForInvolvements
+
+    array tp\TouchPointWP\TouchPointWP::getMemberTypesForInvolvements(string[] involvements)
+
+Get the member types currently in use for the given involvements.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* involvements **string[]**
+#### Returns
+* **array** - 
+
 ### getMemberTypesForDivisions
 
     array tp\TouchPointWP\TouchPointWP::getMemberTypesForDivisions(string[] divisions)
@@ -1452,7 +1492,7 @@ function.
 
 ### enqueuePartialsStyle
 
-    mixed tp\TouchPointWP\TouchPointWP::enqueuePartialsStyle()
+    mixed tp\TouchPointWP\TouchPointWP::enqueuePartialsStyle(?string context)
 
 This function enqueues the stylesheet for the default templates, to avoid registering the style on sites where
 custom templates exist.
@@ -1463,9 +1503,27 @@ custom templates exist.
 * This method is **static**.
 
 
-
+#### Arguments
+* context **?string**
 #### Returns
 * **mixed**
+
+### includePartialsStyle
+
+    bool tp\TouchPointWP\TouchPointWP::includePartialsStyle(string|null context)
+
+Determines if the partials style should be rendered.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* context **string|null**
+#### Returns
+* **bool** - 
 
 ### enqueueActionsStyle
 
@@ -1485,6 +1543,23 @@ the filter can make an informed decision about whether to exclude the stylesheet
 
 #### Returns
 * **mixed**
+
+### includeActionsStyle
+
+    bool tp\TouchPointWP\TouchPointWP::includeActionsStyle(string action)
+
+Determines if the actions style should be rendered.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* action **string**
+#### Returns
+* **bool** - 
 
 ### newQueryObject
 

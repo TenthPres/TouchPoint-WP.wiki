@@ -141,7 +141,7 @@ Do a POST to the Python-Defined API.
 
 ### get
 
-    array|\WP_Error tp\TouchPointWP\Api::get(string command, array parameters, array headers, ?int onBehalfPid, int timeout, float timeTaken)
+    array tp\TouchPointWP\Api::get(string command, array parameters, array headers, ?int onBehalfPid, int timeout, float timeTaken)
 
 Do a GET to the standard API using a PAT.
 
@@ -151,7 +151,7 @@ Do a GET to the standard API using a PAT.
 
 
 #### Arguments
-* command **string** - The API endpoint to call
+* command **string** - The API endpoint to call (after /api/)
 * parameters **array** - URL parameters to be added.
 * headers **array** - Headers to send with the request.
 * onBehalfPid **?int** - The PID of the user to act on behalf of.
@@ -159,7 +159,7 @@ Do a GET to the standard API using a PAT.
 * timeTaken **float** - The time taken to complete the request.
 
 #### Returns
-* **array|\WP_Error** - The response from the Http request call.
+* **array** - The response from the Http request call.
 
 ### post
 
@@ -173,7 +173,7 @@ Do a POST to the standard API using a PAT.
 
 
 #### Arguments
-* command **string** - The API endpoint to call
+* command **string** - The API endpoint to call (after /api/)
 * data **?mixed** - Data to post
 * headers **array** - Headers to send with the request.
 * onBehalfPid **?int** - The PID of the user to act on behalf of.
