@@ -2,18 +2,6 @@ There are a bunch of ways to change the look and feel of how this plugin generat
 
 ## Filters
 
-### tp_include_script_fontawesome
-Some components of TouchPoint-WP use icons from [FontAwesome](https://fontawesome.com/).  By default, TouchPoint-WP will
-automatically load FontAwesome from FontAwesome's CDN, only on pages where the icons are needed. 
-
-If you use FontAwesome in your theme, we *strongly* recommend that you use the example below in your `functions.php` file
-to prevent FontAwesome from loading multiple times and likely causing weird conflicts.
-
-**Example:** Prevents TouchPoint-WP from loading FontAwesome.
-```php
-add_filter('tp_include_script_fontawesome', '__return_false');
-```
-
 ### tp_include_actions_style
 Use this filter to prevent the default Actions CSS from being imported.  These CSS rules mostly clean up the formatting
 of form fields within SweetAlert dialogs. The filter will provide a string for each potential action.
