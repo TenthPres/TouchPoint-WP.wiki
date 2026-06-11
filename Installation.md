@@ -8,6 +8,7 @@ updating system.
     This user will need ALL the following roles in TouchPoint:
         - Admin
         - Access
+        - Developer (If you don't see this option, ask TouchPoint support to add it to the user)
         - ApiOnly (If you don't see this option, ask TouchPoint support to add it to the user)
         - ApiWrite (If you don't see this option, ask TouchPoint support to add it to the user)
         - Finance (if you want the plugin to access any reports that include giving information in any way)
