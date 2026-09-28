@@ -8,8 +8,7 @@ Fundamental object meant to correspond to an Involvement in TouchPoint
 
 * Class name: Involvement
 * Namespace: \tp\TouchPointWP
-* Parent class: [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-* This class implements: [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api), [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron), [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module), JsonSerializable, [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
+* This class implements: tp\TouchPointWP\api, [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron), [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo), [tp\TouchPointWP\module](tp-TouchPointWP-module)
 
 
 Constants
@@ -66,7 +65,7 @@ Constants
 
 ### CRON_OFFSET
 
-    const CRON_OFFSET = 86400 - 3600
+    const CRON_OFFSET = 86400 + 3600
 
 
 
@@ -90,6 +89,17 @@ Properties
 ### itemClass
 
     public mixed itemClass = 'inv-list-item'
+
+
+
+
+
+* Visibility: **public**
+
+
+### geo
+
+    public mixed geo = null
 
 
 
@@ -142,6 +152,17 @@ Properties
 * Visibility: **public**
 
 
+### post_id
+
+    public mixed post_id
+
+
+
+
+
+* Visibility: **public**
+
+
 ### post_excerpt
 
     public mixed post_excerpt
@@ -186,7 +207,7 @@ Register stuff
 
 ### checkUpdates
 
-    void tp\TouchPointWP\Interfaces\updatesViaCron::checkUpdates()
+    void tp\TouchPointWP\updatesViaCron::checkUpdates()
 
 Check to see if a cron run is needed, and run it if so.  Connected to an init function.
 
@@ -194,7 +215,7 @@ Check to see if a cron run is needed, and run it if so.  Connected to an init fu
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
 
 
 
@@ -251,37 +272,6 @@ Whether the involvement can be joined
 * **bool|string** - True if involvement can be joined. False if no registration exists. Or, a string with why
 it can&#039;t be joined otherwise.
 
-### getRegistrationUrl
-
-    ?string tp\TouchPointWP\Involvement::getRegistrationUrl()
-
-Gets a URL for registration.  A registration url will be provided unless there is no viable registration url to
-send users to, in which case null will be returned.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **?string** - 
-
-### getRegistrationType
-
-    int tp\TouchPointWP\Involvement::getRegistrationType()
-
-Get the registration type for the involvement.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **int** - enum of RegistrationType
-
 ### useRegistrationForm
 
     bool tp\TouchPointWP\Involvement::useRegistrationForm()
@@ -297,44 +287,28 @@ Whether the involvement should link to a registration form, rather than directly
 #### Returns
 * **bool** - 
 
-### getParent
-
-    mixed tp\TouchPointWP\Interfaces\hierarchical::getParent()
-
-Get the parent of this object **which may be an object of a different class**.
-
-Returns null if there is no parent.
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\hierarchical](tp-TouchPointWP-Interfaces-hierarchical)
-
-
-
-#### Returns
-* **mixed** - 
-
 ### scheduleString
 
-    ?string tp\TouchPointWP\Interfaces\scheduled::scheduleString(int objId, mixed obj)
+    ?string tp\TouchPointWP\Involvement::scheduleString(int invId, ?\tp\TouchPointWP\Involvement inv)
 
-Get a description of the schedule in a human-friendly phrase, e.g. Sunday, March 31 at 2:00pm.
+Get a description of the meeting schedule in a human-friendly phrase, e.g. Sundays at 11:00am, starting January
+14.
 
-These strings should be cached.
+This is separated out to a static method to prevent involvement from being instantiated (with those database hits)
+when the content is cached.  (10x faster or more)
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\Interfaces\scheduled](tp-TouchPointWP-Interfaces-scheduled)
 
 
 #### Arguments
-* objId **int*** obj **mixed** - Needs to be of the type that implements this interface.
-
+* invId **int*** inv **?\tp\TouchPointWP\Involvement**
 #### Returns
 * **?string** - 
 
 ### nextMeeting
 
-    \tp\TouchPointWP\Utilities\DateTimeExtended|null tp\TouchPointWP\Involvement::nextMeeting()
+    \DateTimeImmutable|null tp\TouchPointWP\Involvement::nextMeeting()
 
 Get the next meeting date/time from either the meetings or schedules.
 
@@ -345,28 +319,13 @@ Get the next meeting date/time from either the meetings or schedules.
 
 
 #### Returns
-* **\tp\TouchPointWP\Utilities\DateTimeExtended|null** - 
+* **\DateTimeImmutable|null** - 
 
 ### getDivisionsStrings
 
     string[] tp\TouchPointWP\Involvement::getDivisionsStrings()
 
 Returns an array of the Involvement's Divisions, excluding those that cause it to be included.
-
-
-
-* Visibility: **public**
-
-
-
-#### Returns
-* **string[]** - 
-
-### getDivisionsLinks
-
-    string[] tp\TouchPointWP\Involvement::getDivisionsLinks()
-
-Returns an array of links to the Involvement's Divisions, excluding those that cause it to be included.
 
 
 
@@ -410,22 +369,6 @@ Get an array of Involvement Post Types
 
 #### Returns
 * **array** - 
-
-### getPostTypesSummary
-
-    array[] tp\TouchPointWP\Involvement::getPostTypesSummary()
-
-Get an array of Involvement Post Types, with some basic info
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-#### Returns
-* **array[]** - 
 
 ### actionsShortcode
 
@@ -492,8 +435,7 @@ Print a list of involvements that match the given criteria.
 
 
 #### Arguments
-* params **array|string*** content **string** - A string that is shown if no content is available.
-
+* params **array|string*** content **string**
 #### Returns
 * **string** - 
 
@@ -516,42 +458,24 @@ Print a list of involvements that match the given criteria.
 
 ### fromPost
 
-    ?\tp\TouchPointWP\PostTypeCapable tp\TouchPointWP\PostTypeCapable::fromPost(\WP_Post post)
+    ?\tp\TouchPointWP\Involvement tp\TouchPointWP\Involvement::fromPost(\WP_Post post)
 
-Create relevant objects from a given post
+Create an Involvement object from an object from a WP_Post object.
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
 
 
 #### Arguments
 * post **WP_Post**
 #### Returns
-* **?\tp\TouchPointWP\PostTypeCapable** - 
-
-### fromInvolvementId
-
-    ?\tp\TouchPointWP\Involvement tp\TouchPointWP\Involvement::fromInvolvementId(string postType, int involvementId)
-
-Create an Involvement object from an object from its involvement ID.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* postType **string*** involvementId **int**
-#### Returns
 * **?\tp\TouchPointWP\Involvement** - 
 
 ### api
 
-    bool tp\TouchPointWP\Interfaces\api::api(array uri)
+    bool tp\TouchPointWP\Involvement::api(array uri)
 
 Handle API requests
 
@@ -559,7 +483,6 @@ Handle API requests
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\Interfaces\api](tp-TouchPointWP-Interfaces-api)
 
 
 #### Arguments
@@ -586,7 +509,7 @@ Handles the API call to get nearby involvements (probably small groups)
 
 ### load
 
-    bool tp\TouchPointWP\Interfaces\module::load()
+    bool tp\TouchPointWP\module::load()
 
 Loads the module and initializes the other actions.
 
@@ -594,7 +517,7 @@ Loads the module and initializes the other actions.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\Interfaces\module](tp-TouchPointWP-Interfaces-module)
+* This method is defined by [tp\TouchPointWP\module](tp-TouchPointWP-module)
 
 
 
@@ -603,7 +526,7 @@ Loads the module and initializes the other actions.
 
 ### updateCron
 
-    void tp\TouchPointWP\Interfaces\updatesViaCron::updateCron()
+    void tp\TouchPointWP\updatesViaCron::updateCron()
 
 Run the updating cron task.  Fail quietly to not disturb the visitor experience if using WP default cron
 handling.
@@ -612,7 +535,7 @@ handling.
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [tp\TouchPointWP\Interfaces\updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
+* This method is defined by [tp\TouchPointWP\updatesViaCron](tp-TouchPointWP-updatesViaCron)
 
 
 
@@ -673,7 +596,7 @@ Put SmallGroup objects in order of increasing distance.  Closed groups go to the
 
 ### sortPosts
 
-    int tp\TouchPointWP\Involvement::sortPosts(\WP_Post|\tp\TouchPointWP\Involvement a, \WP_Post|\tp\TouchPointWP\Involvement b)
+    int tp\TouchPointWP\Involvement::sortPosts(\WP_Post a, \WP_Post b)
 
 Put Post objects that represent Small Groups in order of increasing distance.
 
@@ -684,7 +607,7 @@ Put Post objects that represent Small Groups in order of increasing distance.
 
 
 #### Arguments
-* a **WP_Post|[WP_Post](tp-TouchPointWP-Involvement)*** b **WP_Post|[WP_Post](tp-TouchPointWP-Involvement)**
+* a **WP_Post*** b **WP_Post**
 #### Returns
 * **int** - 
 
@@ -723,14 +646,14 @@ Register scripts and styles to be used on display pages.
 
 ### hasGeo
 
-    bool tp\TouchPointWP\Interfaces\hasGeo::hasGeo()
+    bool tp\TouchPointWP\hasGeo::hasGeo()
 
 Indicates whether a map of a *single* item can be displayed.
 
 
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
 
 
 
@@ -739,14 +662,14 @@ Indicates whether a map of a *single* item can be displayed.
 
 ### asGeoIFace
 
-    object|null tp\TouchPointWP\Interfaces\hasGeo::asGeoIFace(string type)
+    object|null tp\TouchPointWP\hasGeo::asGeoIFace(string type)
 
 Returns a standardized stdObject, or null if not viable.
 
 Return object properties are lat, lng, human, and type.
 
 * Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
 
 
 #### Arguments
@@ -855,49 +778,29 @@ be printed to jsonLd for some reason (e.g. required fields are missing).
 
 ### notableAttributes
 
-    \tp\TouchPointWP\Utilities\NotableAttributes tp\TouchPointWP\PostTypeCapable::notableAttributes(array|\tp\TouchPointWP\Utilities\StringableArray exclude)
+    string[] tp\TouchPointWP\Involvement::notableAttributes(array exclude)
 
-Get notable attributes.
+Get notable attributes, such as gender restrictions, as strings.
 
 
 
 * Visibility: **public**
-* This method is **abstract**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
 
 
 #### Arguments
-* exclude **array|[array](tp-TouchPointWP-Utilities-StringableArray)** - Attributes listed here will be excluded.  (e.g. if shown for a parent, not needed here.)
+* exclude **array** - Attributes listed here will be excluded.  (e.g. if shown for a parent inv, not needed
+here.)
 
 #### Returns
-* **\tp\TouchPointWP\Utilities\NotableAttributes** - 
+* **string[]** - 
 
 ### getActionButtons
 
-    \tp\TouchPointWP\Utilities\StringableArray tp\TouchPointWP\Interfaces\actionButtons::getActionButtons(string|null context, string btnClass, bool withTouchPointLink, bool absoluteLinks)
+    string tp\TouchPointWP\Involvement::getActionButtons(?string context, string btnClass)
 
-
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
-
-
-#### Arguments
-* context **string|null** - A string that gives filters some context for where the request is coming from
-* btnClass **string** - HTML class names to put into the buttons/links
-* withTouchPointLink **bool** - Whether to include a link to the item within TouchPoint.
-* absoluteLinks **bool** - Set true to make the links absolute, so they work from apps or emails.
-
-#### Returns
-* **\tp\TouchPointWP\Utilities\StringableArray** - 
-
-### getRegisterButton
-
-    ?string tp\TouchPointWP\Involvement::getRegisterButton(string btnClass, bool absoluteLinks, ?\tp\TouchPointWP\Meeting forMeeting)
-
-Get the HTML for the register button.  Labels depend on several settings within TouchPoint.
+Returns the html with buttons for actions the user can perform.  This must be called *within* an element with
+the
+`data-tp-involvement` attribute with the post_id (NOT the Inv ID) as the value.
 
 
 
@@ -905,29 +808,12 @@ Get the HTML for the register button.  Labels depend on several settings within 
 
 
 #### Arguments
-* btnClass **string** - Class names
-* absoluteLinks **bool** - Whether only absolute links should be provided that can be used in emails, apps,
-etc.
-* forMeeting **?\tp\TouchPointWP\Meeting** - If these buttons are for a meeting, pass the meeting
+* context **?string** - A reference to where the action buttons are meant to be used.
+* btnClass **string** - A string for classes to add to the buttons.  Note that buttons can be a or button
+elements.
 
 #### Returns
-* **?string** - HTML for the registration button, whatever that should be. Null if nothing to return.
-
-### isPast
-
-    bool tp\TouchPointWP\Interfaces\involvementMeetingCommon::isPast()
-
-Indicates if the meeting is in the past.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
-
-
-
-#### Returns
-* **bool** - 
+* **string** - 
 
 ### getJsInstantiationString
 
@@ -948,7 +834,7 @@ Get the JS for instantiation.
 
 ### getTouchPointId
 
-    int tp\TouchPointWP\PostTypeCapable::getTouchPointId()
+    int tp\TouchPointWP\Involvement::getTouchPointId()
 
 Gets a TouchPoint item ID number, regardless of what type of object this is.
 
@@ -956,117 +842,11 @@ Gets a TouchPoint item ID number, regardless of what type of object this is.
 
 * Visibility: **public**
 * This method is **abstract**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
 
 
 
 #### Returns
 * **int** - 
-
-### postIsType
-
-    bool tp\TouchPointWP\PostTypeCapable::postIsType(\WP_Post post)
-
-Indicates if the given post can be instantiated as the given post type.
-
-
-
-* Visibility: **public**
-* This method is **abstract**.
-* This method is **static**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-#### Arguments
-* post **WP_Post**
-#### Returns
-* **bool** - 
-
-### postTypeMatches
-
-    bool tp\TouchPointWP\PostTypeCapable::postTypeMatches(string postType)
-
-Indicates if the given post type name is the post type for this class.
-
-
-
-* Visibility: **public**
-* This method is **abstract**.
-* This method is **static**.
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-#### Arguments
-* postType **string**
-#### Returns
-* **bool** - 
-
-### locationName
-
-    ?string tp\TouchPointWP\Interfaces\hasGeo::locationName()
-
-Get the name of the location.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
-
-
-
-#### Returns
-* **?string** - 
-
-### post_id
-
-    int tp\TouchPointWP\PostTypeCapable::post_id()
-
-Get the Post_id.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **int** - 
-
-### getPost
-
-    \WP_Post|null tp\TouchPointWP\Interfaces\storedAsPost::getPost(bool create)
-
-Get the WP_Post object corresponding to the object.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\Interfaces\storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
-
-
-#### Arguments
-* create **bool** - Set true if the post should be created if it doesn&#039;t exist.  This would need to be
-implemented in each module, and is not implemented in most.
-
-#### Returns
-* **\WP_Post|null** - 
-
-### permalink
-
-    string tp\TouchPointWP\PostTypeCapable::permalink()
-
-Get the link for the post.
-
-
-
-* Visibility: **public**
-* This method is defined by [tp\TouchPointWP\PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-
-
-
-#### Returns
-* **string** - 
 
 ### getPermalink
 
@@ -1130,3 +910,19 @@ Get the JS for instantiation.
 
 #### Returns
 * **object** - 
+
+### locationName
+
+    ?string tp\TouchPointWP\hasGeo::locationName()
+
+Get the name of the location.
+
+
+
+* Visibility: **public**
+* This method is defined by [tp\TouchPointWP\hasGeo](tp-TouchPointWP-hasGeo)
+
+
+
+#### Returns
+* **?string** - 

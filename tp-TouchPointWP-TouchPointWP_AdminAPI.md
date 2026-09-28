@@ -104,7 +104,7 @@ array of filename =&gt; content.
 
 ### showError
 
-    mixed tp\TouchPointWP\TouchPointWP_AdminAPI::showError(mixed message)
+    mixed tp\TouchPointWP\TouchPointWP_AdminAPI::showError(string message, ?mixed devDetail)
 
 Display an error when there's something wrong with the TouchPoint connection.
 
@@ -115,6 +115,6 @@ Display an error when there's something wrong with the TouchPoint connection.
 
 
 #### Arguments
-* message **mixed**
+* message **string*** devDetail **?mixed**
 #### Returns
 * **mixed**

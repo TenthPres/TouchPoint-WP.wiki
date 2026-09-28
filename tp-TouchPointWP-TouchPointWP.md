@@ -31,6 +31,22 @@ Constants
 
 
 
+### SLUG
+
+    const SLUG = "touchpoint-wp"
+
+
+
+
+
+### DOCS_URL
+
+    const DOCS_URL = "https://github.com/TenthPres/TouchPoint-WP/wiki"
+
+
+
+
+
 ### API_ENDPOINT
 
     const API_ENDPOINT = "touchpoint-api"
@@ -411,6 +427,26 @@ Indicates that the current request is being processed through the API.
 #### Returns
 * **mixed** - 
 
+### pluginRowMeta
+
+    array tp\TouchPointWP\TouchPointWP::pluginRowMeta(mixed pluginMeta, mixed pluginFile, mixed pluginData)
+
+Adjust the meta info in the Plugin list with better information.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* pluginMeta **mixed** - array The links and stuff that gets joined by pipes.
+* pluginFile **mixed** - string Not used here, but points to the root plugin file.
+* pluginData **mixed** - array metadata from the plugin header.
+
+#### Returns
+* **array** - 
+
 ### capitalPyScript
 
     string tp\TouchPointWP\TouchPointWP::capitalPyScript(string|mixed text)
@@ -511,22 +547,6 @@ Spit out headers that prevent caching.  Useful for API calls.
 #### Returns
 * **mixed**
 
-### TouchPointIcon
-
-    string tp\TouchPointWP\TouchPointWP::TouchPointIcon()
-
-Get TouchPoint icon as an SVG that can printed inline.
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-#### Returns
-* **string** - 
-
 ### parseRequest
 
     bool tp\TouchPointWP\TouchPointWP::parseRequest(bool continue, \WP wp, array|string extraVars)
@@ -564,7 +584,7 @@ Whether the current user is an admin.
 
 ### userHasEditingPermissions
 
-    bool tp\TouchPointWP\TouchPointWP::userHasEditingPermissions(int|null userId)
+    bool tp\TouchPointWP\TouchPointWP::userHasEditingPermissions(?\WP_User user)
 
 Determine if the current user can edit *anything* and therefore may need access to wp-admin.
 
@@ -575,7 +595,7 @@ Determine if the current user can edit *anything* and therefore may need access 
 
 
 #### Arguments
-* userId **int|null**
+* user **?\WP_User**
 #### Returns
 * **bool** - 
 
@@ -1046,7 +1066,7 @@ Get the member types currently in use for the given involvements.
 
 ### getMemberTypesForDivisions
 
-    array tp\TouchPointWP\TouchPointWP::getMemberTypesForDivisions(string[] divisions)
+    array tp\TouchPointWP\TouchPointWP::getMemberTypesForDivisions(string[] divisions, bool shortCache)
 
 Get the member types currently in use for the named divisions.
 
@@ -1056,13 +1076,14 @@ Get the member types currently in use for the named divisions.
 
 
 #### Arguments
-* divisions **string[]**
+* divisions **string[]*** shortCache **bool** - Set to true to make it much more likely that the division cache will refresh.
+
 #### Returns
 * **array** - 
 
 ### getDivisionsAsKVArray
 
-    string[] tp\TouchPointWP\TouchPointWP::getDivisionsAsKVArray()
+    string[] tp\TouchPointWP\TouchPointWP::getDivisionsAsKVArray(bool shortCache)
 
 Format the list of divisions into an array with form-name-friendly IDs as the key.
 
@@ -1071,7 +1092,8 @@ Format the list of divisions into an array with form-name-friendly IDs as the ke
 * Visibility: **public**
 
 
-
+#### Arguments
+* shortCache **bool**
 #### Returns
 * **string[]** - 
 
@@ -1093,7 +1115,7 @@ Division has a name and an id.  The name is both the Program and Division.
 
 ### getDivisions
 
-    mixed tp\TouchPointWP\TouchPointWP::getDivisions()
+    mixed tp\TouchPointWP\TouchPointWP::getDivisions(bool shortCache)
 
 Returns an array of objects that correspond to divisions.  Each Division has a name and an id.  The name is both
 the Program and Division.
@@ -1103,13 +1125,15 @@ the Program and Division.
 * Visibility: **public**
 
 
+#### Arguments
+* shortCache **bool** - Set to true to make it much more likely that the division cache will refresh.
 
 #### Returns
 * **mixed**
 
 ### getResCodes
 
-    mixed tp\TouchPointWP\TouchPointWP::getResCodes()
+    mixed tp\TouchPointWP\TouchPointWP::getResCodes(bool shortCache)
 
 Returns an array of objects that correspond to resident codes.  Each ResCode has a name, a code, and an id.
 
@@ -1118,13 +1142,14 @@ Returns an array of objects that correspond to resident codes.  Each ResCode has
 * Visibility: **public**
 
 
-
+#### Arguments
+* shortCache **bool**
 #### Returns
 * **mixed**
 
 ### getCampuses
 
-    mixed tp\TouchPointWP\TouchPointWP::getCampuses()
+    mixed tp\TouchPointWP\TouchPointWP::getCampuses(bool shortCache)
 
 Returns an array of objects that correspond to campuses.  Each Campus has a name, a code, and an id.
 
@@ -1133,6 +1158,8 @@ Returns an array of objects that correspond to campuses.  Each Campus has a name
 * Visibility: **public**
 
 
+#### Arguments
+* shortCache **bool** - Set to true to shorten the expiry on the campus cache.
 
 #### Returns
 * **mixed**
@@ -1154,7 +1181,7 @@ Returns an array of objects that correspond to the genders.  Each Gender has a n
 
 ### getKeywords
 
-    mixed tp\TouchPointWP\TouchPointWP::getKeywords()
+    mixed tp\TouchPointWP\TouchPointWP::getKeywords(bool shortCache)
 
 Returns an array of objects that correspond to keywords.  Each Keyword has a name and an id.
 
@@ -1163,6 +1190,8 @@ Returns an array of objects that correspond to keywords.  Each Keyword has a nam
 * Visibility: **public**
 
 
+#### Arguments
+* shortCache **bool** - Set to true to make it much more likely that the division cache will refresh.
 
 #### Returns
 * **mixed**

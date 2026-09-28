@@ -40,7 +40,7 @@ Initialize the widget.
 
     mixed tp\TouchPointWP\StatusWidget::dashboardSetup()
 
-Setup the dashboard widget.
+Set up the dashboard widget.
 
 
 

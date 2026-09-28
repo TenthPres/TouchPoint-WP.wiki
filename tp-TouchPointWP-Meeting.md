@@ -112,6 +112,22 @@ Constants
 
 
 
+### FEAT_SHOW_ON_SITES
+
+    const FEAT_SHOW_ON_SITES = "sites"
+
+
+
+
+
+### FEAT_TIER_EV
+
+    const FEAT_TIER_EV = "tier_ev"
+
+
+
+
+
 ### SHORTCODE_GRID
 
     const SHORTCODE_GRID = \tp\TouchPointWP\TouchPointWP::SHORTCODE_PREFIX . "Calendar"

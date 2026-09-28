@@ -52,3 +52,20 @@ Take a string and return the language code that it matches.  Null if no match or
 * string **string**
 #### Returns
 * **string|null** - 
+
+### setPostLanguageFromCampus
+
+    mixed tp\TouchPointWP\Utilities\Translation::setPostLanguageFromCampus(?string campusName, \WP_Post post, string postType, bool verbose, bool applyChanges)
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* campusName **?string*** post **WP_Post*** postType **string*** verbose **bool*** applyChanges **bool**
+#### Returns
+* **mixed**

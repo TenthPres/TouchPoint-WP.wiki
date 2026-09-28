@@ -35,7 +35,7 @@ Methods
 
 ### __construct
 
-    mixed tp\TouchPointWP\TouchPointWP_Exception::__construct(string message, int code, ?\Throwable previous)
+    mixed tp\TouchPointWP\TouchPointWP_Exception::__construct(string message, int code, ?\Throwable previous, mixed devDetail)
 
 Create an exception, and log it where it can be reported to the TouchPoint-WP Developers.
 
@@ -46,7 +46,7 @@ Create an exception, and log it where it can be reported to the TouchPoint-WP De
 
 
 #### Arguments
-* message **string*** code **int*** previous **?\Throwable**
+* message **string*** code **int*** previous **?\Throwable*** devDetail **mixed**
 #### Returns
 * **mixed**
 

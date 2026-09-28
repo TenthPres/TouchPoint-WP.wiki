@@ -51,9 +51,10 @@ Methods
 
 ### format
 
-    mixed tp\TouchPointWP\Utilities\DateTimeExtended::format(string format)
+    string tp\TouchPointWP\Utilities\DateTimeExtended::format(string format)
 
-
+Get a formatted date string according to the given format.  For user-facing text, please use
+format_i18n instead, which allows the format string to be localized.
 
 
 
@@ -63,4 +64,20 @@ Methods
 #### Arguments
 * format **string**
 #### Returns
-* **mixed**
+* **string** - 
+
+### format_i18n
+
+    string tp\TouchPointWP\Utilities\DateTimeExtended::format_i18n(string format)
+
+Get a human-intended formatted string according to the given format.
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* format **string**
+#### Returns
+* **string** - 

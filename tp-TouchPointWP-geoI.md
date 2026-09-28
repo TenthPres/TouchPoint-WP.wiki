@@ -1,0 +1,52 @@
+tp\TouchPointWP\geoI
+===============
+
+For classes that have geographic attributes, or potential geographic attributes
+
+
+
+
+* Interface name: geoI
+* Namespace: \tp\TouchPointWP
+* This is an **interface**
+
+
+
+
+
+
+Methods
+-------
+
+
+### hasGeo
+
+    bool tp\TouchPointWP\geoI::hasGeo()
+
+Indicates whether a map of a *single* item can be displayed.
+
+
+
+* Visibility: **public**
+
+
+
+#### Returns
+* **bool** - 
+
+### asGeoIFace
+
+    object|null tp\TouchPointWP\geoI::asGeoIFace(string type)
+
+Returns a standardized stdObject, or null if not viable.
+
+Return object properties are lat, lng, human, and type.
+
+* Visibility: **public**
+
+
+#### Arguments
+* type **string** - &#039;loc&#039; for navigator location, or &#039;ip&#039; for ip address location
+
+#### Returns
+* **object|null** - 
