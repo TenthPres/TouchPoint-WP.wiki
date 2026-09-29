@@ -237,130 +237,6 @@ Source: [src/TouchPoint-WP/Involvement_PostTypeSettings.php](https://github.com/
 
 
 
-### `tp_use_default_templates`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`true` |  | 
-`self::class` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 422](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L422-L422)
-
-
-
-### `tp_adjust_time_string`
-
-*Calculate the schedule string.  TODO adjust to include one-off meetings.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$ts` |  | 
-`$dt` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 672](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L672-L718)
-
-
-
-### `tp_adjust_time_string`
-
-*Calculate the schedule string.  TODO adjust to include one-off meetings.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$timeStr` |  | 
-`$dt` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 672](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L672-L748)
-
-
-
-### `tp_use_css`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`true` |  | 
-`self::class` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 1209](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L1209-L1209)
-
-
-
-### `tp_involvement_attributes`
-
-*Allows for manipulation of the notable attributes strings for an Involvement.  An array of strings.*
-
-Typically, these are the standardized strings that appear on the Involvement to give information about it,
-such as the schedule, leaders, and location.
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$attrs` | `string[]` | The list of notable attributes.
-`$this` | `\tp\TouchPointWP\Involvement` | The Involvement object.
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.11` | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 3106](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L3106-L3118)
-
-
-
-### `tp_involvement_actions`
-
-*Returns the html with buttons for actions the user can perform.  This must be called *within* an element with
-the
-`data-tp-involvement` attribute with the post_id (NOT the Inv ID) as the value.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$ret` |  | 
-`$this` |  | 
-`$context` | `?string` | A reference to where the action buttons are meant to be used.
-`$btnClass` | `string` | A string for classes to add to the buttons.  Note that buttons can be a or button<br>elements.
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 3121](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L3121-L3203)
-
-
-
-### `tp_allow_contact`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`true` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 3273](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L3273-L3273)
-
-
-
-### `tp_inv_allow_contact`
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$allowed` |  | 
-`$invType` |  | 
-
-Source: [src/TouchPoint-WP/jawn/jawn.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php), [line 3274](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/jawn/jawn.php#L3274-L3274)
-
-
-
 ### `tp_meeting_attributes`
 
 *Allows for manipulation of the notable attributes strings for a Meeting.  An array of strings.*
@@ -382,7 +258,7 @@ Version | Description
 `0.0.96` | Changed to use NotableAttributes instead of array.
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/Meeting.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php), [line 479](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php#L479-L493)
+Source: [src/TouchPoint-WP/Meeting.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php), [line 476](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php#L476-L490)
 
 
 
@@ -406,7 +282,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/Meeting.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php), [line 547](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php#L547-L562)
+Source: [src/TouchPoint-WP/Meeting.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php), [line 544](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Meeting.php#L544-L559)
 
 
 
@@ -567,7 +443,7 @@ Version | Description
 ------- | -----------
 `0.0.90` | Added
 
-Source: [src/TouchPoint-WP/Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php), [line 1337](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php#L1337-L1344)
+Source: [src/TouchPoint-WP/Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php), [line 1322](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php#L1322-L1329)
 
 
 
@@ -581,7 +457,7 @@ Argument | Type | Description
 -------- | ---- | -----------
 `$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,
 
-Source: [src/TouchPoint-WP/Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php), [line 1425](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php#L1425-L1441)
+Source: [src/TouchPoint-WP/Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php), [line 1410](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Settings.php#L1410-L1426)
 
 
 
@@ -657,86 +533,6 @@ Argument | Type | Description
 `$action` |  | 
 
 Source: [src/TouchPoint-WP/TouchPointWP.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php), [line 2696](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP.php#L2696-L2696)
-
-
-
-### `tp_settings_fields`
-
-*Adjust the settings array before it's returned.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$this->settings` |  | 
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | Added
-
-Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1262](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1262-L1269)
-
-
-
-### `tp_menu_settings`
-
-*Allows for manipulation of menu settings for the plugin.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$settings` | `array` | The settings array.  Default values below.<br><br>'location'    => 'options', // Possible settings: options, menu, submenu.<br>'parent_slug' => 'options-general.php',<br>'page_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'menu_title'  => __('TouchPoint-WP', 'TouchPoint-WP'),<br>'capability'  => 'manage_options',<br>'menu_slug'   => $this->parent::TOKEN . '_Settings',<br>'function'    => [$this, 'settingsPage'],<br>'icon_url'    => '',<br>'position'    => null,
-
-Source: [src/TouchPoint-WP/TouchPointWP_Settings.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php), [line 1352](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/TouchPointWP_Settings.php#L1352-L1368)
-
-
-
-### `tp_custom_color_function`
-
-*Allows for a custom color function to assign a color for a given value.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$current` | `?string` | The current value.  Null is provided to the function because the color hasn't otherwise been determined yet.
-`$itemName` | `string` | The name of the current item.
-`$setName` | `string` | The name of the set to which the item belongs.
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | Added
-
-Source: [src/TouchPoint-WP/Utilities/Colors.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Colors.php), [line 28](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Colors.php#L28-L39)
-
-
-
-### `tp_custom_color_set`
-
-*Allows for a custom color set to be used for color assignment to match branding. This filter should return an
-array of colors in hex format, starting with '#'.  The colors will be assigned in order, but it is not
-deterministic which color will be assigned to which item.  If it needs to be, use the `tp_custom_color_function`
-filter instead.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$array` | `string[]` | The array of colors in hex format strings, starting with '#'.
-`$setName` | `string` | The name of the set for which the colors are needed.
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | Added
-
-Source: [src/TouchPoint-WP/Utilities/Colors.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Colors.php), [line 60](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Colors.php#L60-L72)
 
 
 
@@ -825,48 +621,6 @@ Version | Description
 `0.0.90` | Added
 
 Source: [src/TouchPoint-WP/Utilities/DateFormats.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/DateFormats.php), [line 260](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/DateFormats.php#L260-L268)
-
-
-
-### `tp_adjust_time_string`
-
-*Allows for manipulation of the string returned as a formatted time.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$ts` | `string` | The string, as formatted so far.
-`$dt` | `\DateTimeInterface` | The DateTimeInterface object for the time being formatted.
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.34` | 
-
-Source: [src/TouchPoint-WP/Utilities/Dates.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Dates.php), [line 27](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Dates.php#L27-L35)
-
-
-
-### `tp_adjust_date_string`
-
-*Allows for manipulation of the string returned as a formatted date.*
-
-**Arguments**
-
-Argument | Type | Description
--------- | ---- | -----------
-`$r` |  | 
-`$dt` | `\DateTimeInterface` | The DateTimeInterface object for the date being formatted.
-
-**Changelog**
-
-Version | Description
-------- | -----------
-`0.0.90` | 
-
-Source: [src/TouchPoint-WP/Utilities/Dates.php](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Dates.php), [line 85](https://github.com/TenthPres/TouchPoint-WP/blob/master/src/TouchPoint-WP/Utilities/Dates.php#L85-L93)
 
 
 
