@@ -7,13 +7,13 @@ There are separate pages for each major feature.
 [Sign up here for occasional, non-annoying email updates.](https://my.tenth.org/OnePageReg/396) (They're usually just 
 when updates are coming out, a couple of times per year.)
 
-- **Start here: [Installation](Installation)**
+- **Start here: [Getting Started](Getting-Started)**, which covers [Installation](Installation) and the main settings.
 - [Simple RSVP](RSVP)
 - [People Lists](People-Lists)
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
 - [SQL & Python Reports](Reports)
-- [Events Calendar from Meetings](Meeting-Calendar) (Beta)
+- [Meeting Calendar](Meeting-Calendar)
 - [Events Calendar Plugin Integration](Events-Calendar-Integration) (Deprecated)
 
 ## Advanced Topics

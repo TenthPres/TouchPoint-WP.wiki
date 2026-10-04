@@ -20,4 +20,5 @@ depending on your settings, so set your settings before generating the scripts.*
 4. Navigate to `https://mychurch.tpsdb.com/InstallPyScriptProject` (replace your domain as appropriate), and upload the 
 zip file you just downloaded.  This will copy the scripts into TouchPoint and set the initial settings.
 
-After that, you're ready to go.  See the specific feature pages for more details on configuring each feature.
+After that, you're ready to go.  See [Getting Started](Getting-Started) for choosing your features and understanding
+the main settings, and the specific feature pages for more details on configuring each feature.

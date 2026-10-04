@@ -21,6 +21,41 @@ You can import any number of divisions into a single Involvement Post type, and 
 Involvement Post Types if you need that.  However, we recommend keeping the structure pretty boring.  We use one Division
 for each Involvement Post Type, "Small Groups" for Small Groups, and "Adult Bible School" for our adult classes.
 
+### Campuses to Import
+*Only useful if Campuses are enabled.*  Only involvements from the selected campuses are imported.  "(No Campus)"
+includes involvements that don't have a campus.
+
+### Import Hierarchically (Parent-Child Relationships)
+If an involvement's parent involvement is imported into the same post type, the involvement's page is placed under its
+parent's page, and the parent lists its child involvements.  Otherwise, every involvement is listed on its own.
+[See the TouchPoint documentation for more on Parent/Child Involvements.](https://docs.touchpointsoftware.com/Organizations/OrgChildren_Index.html)
+
+### Import Images from TouchPoint
+Imports each involvement's image from TouchPoint (Registration > Mobile/Sites) as the featured image of its page, and of
+its meetings' pages. Side-loading images in this way can sometimes cause conflicts with image optimization plugins.  If
+you have trouble, try turning this off.
+
+### Import All Meetings to Calendar
+*Only shown when the Meeting Calendar is enabled.*  Imports every meeting of this post type's involvements
+under each involvement's page. Involvements that have "Show in Sites" checked will be featured on the calendar.  
+See [Meeting Calendar](Meeting-Calendar) for how meetings become pages, and how related meetings can be grouped
+together.
+
+### Exclude Involvements if
+Involvements that match any checked condition aren't imported, even if they're in a selected Division.  An excluded
+involvement that was imported before is removed from your site, along with its meetings' pages, including archived
+ones.
+
+- **Involvement is Closed:** its registration is closed in TouchPoint.
+- **Involvement is a Child Involvement:** it has a parent involvement.  This doesn't affect child involvements whose
+  meetings are included in their parent through [meeting grouping](Meeting-Calendar#include-child-involvements).
+- **Involvement does not meet weekly:** the involvement's "Does not meet weekly" setting is checked in TouchPoint.
+- **Involvement does not have a Schedule:** non-recurring meetings can be excluded by checking this box.  This feature
+  is deprecated because of changes to how schedules are managed within TouchPoint and will likely be removed in the 
+  future. 
+- **Involvement has a registration type of "No Online Registration".**
+- **Involvement registration has ended:** its registration end date has passed.
+
 ### Use Geographic Location
 If geography is relevant (e.g. Small Groups that meet in homes throughout the area), check this box to import geographical
 information and enable mapping. 
@@ -36,6 +71,13 @@ Select the Member Types for people who should have their home address used for t
 Member Types we use for Small Group Hosts: "Host" and "Leader + Host".  The "Host" does not have their name on the group,
 but their home address is used for the group's location.  The "Leader + Host" both has their name on the group and also
 has their home address used for the group's location.
+
+### Default Grouping
+Divides this post type's list of involvements into sections: **Upcoming**, for involvements whose first meeting is still
+in the future, and **Current**, for the rest.  Choose which section comes first, or "No Grouping" for one list.  Sections
+are only shown when both have involvements, and only on lists of a single post type.
+
+This is about lists of involvements, and isn't related to [meeting grouping](Meeting-Calendar#meeting-grouping).
 
 ### Default Filters
 On the Involvement listing pages (an Archive page, in WordPress terms), you can have a Filter bar which allows the user 
