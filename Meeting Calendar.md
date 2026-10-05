@@ -163,12 +163,15 @@ Nothing beyond what you already do in TouchPoint needs to be maintained:
 
 ### Previous Behavior
 
-Sites that used TouchPoint-WP before meeting grouping existed have one more option: **Use the previous behavior for all
-other Involvement Types**.  Meetings of the same involvement that start less than 23 hours apart are collected together,
-as in earlier versions, using each post type's earlier "Collect Meetings for Larger Events" setting.
+Sites that already had collections of meetings from earlier versions when they upgraded have one more option: **Use the
+previous behavior for all other Involvement Types**.  Meetings of the same involvement that start less than 23 hours
+apart are collected together, as in earlier versions, using each post type's earlier "Collect Meetings for Larger
+Events" setting.
 
-Upgraded sites start with this option on, so nothing changes until you choose, though we strongly recommend switching to
-the new system. For most sites, this won't make a difference. New sites don't have this option.
+These sites start with this option on, so those collections aren't rearranged until you choose, though we strongly
+recommend switching to the new system.  Sites that were set to collect meetings but didn't have any collections start
+with Clusters, like new sites, and sites that weren't collecting meetings keep not collecting them.  Neither has this
+option.
 
 ### Changing Settings on an Existing Site
 
