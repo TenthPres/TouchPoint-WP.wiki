@@ -79,6 +79,11 @@ are only shown when both have involvements, and only on lists of a single post t
 
 This is about lists of involvements, and isn't related to [meeting grouping](Meeting-Calendar#meeting-grouping).
 
+### Images
+If an Involvement doesn't have an image of its own in TouchPoint, it uses its parent Involvement's image (or its
+grandparent's, and so on) when it's displayed.  Nothing is copied, so if the parent's image changes, the children follow
+it.  Meetings and events that are past Archive After Days keep the image they had, and don't pick up a newer one.
+
 ### Default Filters
 On the Involvement listing pages (an Archive page, in WordPress terms), you can have a Filter bar which allows the user 
 to narrow the options based on certain criteria.  Which filters are available can be changed via shortcode parameters, 
@@ -134,6 +139,21 @@ Use this filter to change the generated HTML for actions on an Involvement.  The
 1. The existing string after it's generated
 2. The Involvement object, which can be used for fetching other details
 3. An optional Context variable which is passed from the `Involvement::getActionButtons($context)`
+
+### tp_inherit_thumbnail
+Use this filter to prevent a post from inheriting its parent's image.  Return false to leave the post without an image.
+The parameters are:
+1. Whether the image will be inherited (true by default)
+2. The post that doesn't have an image of its own
+3. The ID of the post the image would come from
+4. The attachment ID of the image that would be used
+
+```php
+// Don't inherit images on Small Groups.
+add_filter('tp_inherit_thumbnail', function (bool $inherit, WP_Post $post): bool {
+    return $post->post_type === 'tp_smallgroup' ? false : $inherit;
+}, 10, 2);
+```
 
 ### tp_adjust_time_string
 Use this filter to adjust how time strings are rendered dynamically.  The value passed to the filter is the time string

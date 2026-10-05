@@ -1,18 +1,8 @@
-Features
+Start Here
 =========================
-- [Simple RSVP](RSVP)
-- [People Lists](People-Lists)
-- [Involvements](Involvements)
-- [Outreach Partners](Outreach-Partners)
-- [SQL & Python Reports](Reports)
-- [Events Calendar from Meetings](Meeting-Calendar) (Beta)
-- [Events Calendar Plugin Integration](Events-Calendar-Integration) (Deprecated)
+- [Getting Started](Getting-Started)
+- [Installation](Installation)
 
-
-[WordPress Hooks](wp-Api)
-=========================
-- [Filters](wp-Api#filters)
-- [Actions](wp-Api#actions)
 
 Features
 =========================
@@ -21,7 +11,7 @@ Features
 - [Involvements](Involvements)
 - [Outreach Partners](Outreach-Partners)
 - [SQL & Python Reports](Reports)
-- [Events Calendar from Meetings](Meeting-Calendar) (Beta)
+- [Meeting Calendar](Meeting-Calendar)
 - [Events Calendar Plugin Integration](Events-Calendar-Integration) (Deprecated)
 
 
@@ -30,84 +20,9 @@ Features
 - [Filters](wp-Api#filters)
 - [Actions](wp-Api#actions)
 
-PHP PHP API Index
+PHP API Index
 =========
 
-<<<<<<< HEAD
-* tp
-    * tp\TouchPointWP
-        * [Api](tp-TouchPointWP-Api)
-        * [Auth](tp-TouchPointWP-Auth)
-        * tp\TouchPointWP\Blocks
-            * [BlocksController](tp-TouchPointWP-Blocks-BlocksController)
-        * [CalendarGrid](tp-TouchPointWP-CalendarGrid)
-        * [EventsCalendar](tp-TouchPointWP-EventsCalendar)
-        * [ExtraValueHandler](tp-TouchPointWP-ExtraValueHandler)
-        * [Geo](tp-TouchPointWP-Geo)
-        * [geoI](tp-TouchPointWP-geoI)
-        * [hasGeo](tp-TouchPointWP-hasGeo)
-        * [hierarchical](tp-TouchPointWP-hierarchical)
-        * tp\TouchPointWP\Interfaces
-            * [actionButtons](tp-TouchPointWP-Interfaces-actionButtons)
-            * [api](tp-TouchPointWP-Interfaces-api)
-            * [apiMeeting](tp-TouchPointWP-Interfaces-apiMeeting)
-            * [hasGeo](tp-TouchPointWP-Interfaces-hasGeo)
-            * [hierarchical](tp-TouchPointWP-Interfaces-hierarchical)
-            * [involvementMeetingCommon](tp-TouchPointWP-Interfaces-involvementMeetingCommon)
-            * [module](tp-TouchPointWP-Interfaces-module)
-            * [scheduled](tp-TouchPointWP-Interfaces-scheduled)
-            * [storedAsPost](tp-TouchPointWP-Interfaces-storedAsPost)
-            * [updatesViaCron](tp-TouchPointWP-Interfaces-updatesViaCron)
-        * [Involvement](tp-TouchPointWP-Involvement)
-        * [Involvement_PostTypeSettings](tp-TouchPointWP-Involvement_PostTypeSettings)
-        * [InvolvementCommon](tp-TouchPointWP-InvolvementCommon)
-        * [InvolvementMembership](tp-TouchPointWP-InvolvementMembership)
-        * [Location](tp-TouchPointWP-Location)
-        * [Lookup](tp-TouchPointWP-Lookup)
-        * [Meeting](tp-TouchPointWP-Meeting)
-        * [MeetingArray](tp-TouchPointWP-MeetingArray)
-        * [module](tp-TouchPointWP-module)
-        * [Partner](tp-TouchPointWP-Partner)
-        * [Person](tp-TouchPointWP-Person)
-        * [PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
-        * [RegistrationType](tp-TouchPointWP-RegistrationType)
-        * [Report](tp-TouchPointWP-Report)
-        * [Rsvp](tp-TouchPointWP-Rsvp)
-        * [Schedule](tp-TouchPointWP-Schedule)
-        * [scheduled](tp-TouchPointWP-scheduled)
-        * [ScheduleSet](tp-TouchPointWP-ScheduleSet)
-        * [Settings](tp-TouchPointWP-Settings)
-        * [Stats](tp-TouchPointWP-Stats)
-        * [StatusWidget](tp-TouchPointWP-StatusWidget)
-        * [storedAsPost](tp-TouchPointWP-storedAsPost)
-        * [Taxonomies](tp-TouchPointWP-Taxonomies)
-        * [TouchPointWP](tp-TouchPointWP-TouchPointWP)
-        * [TouchPointWP_AdminAPI](tp-TouchPointWP-TouchPointWP_AdminAPI)
-        * [TouchPointWP_Exception](tp-TouchPointWP-TouchPointWP_Exception)
-        * [Settin](tp-TouchPointWP-Settin)
-        * [TouchPointWP_Widget](tp-TouchPointWP-TouchPointWP_Widget)
-        * [TouchPointWP_WPError](tp-TouchPointWP-TouchPointWP_WPError)
-        * [updatesViaCron](tp-TouchPointWP-updatesViaCron)
-        * [Utilities](tp-TouchPointWP-Utilities)
-            * [Cleanup](tp-TouchPointWP-Utilities-Cleanup)
-            * [Colors](tp-TouchPointWP-Utilities-Colors)
-            * [Database](tp-TouchPointWP-Utilities-Database)
-            * [DateFormats](tp-TouchPointWP-Utilities-DateFormats)
-            * [DateTimeExtended](tp-TouchPointWP-Utilities-DateTimeExtended)
-            * [Geo](tp-TouchPointWP-Utilities-Geo)
-            * [Http](tp-TouchPointWP-Utilities-Http)
-            * [ImageConversions](tp-TouchPointWP-Utilities-ImageConversions)
-            * [NotableAttributes](tp-TouchPointWP-Utilities-NotableAttributes)
-            * [PersonArray](tp-TouchPointWP-Utilities-PersonArray)
-            * [PersonQuery](tp-TouchPointWP-Utilities-PersonQuery)
-            * tp\TouchPointWP\Utilities\Scheduling
-                * [Schedule](tp-TouchPointWP-Utilities-Scheduling-Schedule)
-                * [ScheduleSet](tp-TouchPointWP-Utilities-Scheduling-ScheduleSet)
-            * [Session](tp-TouchPointWP-Utilities-Session)
-            * [StringableArray](tp-TouchPointWP-Utilities-StringableArray)
-            * [Translation](tp-TouchPointWP-Utilities-Translation)
-
-=======
 * tp\TouchPointWP
     * [Api](tp-TouchPointWP-Api)
     * [Auth](tp-TouchPointWP-Auth)
@@ -125,6 +40,9 @@ PHP PHP API Index
     * [Lookup](tp-TouchPointWP-Lookup)
     * [Meeting](tp-TouchPointWP-Meeting)
     * [MeetingArray](tp-TouchPointWP-MeetingArray)
+    * [Meeting_GroupingPlanner](tp-TouchPointWP-Meeting_GroupingPlanner)
+    * [Meeting_GroupingSettings](tp-TouchPointWP-Meeting_GroupingSettings)
+    * [Meeting_GroupingWriter](tp-TouchPointWP-Meeting_GroupingWriter)
     * [Partner](tp-TouchPointWP-Partner)
     * [Person](tp-TouchPointWP-Person)
     * [PostTypeCapable](tp-TouchPointWP-PostTypeCapable)
@@ -166,4 +84,3 @@ PHP PHP API Index
     * [Session](tp-TouchPointWP-Utilities-Session)
     * [StringableArray](tp-TouchPointWP-Utilities-StringableArray)
     * [Translation](tp-TouchPointWP-Utilities-Translation)
->>>>>>> 2e5a0de (docs format update)
