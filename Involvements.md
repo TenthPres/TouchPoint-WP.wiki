@@ -84,6 +84,19 @@ If an Involvement doesn't have an image of its own in TouchPoint, it uses its pa
 grandparent's, and so on) when it's displayed.  Nothing is copied, so if the parent's image changes, the children follow
 it.  Meetings and events that are past Archive After Days keep the image they had, and don't pick up a newer one.
 
+### Titles in Lists
+When an item is listed on the page of its parent, and its title starts with the parent's title followed by a colon, dash,
+bar, or similar, the parent's title is left out of the list.  For example, "Global Outreach Conference: Q&A Luncheon" is
+listed as "Q&A Luncheon" on the Global Outreach Conference page.  Only the list is affected.  The title stored on your
+site, the item's own page, and the calendar all keep the full title.  Titles that don't follow that pattern, such as
+"GO Conference Midweek Service", are left as they are.
+
+If your theme has its own copy of the list-item templates, print `$inv->titleInList()` for an item's title, and
+`$childInv->titleWithinParent($post)` for a child listed inside it, to get this.  Both are available on Involvement and
+Meeting objects.  New pages' addresses are also made from the shortened title, so "Global Outreach Conference: Q&A
+Luncheon" gets the address `q-a-luncheon` under the conference, not a date.  Pages that already exist keep their
+addresses.
+
 ### Default Filters
 On the Involvement listing pages (an Archive page, in WordPress terms), you can have a Filter bar which allows the user 
 to narrow the options based on certain criteria.  Which filters are available can be changed via shortcode parameters, 
@@ -153,6 +166,26 @@ The parameters are:
 add_filter('tp_inherit_thumbnail', function (bool $inherit, WP_Post $post): bool {
     return $post->post_type === 'tp_smallgroup' ? false : $inherit;
 }, 10, 2);
+```
+
+### tp_title_within_parent
+Use this filter to change the title that's displayed for an item in its parent's list, or to keep the full title.  By
+default, the parent's title is removed from the start of the item's title if a separator follows it.  The parameters are:
+1. The title to display
+2. The item's post
+3. The parent's post
+4. The item's full title
+
+```php
+// Use the full title in lists.
+add_filter('tp_title_within_parent', function (string $title, WP_Post $post, ?WP_Post $parent, string $fullTitle): string {
+    return $fullTitle;
+}, 10, 4);
+
+// Handle an abbreviated parent title.
+add_filter('tp_title_within_parent', function (string $title, WP_Post $post, ?WP_Post $parent): string {
+    return str_starts_with($title, 'GO Conference ') ? substr($title, strlen('GO Conference ')) : $title;
+}, 10, 3);
 ```
 
 ### tp_adjust_time_string
