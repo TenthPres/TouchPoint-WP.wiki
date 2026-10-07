@@ -526,6 +526,35 @@ public static stringToSlug(string $s): string
 
 ***
 
+### titleWithoutPrefix
+
+Remove a prefix from the start of a title, such as a parent event's title from the titles of its parts.  For
+example, "Global Outreach Conference: Q&A Luncheon" becomes "Q&A Luncheon" when the prefix is "Global Outreach
+Conference".
+
+```php
+public static titleWithoutPrefix(string $title, string $prefix): string
+```
+
+The prefix is only removed if it's followed by a separator (a colon, bar, middle dot, bullet, en dash, em dash,
+or a hyphen with a space beside it), so "Christmas Eve Service" isn't shortened to "Eve Service" by "Christmas".  Case,
+and whether quotation marks and apostrophes are straight or curly, don't matter.
+
+* This method is **static**.
+**Parameters:**
+
+| Parameter | Type       | Description           |
+|-----------|------------|-----------------------|
+| `$title`  | **string** | The full title.       |
+| `$prefix` | **string** | The prefix to remove. |
+
+**Return Value:**
+
+The title without the prefix and separator.  If the title doesn't start with them, or nothing
+would be left, the title is returned as it was (trimmed).
+
+***
+
 ### checkForUpdate
 
 Returns true if a new release is available.

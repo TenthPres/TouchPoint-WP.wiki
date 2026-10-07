@@ -616,6 +616,39 @@ public permalink(): string
 
 ***
 
+### titleWithinParent
+
+Get the title for display within its parent, such as in the parent's list of its parts.  If the title starts
+with the parent's title and a separator, the parent's title is left out, since the parent's title is
+already visible: "Global Outreach Conference: Q&A Luncheon" is displayed as "Q&A Luncheon" within "Global Outreach
+Conference".  The stored title isn't changed.
+
+```php
+public titleWithinParent(?\WP_Post $parent = null): string
+```
+
+The result is filtered like any other title, so it can be printed in place of the_title().
+
+**Parameters:**
+
+| Parameter | Type          | Description                                                    |
+|-----------|---------------|----------------------------------------------------------------|
+| `$parent` | **?\WP_Post** | The parent to display this within.  Default is its own parent. |
+
+***
+
+### titleInList
+
+Get the title for display in a list.  If the list is on the page of this one's parent, this is the title within
+its parent (see titleWithinParent()).  Otherwise, such as in an archive or a list on some other page, this is
+displayed on its own, and its full title is needed.
+
+```php
+public titleInList(): string
+```
+
+***
+
 ### notableAttributes
 
 Get notable attributes.

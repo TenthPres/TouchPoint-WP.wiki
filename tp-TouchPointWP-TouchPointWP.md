@@ -11,7 +11,7 @@ Main plugin class.
 
 | Constant                       | Visibility | Type | Value                                                    |
 |--------------------------------|------------|------|----------------------------------------------------------|
-| `VERSION`                      | public     |      | "0.0.97"                                                 |
+| `VERSION`                      | public     |      | "0.2.1"                                                  |
 | `TOKEN`                        | public     |      | "TouchPointWP"                                           |
 | `SLUG`                         | public     |      | "touchpoint-wp"                                          |
 | `DOCS_URL`                     | public     |      | "https://github.com/TenthPres/TouchPoint-WP/wiki"        |

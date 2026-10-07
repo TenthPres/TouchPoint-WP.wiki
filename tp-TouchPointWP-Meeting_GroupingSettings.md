@@ -34,6 +34,19 @@ public __get(mixed $what): mixed
 
 ***
 
+### previousBehaviorInUse
+
+Whether the previous behavior is selected, and so used for Involvement Types that don't have their own settings.
+
+```php
+public static previousBehaviorInUse(): bool
+```
+
+It's reported as telemetry, to show when it can be removed.
+
+* This method is **static**.
+***
+
 ### defaultsForNewSite
 
 The settings for a new installation, which has never collected meetings.  Back-to-back meetings are grouped
@@ -81,7 +94,7 @@ public static forOtherTypes(): \tp\TouchPointWP\Meeting_GroupingSettings
 ### legacyAvailable
 
 Whether the previous behavior (collecting meetings less than 23 hours apart) can be selected.  Only sites that
-used it before upgrading can select it.  It stays available even after other options are chosen.
+had collections made by it when upgrading can select it.  It stays available even after other options are chosen.
 
 ```php
 public static legacyAvailable(): bool
