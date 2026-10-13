@@ -41,6 +41,11 @@ under each involvement's page. Involvements that have "Show in Sites" checked wi
 See [Meeting Calendar](Meeting-Calendar) for how meetings become pages, and how related meetings can be grouped
 together.
 
+This only applies while the Meeting Calendar is enabled.  If you turn the calendar off, no meetings are imported for
+the post type, including those of involvements that have "Show in Sites" checked.  Meetings are still used to describe
+each involvement's schedule.  Your choice is kept, even though the box can't be seen, and applies again if you turn the
+calendar back on.
+
 ### Exclude Involvements if
 Involvements that match any checked condition aren't imported, even if they're in a selected Division.  An excluded
 involvement that was imported before is removed from your site, along with its meetings' pages, including archived

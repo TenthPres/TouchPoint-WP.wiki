@@ -38,7 +38,7 @@ which involvements appear as events.
 
 ## 4. Decide where meetings appear
 
-Meetings from TouchPoint become pages on your site in two ways:
+When the Meeting Calendar is enabled, meetings from TouchPoint become pages on your site in two ways:
 
 - **From an Involvement Post Type:** check "Import All Meetings to Calendar" for that post type, and every meeting of its
   involvements gets a page under the involvement's page.  Even without that box, involvements that have "Show in Sites"

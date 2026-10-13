@@ -23,6 +23,8 @@ By default, each person has a "Contact" button.  This button creates a new
 Task for the with the message provided by the user.  This action can be 
 adjusted using the `tp_person_actions` filter described below.
 
+A person who has a picture in TouchPoint is shown with it, and anyone else is shown with their WordPress avatar, such as a Gravatar, unless "Show Avatars" is turned off in Settings > Discussion, in which case they're shown without a picture.
+
 ### Filters
 
 #### tp_person_actions
